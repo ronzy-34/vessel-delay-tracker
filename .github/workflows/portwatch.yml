@@ -23,6 +23,8 @@ jobs:
           python-version: "3.12"
       - name: Download PortWatch weekly totals
         run: python portwatch/fetch.py
+      - name: Compare with the same weeks last year
+        run: python portwatch/compare.py
       - name: Save the data
         run: |
           git config user.name "github-actions[bot]"
