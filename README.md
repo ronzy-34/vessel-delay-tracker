@@ -1,42 +1,41 @@
 # Read me: Vessel delay tracker
 
-A free tool that records when big cargo ships arrive at a port, when they get a berth, and when they leave, using live ship positions from aisstream.io.
+A free tool that shows where container shipping is disrupted worldwide, using daily data from IMF PortWatch (about 2,000 ports and 28 chokepoints such as Suez and Panama).
 
 ```
-aisstream.io live feed  →  collector (runs every hour on GitHub)  →  data/port_calls.csv
+IMF PortWatch (free)  →  daily download on GitHub  →  data/portwatch/*.csv  →  website (coming in step 3)
 ```
 
 ## Files, in the order to read them
 
 | # | File | Type | What it does |
 |---|---|---|---|
-| 1 | `ports.csv` | **INPUT: you edit** | The ports to watch. Each row is one rectangle on the map: the port's anchorage or its berths. |
-| 2 | `data/port_calls.csv` | **OUTPUT: do not edit** | One row per finished ship visit: arrival, berthed, departure, waiting hours, hours at berth. |
-| 3 | `data/open_calls.json` | OUTPUT: do not edit | Ships in port right now (visits not finished yet). |
-| 4 | `data/ships.json` | OUTPUT: do not edit | Name, size and type of every ship seen. |
-| 5 | `collector/collect.py` | Program | Listens to the feed and turns sightings into visits. |
-| 6 | `.github/workflows/collect.yml` | Schedule | Runs the program every hour for free. |
-| 7 | `tests/test_collect.py` | Check | Tests the visit rules with made up ships. |
+| 1 | `data/portwatch/status.json` | OUTPUT: do not edit | The last day PortWatch has data for. It runs 4 to 6 days behind today. |
+| 2 | `data/portwatch/chokepoints_weekly.csv` | OUTPUT: do not edit | Container ships through each chokepoint, per week. |
+| 3 | `data/portwatch/ports_weekly.csv` | OUTPUT: do not edit | Container ship calls, imports and exports (tonnes) per port, per week. Ports with no container ships that week are left out. |
+| 4 | `portwatch/fetch.py` | Program | Downloads the data and adds it up per week. |
+| 5 | `.github/workflows/portwatch.yml` | Schedule | Runs the download every day at 06:23 UTC, for free. |
+| 6 | `tests/` | Check | Tests the rules with made up data. |
 
-## The rules for a "visit"
+## Columns you will see
 
-| Rule | Value | Plain words |
+| Column | Meaning |
+|---|---|
+| `week_start` | The Monday the week starts on (weeks run Monday to Sunday). |
+| `days` | Days of data in that week. **Less than 7 means the week is not finished yet**, so do not compare it with full weeks. |
+| `container_calls` | Container ship visits to the port that week. |
+| `container_transits` | Container ships that passed through the chokepoint that week. |
+
+## Rules
+
+| Rule | Value | Where to change it |
 |---|---|---|
-| Stopped | speed 1 knot or less | Moving ships are passing through, not visiting. |
-| Big cargo only | AIS type 70 to 79, length 150 m or more | Ignores tugs, ferries and small boats. |
-| Arrival | first time seen stopped at the anchorage, or at a berth if it never waited | Times are accurate to about 1 hour. |
-| Berthed | first time seen stopped in the berth zone | |
-| Waiting hours | berthed minus arrival | 0 means it went straight in. This is port congestion. |
-| Departure | last time seen at berth, once it is gone for 4 runs in a row | Anchoring outside after the berth does not stretch the visit. |
-| Waited, never berthed | gone for 12 runs | Dropped: it probably went to another port. |
-| Ignore brief stops | seen at berth in fewer than 2 runs | Avoids counting a ship that only paused. |
+| History starts | week of 30 Dec 2024 | `START_WEEK` in `portwatch/fetch.py` |
+| Weeks refreshed every day | last 3 | `REFRESH_WEEKS` in `portwatch/fetch.py` |
+| Safety | if PortWatch sends an empty week, nothing is overwritten and the run fails (red ✗) | |
 
-The values sit at the top of `collector/collect.py`.
+## Paused: vessel by vessel tracking
 
-## Add a port
+`collector/`, `ports.csv` and `.github/workflows/collect.yml` track single ships (arrival, berthing, waiting time) from a live AIS feed. They are paused because aisstream.io stopped giving out new keys. To restart: add a key as the secret `AISSTREAM_API_KEY` and remove the `#` on the schedule lines in `collect.yml`.
 
-Add two rows to `ports.csv`, one per zone: `name, zone, lat_min, lat_max, lon_min, lon_max`, where zone is `berth` or `anchorage`. Keep the two rectangles apart. If a berth rectangle covers the anchorage, waiting ships count as berthed.
-
-## Needs
-
-A free aisstream.io API key, saved in GitHub as a secret named `AISSTREAM_API_KEY`.
+Data source: IMF PortWatch, portwatch.imf.org.
