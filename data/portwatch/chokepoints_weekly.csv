@@ -1,0 +1,2801 @@
+week_start,portid,portname,container_transits,container_capacity,all_transits,days
+2024-12-30,chokepoint1,Suez Canal,62,1240802,233,7
+2024-12-30,chokepoint10,Oresund Strait,32,65840,251,7
+2024-12-30,chokepoint11,Taiwan Strait,642,12881129,1809,7
+2024-12-30,chokepoint12,Korea Strait,371,7221031,1379,7
+2024-12-30,chokepoint13,Tsugaru Strait,40,1722095,231,7
+2024-12-30,chokepoint14,Luzon Strait,71,1784703,526,7
+2024-12-30,chokepoint15,Lombok Strait,1,0,275,7
+2024-12-30,chokepoint16,Ombai Strait,12,150267,84,7
+2024-12-30,chokepoint17,Bohai Strait,153,3348982,1237,7
+2024-12-30,chokepoint18,Torres Strait,9,220690,56,7
+2024-12-30,chokepoint19,Sunda Strait,20,393217,224,7
+2024-12-30,chokepoint2,Panama Canal,55,2108766,219,7
+2024-12-30,chokepoint20,Makassar Strait,14,158951,386,7
+2024-12-30,chokepoint21,Magellan Strait,3,79020,30,7
+2024-12-30,chokepoint22,Yucatan Channel,68,854868,332,7
+2024-12-30,chokepoint23,Windward Passage,49,1212342,95,7
+2024-12-30,chokepoint24,Mona Passage,28,489350,75,7
+2024-12-30,chokepoint25,Balabac Strait,9,52035,91,7
+2024-12-30,chokepoint26,Bering Strait,0,0,0,7
+2024-12-30,chokepoint27,Mindoro Strait,13,146521,306,7
+2024-12-30,chokepoint28,Kerch Strait,0,0,87,7
+2024-12-30,chokepoint3,Bosporus Strait,53,380665,648,7
+2024-12-30,chokepoint4,Bab el-Mandeb Strait,47,644328,228,7
+2024-12-30,chokepoint5,Malacca Strait,443,13520371,1634,7
+2024-12-30,chokepoint6,Strait of Hormuz,105,2973380,494,7
+2024-12-30,chokepoint7,Cape of Good Hope,136,8338474,567,7
+2024-12-30,chokepoint8,Gibraltar Strait,219,6109132,903,7
+2024-12-30,chokepoint9,Dover Strait,217,5745320,1074,7
+2025-01-06,chokepoint1,Suez Canal,68,1355520,267,7
+2025-01-06,chokepoint10,Oresund Strait,34,63567,306,7
+2025-01-06,chokepoint11,Taiwan Strait,627,13569619,1651,7
+2025-01-06,chokepoint12,Korea Strait,376,6851782,1434,7
+2025-01-06,chokepoint13,Tsugaru Strait,53,2249636,267,7
+2025-01-06,chokepoint14,Luzon Strait,62,1318541,512,7
+2025-01-06,chokepoint15,Lombok Strait,1,1947,262,7
+2025-01-06,chokepoint16,Ombai Strait,6,123205,57,7
+2025-01-06,chokepoint17,Bohai Strait,134,2325836,1170,7
+2025-01-06,chokepoint18,Torres Strait,10,250107,72,7
+2025-01-06,chokepoint19,Sunda Strait,21,363906,224,7
+2025-01-06,chokepoint2,Panama Canal,55,2210594,214,7
+2025-01-06,chokepoint20,Makassar Strait,9,112949,376,7
+2025-01-06,chokepoint21,Magellan Strait,2,38018,19,7
+2025-01-06,chokepoint22,Yucatan Channel,67,830677,332,7
+2025-01-06,chokepoint23,Windward Passage,64,1453820,110,7
+2025-01-06,chokepoint24,Mona Passage,17,329626,72,7
+2025-01-06,chokepoint25,Balabac Strait,6,64133,75,7
+2025-01-06,chokepoint26,Bering Strait,0,0,1,7
+2025-01-06,chokepoint27,Mindoro Strait,17,222746,262,7
+2025-01-06,chokepoint28,Kerch Strait,1,1478,105,7
+2025-01-06,chokepoint3,Bosporus Strait,70,490374,634,7
+2025-01-06,chokepoint4,Bab el-Mandeb Strait,48,584312,232,7
+2025-01-06,chokepoint5,Malacca Strait,430,12755019,1664,7
+2025-01-06,chokepoint6,Strait of Hormuz,98,2549439,485,7
+2025-01-06,chokepoint7,Cape of Good Hope,132,7975297,567,7
+2025-01-06,chokepoint8,Gibraltar Strait,204,6200106,903,7
+2025-01-06,chokepoint9,Dover Strait,245,6648507,1180,7
+2025-01-13,chokepoint1,Suez Canal,58,1264261,257,7
+2025-01-13,chokepoint10,Oresund Strait,39,101876,361,7
+2025-01-13,chokepoint11,Taiwan Strait,625,12385845,1663,7
+2025-01-13,chokepoint12,Korea Strait,407,7301408,1606,7
+2025-01-13,chokepoint13,Tsugaru Strait,50,2293159,276,7
+2025-01-13,chokepoint14,Luzon Strait,70,1186491,587,7
+2025-01-13,chokepoint15,Lombok Strait,2,5641,251,7
+2025-01-13,chokepoint16,Ombai Strait,10,164631,78,7
+2025-01-13,chokepoint17,Bohai Strait,149,2889649,1203,7
+2025-01-13,chokepoint18,Torres Strait,8,167422,55,7
+2025-01-13,chokepoint19,Sunda Strait,31,618354,243,7
+2025-01-13,chokepoint2,Panama Canal,54,1942793,205,7
+2025-01-13,chokepoint20,Makassar Strait,5,44125,379,7
+2025-01-13,chokepoint21,Magellan Strait,3,41596,24,7
+2025-01-13,chokepoint22,Yucatan Channel,64,616970,324,7
+2025-01-13,chokepoint23,Windward Passage,58,1317213,106,7
+2025-01-13,chokepoint24,Mona Passage,23,443652,72,7
+2025-01-13,chokepoint25,Balabac Strait,6,36362,63,7
+2025-01-13,chokepoint26,Bering Strait,0,0,0,7
+2025-01-13,chokepoint27,Mindoro Strait,10,84064,288,7
+2025-01-13,chokepoint28,Kerch Strait,0,0,89,7
+2025-01-13,chokepoint3,Bosporus Strait,64,408699,612,7
+2025-01-13,chokepoint4,Bab el-Mandeb Strait,54,751951,226,7
+2025-01-13,chokepoint5,Malacca Strait,428,12909595,1536,7
+2025-01-13,chokepoint6,Strait of Hormuz,98,2578821,493,7
+2025-01-13,chokepoint7,Cape of Good Hope,129,7967279,565,7
+2025-01-13,chokepoint8,Gibraltar Strait,234,6980225,930,7
+2025-01-13,chokepoint9,Dover Strait,240,6807263,1242,7
+2025-01-20,chokepoint1,Suez Canal,67,1580098,257,7
+2025-01-20,chokepoint10,Oresund Strait,33,71046,338,7
+2025-01-20,chokepoint11,Taiwan Strait,624,12119807,1631,7
+2025-01-20,chokepoint12,Korea Strait,411,6450013,1647,7
+2025-01-20,chokepoint13,Tsugaru Strait,56,2045511,303,7
+2025-01-20,chokepoint14,Luzon Strait,46,1046814,450,7
+2025-01-20,chokepoint15,Lombok Strait,1,2074,206,7
+2025-01-20,chokepoint16,Ombai Strait,10,121517,63,7
+2025-01-20,chokepoint17,Bohai Strait,152,2699589,1172,7
+2025-01-20,chokepoint18,Torres Strait,9,175210,72,7
+2025-01-20,chokepoint19,Sunda Strait,20,471952,231,7
+2025-01-20,chokepoint2,Panama Canal,59,2303548,207,7
+2025-01-20,chokepoint20,Makassar Strait,11,135503,325,7
+2025-01-20,chokepoint21,Magellan Strait,2,43743,19,7
+2025-01-20,chokepoint22,Yucatan Channel,72,876171,317,7
+2025-01-20,chokepoint23,Windward Passage,46,1117861,97,7
+2025-01-20,chokepoint24,Mona Passage,16,295267,67,7
+2025-01-20,chokepoint25,Balabac Strait,9,66017,77,7
+2025-01-20,chokepoint26,Bering Strait,0,0,0,7
+2025-01-20,chokepoint27,Mindoro Strait,11,129042,241,7
+2025-01-20,chokepoint28,Kerch Strait,0,0,5,7
+2025-01-20,chokepoint3,Bosporus Strait,79,511376,694,7
+2025-01-20,chokepoint4,Bab el-Mandeb Strait,56,670764,225,7
+2025-01-20,chokepoint5,Malacca Strait,425,12064621,1637,7
+2025-01-20,chokepoint6,Strait of Hormuz,92,2210092,500,7
+2025-01-20,chokepoint7,Cape of Good Hope,147,8966637,648,7
+2025-01-20,chokepoint8,Gibraltar Strait,206,6474505,862,7
+2025-01-20,chokepoint9,Dover Strait,219,5603202,1064,7
+2025-01-27,chokepoint1,Suez Canal,68,1276811,256,7
+2025-01-27,chokepoint10,Oresund Strait,34,94621,319,7
+2025-01-27,chokepoint11,Taiwan Strait,599,12408913,1517,7
+2025-01-27,chokepoint12,Korea Strait,358,6561905,1447,7
+2025-01-27,chokepoint13,Tsugaru Strait,56,2436570,298,7
+2025-01-27,chokepoint14,Luzon Strait,43,919696,476,7
+2025-01-27,chokepoint15,Lombok Strait,2,2764,248,7
+2025-01-27,chokepoint16,Ombai Strait,9,123917,70,7
+2025-01-27,chokepoint17,Bohai Strait,121,2061779,923,7
+2025-01-27,chokepoint18,Torres Strait,10,246606,64,7
+2025-01-27,chokepoint19,Sunda Strait,15,294013,219,7
+2025-01-27,chokepoint2,Panama Canal,60,2191990,207,7
+2025-01-27,chokepoint20,Makassar Strait,9,103474,398,7
+2025-01-27,chokepoint21,Magellan Strait,2,44587,30,7
+2025-01-27,chokepoint22,Yucatan Channel,69,745361,314,7
+2025-01-27,chokepoint23,Windward Passage,46,884639,98,7
+2025-01-27,chokepoint24,Mona Passage,20,432423,79,7
+2025-01-27,chokepoint25,Balabac Strait,5,33676,84,7
+2025-01-27,chokepoint26,Bering Strait,0,0,1,7
+2025-01-27,chokepoint27,Mindoro Strait,10,127250,289,7
+2025-01-27,chokepoint28,Kerch Strait,0,0,1,7
+2025-01-27,chokepoint3,Bosporus Strait,68,453536,620,7
+2025-01-27,chokepoint4,Bab el-Mandeb Strait,57,832521,232,7
+2025-01-27,chokepoint5,Malacca Strait,384,11849766,1541,7
+2025-01-27,chokepoint6,Strait of Hormuz,102,2939260,488,7
+2025-01-27,chokepoint7,Cape of Good Hope,136,7818522,570,7
+2025-01-27,chokepoint8,Gibraltar Strait,213,6764828,888,7
+2025-01-27,chokepoint9,Dover Strait,264,7646294,1176,7
+2025-02-03,chokepoint1,Suez Canal,64,1532774,217,7
+2025-02-03,chokepoint10,Oresund Strait,39,85129,340,7
+2025-02-03,chokepoint11,Taiwan Strait,581,12301788,1478,7
+2025-02-03,chokepoint12,Korea Strait,347,6524314,1316,7
+2025-02-03,chokepoint13,Tsugaru Strait,57,2271850,207,7
+2025-02-03,chokepoint14,Luzon Strait,39,1038231,393,7
+2025-02-03,chokepoint15,Lombok Strait,4,44027,233,7
+2025-02-03,chokepoint16,Ombai Strait,9,172496,76,7
+2025-02-03,chokepoint17,Bohai Strait,112,1909063,874,7
+2025-02-03,chokepoint18,Torres Strait,7,137954,59,7
+2025-02-03,chokepoint19,Sunda Strait,21,520882,204,7
+2025-02-03,chokepoint2,Panama Canal,49,1696367,221,7
+2025-02-03,chokepoint20,Makassar Strait,12,103038,343,7
+2025-02-03,chokepoint21,Magellan Strait,3,57977,31,7
+2025-02-03,chokepoint22,Yucatan Channel,70,847753,358,7
+2025-02-03,chokepoint23,Windward Passage,66,1960076,132,7
+2025-02-03,chokepoint24,Mona Passage,16,378661,60,7
+2025-02-03,chokepoint25,Balabac Strait,7,38453,77,7
+2025-02-03,chokepoint26,Bering Strait,0,0,0,7
+2025-02-03,chokepoint27,Mindoro Strait,12,113508,261,7
+2025-02-03,chokepoint28,Kerch Strait,0,0,6,7
+2025-02-03,chokepoint3,Bosporus Strait,70,460738,548,7
+2025-02-03,chokepoint4,Bab el-Mandeb Strait,44,553577,217,7
+2025-02-03,chokepoint5,Malacca Strait,400,11550043,1507,7
+2025-02-03,chokepoint6,Strait of Hormuz,101,2357344,488,7
+2025-02-03,chokepoint7,Cape of Good Hope,143,8274291,588,7
+2025-02-03,chokepoint8,Gibraltar Strait,263,8469606,1023,7
+2025-02-03,chokepoint9,Dover Strait,259,7101351,1359,7
+2025-02-10,chokepoint1,Suez Canal,68,1569157,265,7
+2025-02-10,chokepoint10,Oresund Strait,43,95653,342,7
+2025-02-10,chokepoint11,Taiwan Strait,556,9148509,1582,7
+2025-02-10,chokepoint12,Korea Strait,366,6063365,1429,7
+2025-02-10,chokepoint13,Tsugaru Strait,53,1654049,290,7
+2025-02-10,chokepoint14,Luzon Strait,59,1239713,501,7
+2025-02-10,chokepoint15,Lombok Strait,3,19416,229,7
+2025-02-10,chokepoint16,Ombai Strait,9,165998,69,7
+2025-02-10,chokepoint17,Bohai Strait,139,2732926,1124,7
+2025-02-10,chokepoint18,Torres Strait,8,174197,74,7
+2025-02-10,chokepoint19,Sunda Strait,24,558214,239,7
+2025-02-10,chokepoint2,Panama Canal,58,2230965,222,7
+2025-02-10,chokepoint20,Makassar Strait,9,100809,316,7
+2025-02-10,chokepoint21,Magellan Strait,3,37758,26,7
+2025-02-10,chokepoint22,Yucatan Channel,72,962891,330,7
+2025-02-10,chokepoint23,Windward Passage,48,994519,111,7
+2025-02-10,chokepoint24,Mona Passage,20,475102,58,7
+2025-02-10,chokepoint25,Balabac Strait,7,79340,68,7
+2025-02-10,chokepoint26,Bering Strait,0,0,1,7
+2025-02-10,chokepoint27,Mindoro Strait,16,134451,240,7
+2025-02-10,chokepoint28,Kerch Strait,0,0,12,7
+2025-02-10,chokepoint3,Bosporus Strait,58,423775,634,7
+2025-02-10,chokepoint4,Bab el-Mandeb Strait,48,576573,221,7
+2025-02-10,chokepoint5,Malacca Strait,434,12857296,1573,7
+2025-02-10,chokepoint6,Strait of Hormuz,107,2661287,598,7
+2025-02-10,chokepoint7,Cape of Good Hope,146,9423871,644,7
+2025-02-10,chokepoint8,Gibraltar Strait,220,6263267,921,7
+2025-02-10,chokepoint9,Dover Strait,257,6856030,1272,7
+2025-02-17,chokepoint1,Suez Canal,66,1372182,235,7
+2025-02-17,chokepoint10,Oresund Strait,34,82371,277,7
+2025-02-17,chokepoint11,Taiwan Strait,608,11795979,1599,7
+2025-02-17,chokepoint12,Korea Strait,386,5653971,1595,7
+2025-02-17,chokepoint13,Tsugaru Strait,73,2604131,344,7
+2025-02-17,chokepoint14,Luzon Strait,54,1227840,433,7
+2025-02-17,chokepoint15,Lombok Strait,1,1947,222,7
+2025-02-17,chokepoint16,Ombai Strait,7,98426,67,7
+2025-02-17,chokepoint17,Bohai Strait,147,2826296,1193,7
+2025-02-17,chokepoint18,Torres Strait,8,203850,63,7
+2025-02-17,chokepoint19,Sunda Strait,22,540291,215,7
+2025-02-17,chokepoint2,Panama Canal,51,1987939,215,7
+2025-02-17,chokepoint20,Makassar Strait,15,153660,324,7
+2025-02-17,chokepoint21,Magellan Strait,2,48209,27,7
+2025-02-17,chokepoint22,Yucatan Channel,71,912377,355,7
+2025-02-17,chokepoint23,Windward Passage,55,1258777,118,7
+2025-02-17,chokepoint24,Mona Passage,18,376427,73,7
+2025-02-17,chokepoint25,Balabac Strait,6,37506,72,7
+2025-02-17,chokepoint26,Bering Strait,0,0,1,7
+2025-02-17,chokepoint27,Mindoro Strait,15,124400,222,7
+2025-02-17,chokepoint28,Kerch Strait,0,0,78,7
+2025-02-17,chokepoint3,Bosporus Strait,57,379524,499,7
+2025-02-17,chokepoint4,Bab el-Mandeb Strait,59,878886,227,7
+2025-02-17,chokepoint5,Malacca Strait,437,11280314,1568,7
+2025-02-17,chokepoint6,Strait of Hormuz,130,3153223,565,7
+2025-02-17,chokepoint7,Cape of Good Hope,140,8191983,637,7
+2025-02-17,chokepoint8,Gibraltar Strait,209,6862164,935,7
+2025-02-17,chokepoint9,Dover Strait,234,6101793,1189,7
+2025-02-24,chokepoint1,Suez Canal,57,1226003,246,7
+2025-02-24,chokepoint10,Oresund Strait,35,73286,314,7
+2025-02-24,chokepoint11,Taiwan Strait,605,11665912,1612,7
+2025-02-24,chokepoint12,Korea Strait,381,6503112,1545,7
+2025-02-24,chokepoint13,Tsugaru Strait,62,2367208,312,7
+2025-02-24,chokepoint14,Luzon Strait,43,971431,376,7
+2025-02-24,chokepoint15,Lombok Strait,2,2893,254,7
+2025-02-24,chokepoint16,Ombai Strait,11,119507,74,7
+2025-02-24,chokepoint17,Bohai Strait,142,2701197,1109,7
+2025-02-24,chokepoint18,Torres Strait,10,186953,78,7
+2025-02-24,chokepoint19,Sunda Strait,22,565785,204,7
+2025-02-24,chokepoint2,Panama Canal,55,1917835,227,7
+2025-02-24,chokepoint20,Makassar Strait,8,73070,329,7
+2025-02-24,chokepoint21,Magellan Strait,2,37775,28,7
+2025-02-24,chokepoint22,Yucatan Channel,75,826436,362,7
+2025-02-24,chokepoint23,Windward Passage,47,1095607,99,7
+2025-02-24,chokepoint24,Mona Passage,25,589054,73,7
+2025-02-24,chokepoint25,Balabac Strait,7,112815,61,7
+2025-02-24,chokepoint26,Bering Strait,0,0,0,7
+2025-02-24,chokepoint27,Mindoro Strait,12,112644,226,7
+2025-02-24,chokepoint28,Kerch Strait,0,0,93,7
+2025-02-24,chokepoint3,Bosporus Strait,71,565856,721,7
+2025-02-24,chokepoint4,Bab el-Mandeb Strait,44,570386,223,7
+2025-02-24,chokepoint5,Malacca Strait,437,12134898,1561,7
+2025-02-24,chokepoint6,Strait of Hormuz,75,1610532,424,7
+2025-02-24,chokepoint7,Cape of Good Hope,138,8782410,614,7
+2025-02-24,chokepoint8,Gibraltar Strait,246,6802661,972,7
+2025-02-24,chokepoint9,Dover Strait,273,8041631,1333,7
+2025-03-03,chokepoint1,Suez Canal,63,1486657,263,7
+2025-03-03,chokepoint10,Oresund Strait,40,96369,340,7
+2025-03-03,chokepoint11,Taiwan Strait,632,12602896,1616,7
+2025-03-03,chokepoint12,Korea Strait,382,6194309,1548,7
+2025-03-03,chokepoint13,Tsugaru Strait,58,2359473,300,7
+2025-03-03,chokepoint14,Luzon Strait,52,1269229,449,7
+2025-03-03,chokepoint15,Lombok Strait,1,2201,270,7
+2025-03-03,chokepoint16,Ombai Strait,7,69726,62,7
+2025-03-03,chokepoint17,Bohai Strait,158,3045903,1201,7
+2025-03-03,chokepoint18,Torres Strait,4,73080,61,7
+2025-03-03,chokepoint19,Sunda Strait,25,434282,212,7
+2025-03-03,chokepoint2,Panama Canal,53,1939010,223,7
+2025-03-03,chokepoint20,Makassar Strait,10,96174,305,7
+2025-03-03,chokepoint21,Magellan Strait,2,46026,23,7
+2025-03-03,chokepoint22,Yucatan Channel,67,959504,329,7
+2025-03-03,chokepoint23,Windward Passage,47,1258832,117,7
+2025-03-03,chokepoint24,Mona Passage,19,515854,77,7
+2025-03-03,chokepoint25,Balabac Strait,7,50749,77,7
+2025-03-03,chokepoint26,Bering Strait,0,0,0,7
+2025-03-03,chokepoint27,Mindoro Strait,14,150815,222,7
+2025-03-03,chokepoint28,Kerch Strait,1,13260,66,7
+2025-03-03,chokepoint3,Bosporus Strait,55,349254,590,7
+2025-03-03,chokepoint4,Bab el-Mandeb Strait,51,580409,226,7
+2025-03-03,chokepoint5,Malacca Strait,398,12731407,1510,7
+2025-03-03,chokepoint6,Strait of Hormuz,100,2379363,573,7
+2025-03-03,chokepoint7,Cape of Good Hope,133,7838978,608,7
+2025-03-03,chokepoint8,Gibraltar Strait,224,6916928,920,7
+2025-03-03,chokepoint9,Dover Strait,272,6606781,1305,7
+2025-03-10,chokepoint1,Suez Canal,71,1492418,268,7
+2025-03-10,chokepoint10,Oresund Strait,41,98220,393,7
+2025-03-10,chokepoint11,Taiwan Strait,604,12019141,1660,7
+2025-03-10,chokepoint12,Korea Strait,408,6832945,1545,7
+2025-03-10,chokepoint13,Tsugaru Strait,43,1809796,247,7
+2025-03-10,chokepoint14,Luzon Strait,44,1295665,423,7
+2025-03-10,chokepoint15,Lombok Strait,1,692,246,7
+2025-03-10,chokepoint16,Ombai Strait,8,150673,64,7
+2025-03-10,chokepoint17,Bohai Strait,132,2580587,1126,7
+2025-03-10,chokepoint18,Torres Strait,6,143065,77,7
+2025-03-10,chokepoint19,Sunda Strait,29,786942,212,7
+2025-03-10,chokepoint2,Panama Canal,53,1879234,207,7
+2025-03-10,chokepoint20,Makassar Strait,10,93793,326,7
+2025-03-10,chokepoint21,Magellan Strait,2,37110,18,7
+2025-03-10,chokepoint22,Yucatan Channel,68,758948,326,7
+2025-03-10,chokepoint23,Windward Passage,51,998088,115,7
+2025-03-10,chokepoint24,Mona Passage,22,477277,77,7
+2025-03-10,chokepoint25,Balabac Strait,4,22817,56,7
+2025-03-10,chokepoint26,Bering Strait,0,0,0,7
+2025-03-10,chokepoint27,Mindoro Strait,13,130353,274,7
+2025-03-10,chokepoint28,Kerch Strait,0,0,75,7
+2025-03-10,chokepoint3,Bosporus Strait,82,527744,666,7
+2025-03-10,chokepoint4,Bab el-Mandeb Strait,52,726748,234,7
+2025-03-10,chokepoint5,Malacca Strait,400,11904742,1579,7
+2025-03-10,chokepoint6,Strait of Hormuz,136,3520948,609,7
+2025-03-10,chokepoint7,Cape of Good Hope,138,8265388,532,7
+2025-03-10,chokepoint8,Gibraltar Strait,241,7957733,974,7
+2025-03-10,chokepoint9,Dover Strait,246,7378896,1174,7
+2025-03-17,chokepoint1,Suez Canal,54,1164381,256,7
+2025-03-17,chokepoint10,Oresund Strait,31,63908,345,7
+2025-03-17,chokepoint11,Taiwan Strait,667,12728341,1792,7
+2025-03-17,chokepoint12,Korea Strait,442,7367021,1697,7
+2025-03-17,chokepoint13,Tsugaru Strait,75,3057927,308,7
+2025-03-17,chokepoint14,Luzon Strait,53,1200721,428,7
+2025-03-17,chokepoint15,Lombok Strait,1,2201,271,7
+2025-03-17,chokepoint16,Ombai Strait,12,211673,81,7
+2025-03-17,chokepoint17,Bohai Strait,150,3324251,1287,7
+2025-03-17,chokepoint18,Torres Strait,11,281971,74,7
+2025-03-17,chokepoint19,Sunda Strait,20,476735,219,7
+2025-03-17,chokepoint2,Panama Canal,50,1943726,230,7
+2025-03-17,chokepoint20,Makassar Strait,12,126102,359,7
+2025-03-17,chokepoint21,Magellan Strait,2,43098,29,7
+2025-03-17,chokepoint22,Yucatan Channel,71,947361,347,7
+2025-03-17,chokepoint23,Windward Passage,54,1266559,116,7
+2025-03-17,chokepoint24,Mona Passage,18,385237,74,7
+2025-03-17,chokepoint25,Balabac Strait,7,49038,60,7
+2025-03-17,chokepoint26,Bering Strait,0,0,1,7
+2025-03-17,chokepoint27,Mindoro Strait,12,106956,255,7
+2025-03-17,chokepoint28,Kerch Strait,0,0,80,7
+2025-03-17,chokepoint3,Bosporus Strait,71,490646,658,7
+2025-03-17,chokepoint4,Bab el-Mandeb Strait,50,648402,239,7
+2025-03-17,chokepoint5,Malacca Strait,408,11383828,1570,7
+2025-03-17,chokepoint6,Strait of Hormuz,123,2967809,608,7
+2025-03-17,chokepoint7,Cape of Good Hope,136,8228189,540,7
+2025-03-17,chokepoint8,Gibraltar Strait,235,7847096,917,7
+2025-03-17,chokepoint9,Dover Strait,247,6284578,1211,7
+2025-03-24,chokepoint1,Suez Canal,58,1397895,267,7
+2025-03-24,chokepoint10,Oresund Strait,37,85970,345,7
+2025-03-24,chokepoint11,Taiwan Strait,647,13866176,1673,7
+2025-03-24,chokepoint12,Korea Strait,428,7531081,1653,7
+2025-03-24,chokepoint13,Tsugaru Strait,77,3011849,324,7
+2025-03-24,chokepoint14,Luzon Strait,56,1206660,506,7
+2025-03-24,chokepoint15,Lombok Strait,0,0,275,7
+2025-03-24,chokepoint16,Ombai Strait,9,138646,92,7
+2025-03-24,chokepoint17,Bohai Strait,164,3524073,1276,7
+2025-03-24,chokepoint18,Torres Strait,11,219443,83,7
+2025-03-24,chokepoint19,Sunda Strait,21,466344,203,7
+2025-03-24,chokepoint2,Panama Canal,52,1823091,212,7
+2025-03-24,chokepoint20,Makassar Strait,13,149793,314,7
+2025-03-24,chokepoint21,Magellan Strait,2,36282,23,7
+2025-03-24,chokepoint22,Yucatan Channel,71,958339,341,7
+2025-03-24,chokepoint23,Windward Passage,61,1187030,113,7
+2025-03-24,chokepoint24,Mona Passage,19,442911,88,7
+2025-03-24,chokepoint25,Balabac Strait,5,30168,95,7
+2025-03-24,chokepoint26,Bering Strait,0,0,0,7
+2025-03-24,chokepoint27,Mindoro Strait,15,164730,238,7
+2025-03-24,chokepoint28,Kerch Strait,0,0,83,7
+2025-03-24,chokepoint3,Bosporus Strait,62,408942,614,7
+2025-03-24,chokepoint4,Bab el-Mandeb Strait,48,715540,218,7
+2025-03-24,chokepoint5,Malacca Strait,432,13493170,1649,7
+2025-03-24,chokepoint6,Strait of Hormuz,114,3006127,581,7
+2025-03-24,chokepoint7,Cape of Good Hope,134,8300245,571,7
+2025-03-24,chokepoint8,Gibraltar Strait,248,7258980,1030,7
+2025-03-24,chokepoint9,Dover Strait,262,6796833,1313,7
+2025-03-31,chokepoint1,Suez Canal,67,1229289,257,7
+2025-03-31,chokepoint10,Oresund Strait,40,100186,335,7
+2025-03-31,chokepoint11,Taiwan Strait,666,13368214,1852,7
+2025-03-31,chokepoint12,Korea Strait,408,7600381,1574,7
+2025-03-31,chokepoint13,Tsugaru Strait,79,3185094,349,7
+2025-03-31,chokepoint14,Luzon Strait,54,1321229,473,7
+2025-03-31,chokepoint15,Lombok Strait,1,20450,250,7
+2025-03-31,chokepoint16,Ombai Strait,11,195855,78,7
+2025-03-31,chokepoint17,Bohai Strait,147,3049020,1197,7
+2025-03-31,chokepoint18,Torres Strait,9,175737,71,7
+2025-03-31,chokepoint19,Sunda Strait,23,536299,187,7
+2025-03-31,chokepoint2,Panama Canal,54,2101717,222,7
+2025-03-31,chokepoint20,Makassar Strait,8,62247,317,7
+2025-03-31,chokepoint21,Magellan Strait,3,51231,30,7
+2025-03-31,chokepoint22,Yucatan Channel,63,746908,313,7
+2025-03-31,chokepoint23,Windward Passage,62,1463515,129,7
+2025-03-31,chokepoint24,Mona Passage,24,600318,91,7
+2025-03-31,chokepoint25,Balabac Strait,4,25321,65,7
+2025-03-31,chokepoint26,Bering Strait,0,0,1,7
+2025-03-31,chokepoint27,Mindoro Strait,10,88036,247,7
+2025-03-31,chokepoint28,Kerch Strait,1,0,78,7
+2025-03-31,chokepoint3,Bosporus Strait,62,417410,552,7
+2025-03-31,chokepoint4,Bab el-Mandeb Strait,51,743432,241,7
+2025-03-31,chokepoint5,Malacca Strait,424,12589769,1584,7
+2025-03-31,chokepoint6,Strait of Hormuz,154,3862214,781,7
+2025-03-31,chokepoint7,Cape of Good Hope,138,8731996,559,7
+2025-03-31,chokepoint8,Gibraltar Strait,220,7144555,952,7
+2025-03-31,chokepoint9,Dover Strait,256,7299362,1313,7
+2025-04-07,chokepoint1,Suez Canal,61,1432086,275,7
+2025-04-07,chokepoint10,Oresund Strait,37,61843,316,7
+2025-04-07,chokepoint11,Taiwan Strait,640,12918621,1691,7
+2025-04-07,chokepoint12,Korea Strait,378,7244761,1559,7
+2025-04-07,chokepoint13,Tsugaru Strait,86,3565587,345,7
+2025-04-07,chokepoint14,Luzon Strait,45,911954,445,7
+2025-04-07,chokepoint15,Lombok Strait,1,1695,261,7
+2025-04-07,chokepoint16,Ombai Strait,8,112740,86,7
+2025-04-07,chokepoint17,Bohai Strait,117,2107332,989,7
+2025-04-07,chokepoint18,Torres Strait,7,169704,77,7
+2025-04-07,chokepoint19,Sunda Strait,21,438832,223,7
+2025-04-07,chokepoint2,Panama Canal,57,2300311,219,7
+2025-04-07,chokepoint20,Makassar Strait,8,44511,308,7
+2025-04-07,chokepoint21,Magellan Strait,2,37186,23,7
+2025-04-07,chokepoint22,Yucatan Channel,81,1038037,361,7
+2025-04-07,chokepoint23,Windward Passage,56,1194814,114,7
+2025-04-07,chokepoint24,Mona Passage,23,623189,90,7
+2025-04-07,chokepoint25,Balabac Strait,6,34479,67,7
+2025-04-07,chokepoint26,Bering Strait,0,0,0,7
+2025-04-07,chokepoint27,Mindoro Strait,17,156834,239,7
+2025-04-07,chokepoint28,Kerch Strait,0,0,51,7
+2025-04-07,chokepoint3,Bosporus Strait,74,530113,733,7
+2025-04-07,chokepoint4,Bab el-Mandeb Strait,44,483540,237,7
+2025-04-07,chokepoint5,Malacca Strait,421,13182745,1637,7
+2025-04-07,chokepoint6,Strait of Hormuz,142,3550513,718,7
+2025-04-07,chokepoint7,Cape of Good Hope,128,7853867,589,7
+2025-04-07,chokepoint8,Gibraltar Strait,247,7614720,957,7
+2025-04-07,chokepoint9,Dover Strait,278,7740051,1257,7
+2025-04-14,chokepoint1,Suez Canal,63,1185630,249,7
+2025-04-14,chokepoint10,Oresund Strait,40,79657,327,7
+2025-04-14,chokepoint11,Taiwan Strait,630,13121719,1758,7
+2025-04-14,chokepoint12,Korea Strait,400,6763009,1624,7
+2025-04-14,chokepoint13,Tsugaru Strait,76,3063551,289,7
+2025-04-14,chokepoint14,Luzon Strait,57,1563427,514,7
+2025-04-14,chokepoint15,Lombok Strait,1,1947,239,7
+2025-04-14,chokepoint16,Ombai Strait,6,59919,58,7
+2025-04-14,chokepoint17,Bohai Strait,203,4050086,1355,7
+2025-04-14,chokepoint18,Torres Strait,10,223303,69,7
+2025-04-14,chokepoint19,Sunda Strait,22,477245,203,7
+2025-04-14,chokepoint2,Panama Canal,61,2375740,229,7
+2025-04-14,chokepoint20,Makassar Strait,10,107404,285,7
+2025-04-14,chokepoint21,Magellan Strait,2,22948,22,7
+2025-04-14,chokepoint22,Yucatan Channel,60,702900,305,7
+2025-04-14,chokepoint23,Windward Passage,56,1224960,121,7
+2025-04-14,chokepoint24,Mona Passage,24,646794,88,7
+2025-04-14,chokepoint25,Balabac Strait,5,57638,59,7
+2025-04-14,chokepoint26,Bering Strait,0,0,0,7
+2025-04-14,chokepoint27,Mindoro Strait,7,87951,203,7
+2025-04-14,chokepoint28,Kerch Strait,0,0,26,7
+2025-04-14,chokepoint3,Bosporus Strait,69,466816,715,7
+2025-04-14,chokepoint4,Bab el-Mandeb Strait,48,649172,210,7
+2025-04-14,chokepoint5,Malacca Strait,422,12790417,1634,7
+2025-04-14,chokepoint6,Strait of Hormuz,124,3300849,594,7
+2025-04-14,chokepoint7,Cape of Good Hope,135,8490671,584,7
+2025-04-14,chokepoint8,Gibraltar Strait,243,7108336,898,7
+2025-04-14,chokepoint9,Dover Strait,268,7355335,1228,7
+2025-04-21,chokepoint1,Suez Canal,66,1423613,255,7
+2025-04-21,chokepoint10,Oresund Strait,38,84253,311,7
+2025-04-21,chokepoint11,Taiwan Strait,702,13961695,1794,7
+2025-04-21,chokepoint12,Korea Strait,399,6669507,1602,7
+2025-04-21,chokepoint13,Tsugaru Strait,69,2688231,309,7
+2025-04-21,chokepoint14,Luzon Strait,66,1687781,524,7
+2025-04-21,chokepoint15,Lombok Strait,0,0,250,7
+2025-04-21,chokepoint16,Ombai Strait,5,66432,64,7
+2025-04-21,chokepoint17,Bohai Strait,144,2952064,1300,7
+2025-04-21,chokepoint18,Torres Strait,9,175785,67,7
+2025-04-21,chokepoint19,Sunda Strait,21,428815,194,7
+2025-04-21,chokepoint2,Panama Canal,60,2104746,215,7
+2025-04-21,chokepoint20,Makassar Strait,12,97822,324,7
+2025-04-21,chokepoint21,Magellan Strait,3,41283,38,7
+2025-04-21,chokepoint22,Yucatan Channel,81,971133,340,7
+2025-04-21,chokepoint23,Windward Passage,54,1198492,101,7
+2025-04-21,chokepoint24,Mona Passage,19,401555,67,7
+2025-04-21,chokepoint25,Balabac Strait,7,49496,55,7
+2025-04-21,chokepoint26,Bering Strait,0,0,0,7
+2025-04-21,chokepoint27,Mindoro Strait,11,88081,245,7
+2025-04-21,chokepoint28,Kerch Strait,0,0,53,7
+2025-04-21,chokepoint3,Bosporus Strait,61,472011,618,7
+2025-04-21,chokepoint4,Bab el-Mandeb Strait,51,594456,239,7
+2025-04-21,chokepoint5,Malacca Strait,421,12370983,1605,7
+2025-04-21,chokepoint6,Strait of Hormuz,142,3228565,766,7
+2025-04-21,chokepoint7,Cape of Good Hope,144,9049445,618,7
+2025-04-21,chokepoint8,Gibraltar Strait,235,7198292,982,7
+2025-04-21,chokepoint9,Dover Strait,258,7692840,1198,7
+2025-04-28,chokepoint1,Suez Canal,60,988756,255,7
+2025-04-28,chokepoint10,Oresund Strait,36,70772,311,7
+2025-04-28,chokepoint11,Taiwan Strait,670,14104578,1819,7
+2025-04-28,chokepoint12,Korea Strait,405,8024698,1564,7
+2025-04-28,chokepoint13,Tsugaru Strait,83,3240178,313,7
+2025-04-28,chokepoint14,Luzon Strait,49,903411,476,7
+2025-04-28,chokepoint15,Lombok Strait,1,1443,251,7
+2025-04-28,chokepoint16,Ombai Strait,9,162194,65,7
+2025-04-28,chokepoint17,Bohai Strait,146,2895007,1270,7
+2025-04-28,chokepoint18,Torres Strait,8,200752,64,7
+2025-04-28,chokepoint19,Sunda Strait,21,504677,223,7
+2025-04-28,chokepoint2,Panama Canal,58,2148031,220,7
+2025-04-28,chokepoint20,Makassar Strait,11,119176,307,7
+2025-04-28,chokepoint21,Magellan Strait,2,46389,30,7
+2025-04-28,chokepoint22,Yucatan Channel,66,722053,333,7
+2025-04-28,chokepoint23,Windward Passage,63,1615449,116,7
+2025-04-28,chokepoint24,Mona Passage,29,844485,85,7
+2025-04-28,chokepoint25,Balabac Strait,4,25297,64,7
+2025-04-28,chokepoint26,Bering Strait,0,0,1,7
+2025-04-28,chokepoint27,Mindoro Strait,10,112238,238,7
+2025-04-28,chokepoint28,Kerch Strait,0,0,18,7
+2025-04-28,chokepoint3,Bosporus Strait,66,378296,590,7
+2025-04-28,chokepoint4,Bab el-Mandeb Strait,44,707534,223,7
+2025-04-28,chokepoint5,Malacca Strait,445,13986072,1658,7
+2025-04-28,chokepoint6,Strait of Hormuz,140,3372948,685,7
+2025-04-28,chokepoint7,Cape of Good Hope,124,8255118,551,7
+2025-04-28,chokepoint8,Gibraltar Strait,230,6765396,971,7
+2025-04-28,chokepoint9,Dover Strait,252,6188671,1232,7
+2025-05-05,chokepoint1,Suez Canal,66,1491548,241,7
+2025-05-05,chokepoint10,Oresund Strait,38,70380,338,7
+2025-05-05,chokepoint11,Taiwan Strait,690,13947197,1802,7
+2025-05-05,chokepoint12,Korea Strait,404,7555355,1541,7
+2025-05-05,chokepoint13,Tsugaru Strait,81,3142713,331,7
+2025-05-05,chokepoint14,Luzon Strait,42,701837,447,7
+2025-05-05,chokepoint15,Lombok Strait,2,4009,240,7
+2025-05-05,chokepoint16,Ombai Strait,8,136330,68,7
+2025-05-05,chokepoint17,Bohai Strait,149,2632657,1196,7
+2025-05-05,chokepoint18,Torres Strait,6,102794,59,7
+2025-05-05,chokepoint19,Sunda Strait,23,384807,245,7
+2025-05-05,chokepoint2,Panama Canal,60,2156113,219,7
+2025-05-05,chokepoint20,Makassar Strait,14,126922,324,7
+2025-05-05,chokepoint21,Magellan Strait,3,47112,29,7
+2025-05-05,chokepoint22,Yucatan Channel,72,1032223,330,7
+2025-05-05,chokepoint23,Windward Passage,56,1159225,109,7
+2025-05-05,chokepoint24,Mona Passage,23,650901,75,7
+2025-05-05,chokepoint25,Balabac Strait,3,3109,74,7
+2025-05-05,chokepoint26,Bering Strait,1,5906,1,7
+2025-05-05,chokepoint27,Mindoro Strait,14,130383,227,7
+2025-05-05,chokepoint28,Kerch Strait,1,6655,130,7
+2025-05-05,chokepoint3,Bosporus Strait,71,512372,712,7
+2025-05-05,chokepoint4,Bab el-Mandeb Strait,40,525856,225,7
+2025-05-05,chokepoint5,Malacca Strait,441,13373686,1659,7
+2025-05-05,chokepoint6,Strait of Hormuz,146,3393795,685,7
+2025-05-05,chokepoint7,Cape of Good Hope,130,7770022,633,7
+2025-05-05,chokepoint8,Gibraltar Strait,248,6935418,981,7
+2025-05-05,chokepoint9,Dover Strait,271,7287935,1248,7
+2025-05-12,chokepoint1,Suez Canal,72,1311542,274,7
+2025-05-12,chokepoint10,Oresund Strait,48,101343,343,7
+2025-05-12,chokepoint11,Taiwan Strait,644,12721960,1756,7
+2025-05-12,chokepoint12,Korea Strait,377,6521595,1549,7
+2025-05-12,chokepoint13,Tsugaru Strait,78,3292699,344,7
+2025-05-12,chokepoint14,Luzon Strait,54,1233747,385,7
+2025-05-12,chokepoint15,Lombok Strait,0,0,244,7
+2025-05-12,chokepoint16,Ombai Strait,9,153918,74,7
+2025-05-12,chokepoint17,Bohai Strait,152,2560129,1163,7
+2025-05-12,chokepoint18,Torres Strait,12,249372,67,7
+2025-05-12,chokepoint19,Sunda Strait,24,455415,226,7
+2025-05-12,chokepoint2,Panama Canal,52,1679320,204,7
+2025-05-12,chokepoint20,Makassar Strait,14,153860,294,7
+2025-05-12,chokepoint21,Magellan Strait,2,53207,23,7
+2025-05-12,chokepoint22,Yucatan Channel,70,898083,355,7
+2025-05-12,chokepoint23,Windward Passage,50,930532,103,7
+2025-05-12,chokepoint24,Mona Passage,31,768630,93,7
+2025-05-12,chokepoint25,Balabac Strait,4,25554,61,7
+2025-05-12,chokepoint26,Bering Strait,0,0,0,7
+2025-05-12,chokepoint27,Mindoro Strait,15,142649,227,7
+2025-05-12,chokepoint28,Kerch Strait,0,0,93,7
+2025-05-12,chokepoint3,Bosporus Strait,79,576851,654,7
+2025-05-12,chokepoint4,Bab el-Mandeb Strait,53,789288,238,7
+2025-05-12,chokepoint5,Malacca Strait,453,14584147,1641,7
+2025-05-12,chokepoint6,Strait of Hormuz,149,3741389,749,7
+2025-05-12,chokepoint7,Cape of Good Hope,183,11665618,765,7
+2025-05-12,chokepoint8,Gibraltar Strait,225,7179245,936,7
+2025-05-12,chokepoint9,Dover Strait,263,7197500,1252,7
+2025-05-19,chokepoint1,Suez Canal,60,1305723,268,7
+2025-05-19,chokepoint10,Oresund Strait,25,49185,336,7
+2025-05-19,chokepoint11,Taiwan Strait,626,12539339,1773,7
+2025-05-19,chokepoint12,Korea Strait,406,7197458,1563,7
+2025-05-19,chokepoint13,Tsugaru Strait,78,3014461,338,7
+2025-05-19,chokepoint14,Luzon Strait,52,1121461,428,7
+2025-05-19,chokepoint15,Lombok Strait,1,1695,279,7
+2025-05-19,chokepoint16,Ombai Strait,5,67527,63,7
+2025-05-19,chokepoint17,Bohai Strait,158,3000113,1279,7
+2025-05-19,chokepoint18,Torres Strait,7,159050,66,7
+2025-05-19,chokepoint19,Sunda Strait,25,593852,218,7
+2025-05-19,chokepoint2,Panama Canal,60,2119450,220,7
+2025-05-19,chokepoint20,Makassar Strait,12,82190,326,7
+2025-05-19,chokepoint21,Magellan Strait,2,41220,34,7
+2025-05-19,chokepoint22,Yucatan Channel,68,830742,309,7
+2025-05-19,chokepoint23,Windward Passage,46,778483,107,7
+2025-05-19,chokepoint24,Mona Passage,22,718717,78,7
+2025-05-19,chokepoint25,Balabac Strait,5,29231,51,7
+2025-05-19,chokepoint26,Bering Strait,0,0,0,7
+2025-05-19,chokepoint27,Mindoro Strait,9,38980,208,7
+2025-05-19,chokepoint28,Kerch Strait,4,41444,109,7
+2025-05-19,chokepoint3,Bosporus Strait,70,538070,643,7
+2025-05-19,chokepoint4,Bab el-Mandeb Strait,47,602122,242,7
+2025-05-19,chokepoint5,Malacca Strait,435,13107101,1686,7
+2025-05-19,chokepoint6,Strait of Hormuz,152,3798625,777,7
+2025-05-19,chokepoint7,Cape of Good Hope,130,7843214,553,7
+2025-05-19,chokepoint8,Gibraltar Strait,250,7299980,974,7
+2025-05-19,chokepoint9,Dover Strait,278,7612170,1283,7
+2025-05-26,chokepoint1,Suez Canal,62,1423346,256,7
+2025-05-26,chokepoint10,Oresund Strait,42,71328,330,7
+2025-05-26,chokepoint11,Taiwan Strait,683,14632623,1804,7
+2025-05-26,chokepoint12,Korea Strait,430,8001759,1716,7
+2025-05-26,chokepoint13,Tsugaru Strait,88,3315889,368,7
+2025-05-26,chokepoint14,Luzon Strait,49,1294658,475,7
+2025-05-26,chokepoint15,Lombok Strait,3,7976,243,7
+2025-05-26,chokepoint16,Ombai Strait,10,188590,80,7
+2025-05-26,chokepoint17,Bohai Strait,151,2760695,1288,7
+2025-05-26,chokepoint18,Torres Strait,10,287248,75,7
+2025-05-26,chokepoint19,Sunda Strait,28,481797,233,7
+2025-05-26,chokepoint2,Panama Canal,54,1774160,188,7
+2025-05-26,chokepoint20,Makassar Strait,13,196281,315,7
+2025-05-26,chokepoint21,Magellan Strait,2,53229,22,7
+2025-05-26,chokepoint22,Yucatan Channel,77,789356,312,7
+2025-05-26,chokepoint23,Windward Passage,59,1234482,114,7
+2025-05-26,chokepoint24,Mona Passage,26,614887,75,7
+2025-05-26,chokepoint25,Balabac Strait,6,90254,57,7
+2025-05-26,chokepoint26,Bering Strait,0,0,3,7
+2025-05-26,chokepoint27,Mindoro Strait,10,117262,223,7
+2025-05-26,chokepoint28,Kerch Strait,1,0,96,7
+2025-05-26,chokepoint3,Bosporus Strait,76,495642,592,7
+2025-05-26,chokepoint4,Bab el-Mandeb Strait,48,626993,237,7
+2025-05-26,chokepoint5,Malacca Strait,431,13619894,1610,7
+2025-05-26,chokepoint6,Strait of Hormuz,150,3611730,708,7
+2025-05-26,chokepoint7,Cape of Good Hope,118,7826553,601,7
+2025-05-26,chokepoint8,Gibraltar Strait,245,6921828,932,7
+2025-05-26,chokepoint9,Dover Strait,257,6641914,1205,7
+2025-06-02,chokepoint1,Suez Canal,66,1319655,240,7
+2025-06-02,chokepoint10,Oresund Strait,46,98790,337,7
+2025-06-02,chokepoint11,Taiwan Strait,665,13944142,1873,7
+2025-06-02,chokepoint12,Korea Strait,426,7862227,1611,7
+2025-06-02,chokepoint13,Tsugaru Strait,85,3480237,370,7
+2025-06-02,chokepoint14,Luzon Strait,50,1124900,440,7
+2025-06-02,chokepoint15,Lombok Strait,1,1821,278,7
+2025-06-02,chokepoint16,Ombai Strait,7,145725,73,7
+2025-06-02,chokepoint17,Bohai Strait,139,2631618,1180,7
+2025-06-02,chokepoint18,Torres Strait,9,191995,67,7
+2025-06-02,chokepoint19,Sunda Strait,20,458248,204,7
+2025-06-02,chokepoint2,Panama Canal,49,1828772,221,7
+2025-06-02,chokepoint20,Makassar Strait,14,72297,310,7
+2025-06-02,chokepoint21,Magellan Strait,2,47706,31,7
+2025-06-02,chokepoint22,Yucatan Channel,74,862938,345,7
+2025-06-02,chokepoint23,Windward Passage,52,866266,112,7
+2025-06-02,chokepoint24,Mona Passage,27,587702,80,7
+2025-06-02,chokepoint25,Balabac Strait,3,69149,58,7
+2025-06-02,chokepoint26,Bering Strait,0,0,0,7
+2025-06-02,chokepoint27,Mindoro Strait,11,164877,251,7
+2025-06-02,chokepoint28,Kerch Strait,1,921,89,7
+2025-06-02,chokepoint3,Bosporus Strait,82,574496,714,7
+2025-06-02,chokepoint4,Bab el-Mandeb Strait,55,819054,247,7
+2025-06-02,chokepoint5,Malacca Strait,450,13872528,1616,7
+2025-06-02,chokepoint6,Strait of Hormuz,122,3330608,667,7
+2025-06-02,chokepoint7,Cape of Good Hope,174,10408371,702,7
+2025-06-02,chokepoint8,Gibraltar Strait,216,6477307,940,7
+2025-06-02,chokepoint9,Dover Strait,257,6079598,1258,7
+2025-06-09,chokepoint1,Suez Canal,68,1313828,281,7
+2025-06-09,chokepoint10,Oresund Strait,36,61944,324,7
+2025-06-09,chokepoint11,Taiwan Strait,602,12828001,1644,7
+2025-06-09,chokepoint12,Korea Strait,404,6884879,1523,7
+2025-06-09,chokepoint13,Tsugaru Strait,91,3408436,387,7
+2025-06-09,chokepoint14,Luzon Strait,75,1500042,553,7
+2025-06-09,chokepoint15,Lombok Strait,1,556,262,7
+2025-06-09,chokepoint16,Ombai Strait,8,161253,77,7
+2025-06-09,chokepoint17,Bohai Strait,152,2408345,1209,7
+2025-06-09,chokepoint18,Torres Strait,7,167987,79,7
+2025-06-09,chokepoint19,Sunda Strait,24,539123,242,7
+2025-06-09,chokepoint2,Panama Canal,49,1766779,208,7
+2025-06-09,chokepoint20,Makassar Strait,18,142620,317,7
+2025-06-09,chokepoint21,Magellan Strait,2,39424,31,7
+2025-06-09,chokepoint22,Yucatan Channel,68,766256,333,7
+2025-06-09,chokepoint23,Windward Passage,62,1293086,116,7
+2025-06-09,chokepoint24,Mona Passage,26,706864,79,7
+2025-06-09,chokepoint25,Balabac Strait,4,24554,75,7
+2025-06-09,chokepoint26,Bering Strait,0,0,0,7
+2025-06-09,chokepoint27,Mindoro Strait,11,93866,200,7
+2025-06-09,chokepoint28,Kerch Strait,3,27265,99,7
+2025-06-09,chokepoint3,Bosporus Strait,81,570963,619,7
+2025-06-09,chokepoint4,Bab el-Mandeb Strait,46,652929,249,7
+2025-06-09,chokepoint5,Malacca Strait,442,12713500,1644,7
+2025-06-09,chokepoint6,Strait of Hormuz,152,3661841,764,7
+2025-06-09,chokepoint7,Cape of Good Hope,157,9190811,639,7
+2025-06-09,chokepoint8,Gibraltar Strait,244,7866687,963,7
+2025-06-09,chokepoint9,Dover Strait,254,6847686,1218,7
+2025-06-16,chokepoint1,Suez Canal,63,1408987,258,7
+2025-06-16,chokepoint10,Oresund Strait,45,90802,334,7
+2025-06-16,chokepoint11,Taiwan Strait,716,14315357,1813,7
+2025-06-16,chokepoint12,Korea Strait,404,6864758,1591,7
+2025-06-16,chokepoint13,Tsugaru Strait,87,3490729,351,7
+2025-06-16,chokepoint14,Luzon Strait,56,1172823,521,7
+2025-06-16,chokepoint15,Lombok Strait,1,2044,251,7
+2025-06-16,chokepoint16,Ombai Strait,8,162952,83,7
+2025-06-16,chokepoint17,Bohai Strait,137,2349558,1245,7
+2025-06-16,chokepoint18,Torres Strait,5,146968,62,7
+2025-06-16,chokepoint19,Sunda Strait,31,662690,222,7
+2025-06-16,chokepoint2,Panama Canal,57,1971048,199,7
+2025-06-16,chokepoint20,Makassar Strait,15,117305,283,7
+2025-06-16,chokepoint21,Magellan Strait,2,36183,32,7
+2025-06-16,chokepoint22,Yucatan Channel,63,793545,309,7
+2025-06-16,chokepoint23,Windward Passage,53,854850,109,7
+2025-06-16,chokepoint24,Mona Passage,25,515950,85,7
+2025-06-16,chokepoint25,Balabac Strait,7,76158,64,7
+2025-06-16,chokepoint26,Bering Strait,0,0,0,7
+2025-06-16,chokepoint27,Mindoro Strait,16,125348,219,7
+2025-06-16,chokepoint28,Kerch Strait,2,8208,75,7
+2025-06-16,chokepoint3,Bosporus Strait,69,439629,622,7
+2025-06-16,chokepoint4,Bab el-Mandeb Strait,38,478404,183,7
+2025-06-16,chokepoint5,Malacca Strait,424,12989507,1638,7
+2025-06-16,chokepoint6,Strait of Hormuz,151,3547493,724,7
+2025-06-16,chokepoint7,Cape of Good Hope,159,9575017,622,7
+2025-06-16,chokepoint8,Gibraltar Strait,239,6723750,945,7
+2025-06-16,chokepoint9,Dover Strait,272,7536905,1250,7
+2025-06-23,chokepoint1,Suez Canal,58,1465163,247,7
+2025-06-23,chokepoint10,Oresund Strait,37,78065,304,7
+2025-06-23,chokepoint11,Taiwan Strait,653,13866852,1844,7
+2025-06-23,chokepoint12,Korea Strait,418,7743542,1643,7
+2025-06-23,chokepoint13,Tsugaru Strait,105,3971128,353,7
+2025-06-23,chokepoint14,Luzon Strait,58,1541590,498,7
+2025-06-23,chokepoint15,Lombok Strait,2,2074,266,7
+2025-06-23,chokepoint16,Ombai Strait,9,160571,85,7
+2025-06-23,chokepoint17,Bohai Strait,159,2682231,1280,7
+2025-06-23,chokepoint18,Torres Strait,12,286288,68,7
+2025-06-23,chokepoint19,Sunda Strait,20,446811,205,7
+2025-06-23,chokepoint2,Panama Canal,51,2099378,208,7
+2025-06-23,chokepoint20,Makassar Strait,11,90780,308,7
+2025-06-23,chokepoint21,Magellan Strait,2,61639,25,7
+2025-06-23,chokepoint22,Yucatan Channel,67,906543,323,7
+2025-06-23,chokepoint23,Windward Passage,59,1294655,115,7
+2025-06-23,chokepoint24,Mona Passage,21,609295,63,7
+2025-06-23,chokepoint25,Balabac Strait,8,77844,62,7
+2025-06-23,chokepoint26,Bering Strait,0,0,3,7
+2025-06-23,chokepoint27,Mindoro Strait,9,128588,215,7
+2025-06-23,chokepoint28,Kerch Strait,2,21270,112,7
+2025-06-23,chokepoint3,Bosporus Strait,72,462671,629,7
+2025-06-23,chokepoint4,Bab el-Mandeb Strait,45,668902,202,7
+2025-06-23,chokepoint5,Malacca Strait,435,13961770,1624,7
+2025-06-23,chokepoint6,Strait of Hormuz,145,3403192,720,7
+2025-06-23,chokepoint7,Cape of Good Hope,123,7916183,573,7
+2025-06-23,chokepoint8,Gibraltar Strait,222,6742255,897,7
+2025-06-23,chokepoint9,Dover Strait,268,6401992,1253,7
+2025-06-30,chokepoint1,Suez Canal,56,1029982,262,7
+2025-06-30,chokepoint10,Oresund Strait,44,94300,333,7
+2025-06-30,chokepoint11,Taiwan Strait,569,11543492,1503,7
+2025-06-30,chokepoint12,Korea Strait,403,7164128,1600,7
+2025-06-30,chokepoint13,Tsugaru Strait,102,3886672,398,7
+2025-06-30,chokepoint14,Luzon Strait,78,1803151,525,7
+2025-06-30,chokepoint15,Lombok Strait,1,2074,245,7
+2025-06-30,chokepoint16,Ombai Strait,5,68612,68,7
+2025-06-30,chokepoint17,Bohai Strait,144,2717413,1222,7
+2025-06-30,chokepoint18,Torres Strait,9,206464,65,7
+2025-06-30,chokepoint19,Sunda Strait,26,473283,223,7
+2025-06-30,chokepoint2,Panama Canal,60,2154114,221,7
+2025-06-30,chokepoint20,Makassar Strait,13,100637,295,7
+2025-06-30,chokepoint21,Magellan Strait,2,48015,38,7
+2025-06-30,chokepoint22,Yucatan Channel,69,876261,328,7
+2025-06-30,chokepoint23,Windward Passage,52,1207720,114,7
+2025-06-30,chokepoint24,Mona Passage,22,637150,74,7
+2025-06-30,chokepoint25,Balabac Strait,3,40096,66,7
+2025-06-30,chokepoint26,Bering Strait,0,0,4,7
+2025-06-30,chokepoint27,Mindoro Strait,14,134445,224,7
+2025-06-30,chokepoint28,Kerch Strait,0,0,107,7
+2025-06-30,chokepoint3,Bosporus Strait,65,397507,636,7
+2025-06-30,chokepoint4,Bab el-Mandeb Strait,40,473075,224,7
+2025-06-30,chokepoint5,Malacca Strait,437,13227110,1691,7
+2025-06-30,chokepoint6,Strait of Hormuz,119,2810496,624,7
+2025-06-30,chokepoint7,Cape of Good Hope,150,9337109,732,7
+2025-06-30,chokepoint8,Gibraltar Strait,226,6619910,944,7
+2025-06-30,chokepoint9,Dover Strait,251,6452590,1205,7
+2025-07-07,chokepoint1,Suez Canal,63,1348857,268,7
+2025-07-07,chokepoint10,Oresund Strait,36,71014,317,7
+2025-07-07,chokepoint11,Taiwan Strait,744,15200211,1912,7
+2025-07-07,chokepoint12,Korea Strait,417,7651855,1565,7
+2025-07-07,chokepoint13,Tsugaru Strait,100,3672639,391,7
+2025-07-07,chokepoint14,Luzon Strait,73,1652279,516,7
+2025-07-07,chokepoint15,Lombok Strait,2,4757,219,7
+2025-07-07,chokepoint16,Ombai Strait,9,137209,83,7
+2025-07-07,chokepoint17,Bohai Strait,140,2684291,1189,7
+2025-07-07,chokepoint18,Torres Strait,11,238046,73,7
+2025-07-07,chokepoint19,Sunda Strait,18,365451,244,7
+2025-07-07,chokepoint2,Panama Canal,48,1856826,236,7
+2025-07-07,chokepoint20,Makassar Strait,14,153403,266,7
+2025-07-07,chokepoint21,Magellan Strait,2,57295,37,7
+2025-07-07,chokepoint22,Yucatan Channel,65,943621,316,7
+2025-07-07,chokepoint23,Windward Passage,59,1280213,123,7
+2025-07-07,chokepoint24,Mona Passage,27,589325,75,7
+2025-07-07,chokepoint25,Balabac Strait,4,74449,55,7
+2025-07-07,chokepoint26,Bering Strait,0,0,8,7
+2025-07-07,chokepoint27,Mindoro Strait,12,144634,218,7
+2025-07-07,chokepoint28,Kerch Strait,0,0,88,7
+2025-07-07,chokepoint3,Bosporus Strait,65,461343,631,7
+2025-07-07,chokepoint4,Bab el-Mandeb Strait,54,808424,245,7
+2025-07-07,chokepoint5,Malacca Strait,417,12314605,1609,7
+2025-07-07,chokepoint6,Strait of Hormuz,122,2674312,635,7
+2025-07-07,chokepoint7,Cape of Good Hope,146,9120010,693,7
+2025-07-07,chokepoint8,Gibraltar Strait,232,7005224,950,7
+2025-07-07,chokepoint9,Dover Strait,266,7292740,1192,7
+2025-07-14,chokepoint1,Suez Canal,59,1137233,258,7
+2025-07-14,chokepoint10,Oresund Strait,44,78938,340,7
+2025-07-14,chokepoint11,Taiwan Strait,671,13536261,1829,7
+2025-07-14,chokepoint12,Korea Strait,431,7724970,1560,7
+2025-07-14,chokepoint13,Tsugaru Strait,85,3714216,354,7
+2025-07-14,chokepoint14,Luzon Strait,58,1195256,463,7
+2025-07-14,chokepoint15,Lombok Strait,2,4727,240,7
+2025-07-14,chokepoint16,Ombai Strait,10,185334,79,7
+2025-07-14,chokepoint17,Bohai Strait,140,2775958,1232,7
+2025-07-14,chokepoint18,Torres Strait,6,187003,60,7
+2025-07-14,chokepoint19,Sunda Strait,21,526287,211,7
+2025-07-14,chokepoint2,Panama Canal,56,2050256,229,7
+2025-07-14,chokepoint20,Makassar Strait,12,109240,313,7
+2025-07-14,chokepoint21,Magellan Strait,2,33256,47,7
+2025-07-14,chokepoint22,Yucatan Channel,66,844536,323,7
+2025-07-14,chokepoint23,Windward Passage,62,1160474,115,7
+2025-07-14,chokepoint24,Mona Passage,27,682868,78,7
+2025-07-14,chokepoint25,Balabac Strait,7,79507,81,7
+2025-07-14,chokepoint26,Bering Strait,1,3365,12,7
+2025-07-14,chokepoint27,Mindoro Strait,14,142393,227,7
+2025-07-14,chokepoint28,Kerch Strait,2,3586,83,7
+2025-07-14,chokepoint3,Bosporus Strait,64,347309,644,7
+2025-07-14,chokepoint4,Bab el-Mandeb Strait,35,503756,193,7
+2025-07-14,chokepoint5,Malacca Strait,454,13762107,1703,7
+2025-07-14,chokepoint6,Strait of Hormuz,144,3484318,731,7
+2025-07-14,chokepoint7,Cape of Good Hope,160,9430225,695,7
+2025-07-14,chokepoint8,Gibraltar Strait,234,6708982,973,7
+2025-07-14,chokepoint9,Dover Strait,257,7247751,1191,7
+2025-07-21,chokepoint1,Suez Canal,70,1508913,281,7
+2025-07-21,chokepoint10,Oresund Strait,45,82631,342,7
+2025-07-21,chokepoint11,Taiwan Strait,668,13751024,1921,7
+2025-07-21,chokepoint12,Korea Strait,432,7511916,1574,7
+2025-07-21,chokepoint13,Tsugaru Strait,121,4497840,410,7
+2025-07-21,chokepoint14,Luzon Strait,37,1038007,401,7
+2025-07-21,chokepoint15,Lombok Strait,1,1711,213,7
+2025-07-21,chokepoint16,Ombai Strait,8,132411,75,7
+2025-07-21,chokepoint17,Bohai Strait,162,3416604,1234,7
+2025-07-21,chokepoint18,Torres Strait,6,140478,66,7
+2025-07-21,chokepoint19,Sunda Strait,25,598635,272,7
+2025-07-21,chokepoint2,Panama Canal,52,1867020,207,7
+2025-07-21,chokepoint20,Makassar Strait,10,123440,333,7
+2025-07-21,chokepoint21,Magellan Strait,2,52714,38,7
+2025-07-21,chokepoint22,Yucatan Channel,65,811211,317,7
+2025-07-21,chokepoint23,Windward Passage,61,1221977,112,7
+2025-07-21,chokepoint24,Mona Passage,29,653186,91,7
+2025-07-21,chokepoint25,Balabac Strait,7,86643,73,7
+2025-07-21,chokepoint26,Bering Strait,0,0,9,7
+2025-07-21,chokepoint27,Mindoro Strait,10,117994,219,7
+2025-07-21,chokepoint28,Kerch Strait,6,42293,124,7
+2025-07-21,chokepoint3,Bosporus Strait,70,435541,661,7
+2025-07-21,chokepoint4,Bab el-Mandeb Strait,54,726034,228,7
+2025-07-21,chokepoint5,Malacca Strait,418,11665815,1649,7
+2025-07-21,chokepoint6,Strait of Hormuz,118,2593925,649,7
+2025-07-21,chokepoint7,Cape of Good Hope,144,8700668,658,7
+2025-07-21,chokepoint8,Gibraltar Strait,245,6948510,975,7
+2025-07-21,chokepoint9,Dover Strait,255,6754111,1195,7
+2025-07-28,chokepoint1,Suez Canal,57,1233627,267,7
+2025-07-28,chokepoint10,Oresund Strait,42,65069,298,7
+2025-07-28,chokepoint11,Taiwan Strait,610,12630888,1680,7
+2025-07-28,chokepoint12,Korea Strait,433,7542149,1592,7
+2025-07-28,chokepoint13,Tsugaru Strait,107,4135994,373,7
+2025-07-28,chokepoint14,Luzon Strait,35,804575,392,7
+2025-07-28,chokepoint15,Lombok Strait,3,5411,269,7
+2025-07-28,chokepoint16,Ombai Strait,9,208256,55,7
+2025-07-28,chokepoint17,Bohai Strait,141,2434772,1111,7
+2025-07-28,chokepoint18,Torres Strait,9,217504,57,7
+2025-07-28,chokepoint19,Sunda Strait,24,528419,226,7
+2025-07-28,chokepoint2,Panama Canal,60,2162402,211,7
+2025-07-28,chokepoint20,Makassar Strait,12,105023,356,7
+2025-07-28,chokepoint21,Magellan Strait,2,60156,29,7
+2025-07-28,chokepoint22,Yucatan Channel,69,994856,356,7
+2025-07-28,chokepoint23,Windward Passage,61,1350459,124,7
+2025-07-28,chokepoint24,Mona Passage,28,588083,75,7
+2025-07-28,chokepoint25,Balabac Strait,3,58084,77,7
+2025-07-28,chokepoint26,Bering Strait,3,29808,17,7
+2025-07-28,chokepoint27,Mindoro Strait,10,119852,235,7
+2025-07-28,chokepoint28,Kerch Strait,2,19389,113,7
+2025-07-28,chokepoint3,Bosporus Strait,69,522281,641,7
+2025-07-28,chokepoint4,Bab el-Mandeb Strait,50,746901,221,7
+2025-07-28,chokepoint5,Malacca Strait,434,14016984,1601,7
+2025-07-28,chokepoint6,Strait of Hormuz,129,3579197,664,7
+2025-07-28,chokepoint7,Cape of Good Hope,159,10009526,666,7
+2025-07-28,chokepoint8,Gibraltar Strait,235,6639688,942,7
+2025-07-28,chokepoint9,Dover Strait,263,6309307,1197,7
+2025-08-04,chokepoint1,Suez Canal,66,1341315,266,7
+2025-08-04,chokepoint10,Oresund Strait,46,80820,334,7
+2025-08-04,chokepoint11,Taiwan Strait,707,14958598,1877,7
+2025-08-04,chokepoint12,Korea Strait,378,6142120,1518,7
+2025-08-04,chokepoint13,Tsugaru Strait,92,3096356,353,7
+2025-08-04,chokepoint14,Luzon Strait,42,916680,467,7
+2025-08-04,chokepoint15,Lombok Strait,1,2074,215,7
+2025-08-04,chokepoint16,Ombai Strait,7,187373,68,7
+2025-08-04,chokepoint17,Bohai Strait,144,2602789,1215,7
+2025-08-04,chokepoint18,Torres Strait,8,189419,65,7
+2025-08-04,chokepoint19,Sunda Strait,20,399864,226,7
+2025-08-04,chokepoint2,Panama Canal,49,1808255,215,7
+2025-08-04,chokepoint20,Makassar Strait,11,82240,308,7
+2025-08-04,chokepoint21,Magellan Strait,2,45800,35,7
+2025-08-04,chokepoint22,Yucatan Channel,66,741350,339,7
+2025-08-04,chokepoint23,Windward Passage,59,1099381,112,7
+2025-08-04,chokepoint24,Mona Passage,24,499467,73,7
+2025-08-04,chokepoint25,Balabac Strait,5,96682,57,7
+2025-08-04,chokepoint26,Bering Strait,0,0,9,7
+2025-08-04,chokepoint27,Mindoro Strait,11,74561,239,7
+2025-08-04,chokepoint28,Kerch Strait,1,4110,105,7
+2025-08-04,chokepoint3,Bosporus Strait,61,381262,588,7
+2025-08-04,chokepoint4,Bab el-Mandeb Strait,44,650358,248,7
+2025-08-04,chokepoint5,Malacca Strait,434,12617489,1632,7
+2025-08-04,chokepoint6,Strait of Hormuz,112,2892161,563,7
+2025-08-04,chokepoint7,Cape of Good Hope,116,7201862,608,7
+2025-08-04,chokepoint8,Gibraltar Strait,228,6539834,943,7
+2025-08-04,chokepoint9,Dover Strait,256,7028218,1205,7
+2025-08-11,chokepoint1,Suez Canal,58,1413031,261,7
+2025-08-11,chokepoint10,Oresund Strait,43,75426,340,7
+2025-08-11,chokepoint11,Taiwan Strait,665,14073318,1767,7
+2025-08-11,chokepoint12,Korea Strait,387,6520585,1487,7
+2025-08-11,chokepoint13,Tsugaru Strait,110,3887932,367,7
+2025-08-11,chokepoint14,Luzon Strait,61,1467417,456,7
+2025-08-11,chokepoint15,Lombok Strait,2,9353,233,7
+2025-08-11,chokepoint16,Ombai Strait,7,146461,73,7
+2025-08-11,chokepoint17,Bohai Strait,135,2405817,1191,7
+2025-08-11,chokepoint18,Torres Strait,9,280013,67,7
+2025-08-11,chokepoint19,Sunda Strait,23,596818,231,7
+2025-08-11,chokepoint2,Panama Canal,61,2319580,217,7
+2025-08-11,chokepoint20,Makassar Strait,11,95299,321,7
+2025-08-11,chokepoint21,Magellan Strait,2,50152,34,7
+2025-08-11,chokepoint22,Yucatan Channel,73,933067,362,7
+2025-08-11,chokepoint23,Windward Passage,67,1421847,122,7
+2025-08-11,chokepoint24,Mona Passage,29,566756,80,7
+2025-08-11,chokepoint25,Balabac Strait,4,74922,63,7
+2025-08-11,chokepoint26,Bering Strait,2,30232,19,7
+2025-08-11,chokepoint27,Mindoro Strait,16,114451,237,7
+2025-08-11,chokepoint28,Kerch Strait,2,15342,141,7
+2025-08-11,chokepoint3,Bosporus Strait,61,432162,598,7
+2025-08-11,chokepoint4,Bab el-Mandeb Strait,58,712219,247,7
+2025-08-11,chokepoint5,Malacca Strait,453,14239759,1706,7
+2025-08-11,chokepoint6,Strait of Hormuz,127,3265060,736,7
+2025-08-11,chokepoint7,Cape of Good Hope,170,10734231,752,7
+2025-08-11,chokepoint8,Gibraltar Strait,243,7003759,951,7
+2025-08-11,chokepoint9,Dover Strait,248,6173540,1176,7
+2025-08-18,chokepoint1,Suez Canal,68,1228116,293,7
+2025-08-18,chokepoint10,Oresund Strait,37,63763,345,7
+2025-08-18,chokepoint11,Taiwan Strait,683,13936357,1778,7
+2025-08-18,chokepoint12,Korea Strait,406,6588844,1520,7
+2025-08-18,chokepoint13,Tsugaru Strait,97,3454634,396,7
+2025-08-18,chokepoint14,Luzon Strait,48,1059367,445,7
+2025-08-18,chokepoint15,Lombok Strait,2,4358,256,7
+2025-08-18,chokepoint16,Ombai Strait,9,167372,78,7
+2025-08-18,chokepoint17,Bohai Strait,163,2724898,1224,7
+2025-08-18,chokepoint18,Torres Strait,7,159952,55,7
+2025-08-18,chokepoint19,Sunda Strait,31,666573,253,7
+2025-08-18,chokepoint2,Panama Canal,64,1999328,219,7
+2025-08-18,chokepoint20,Makassar Strait,12,90164,347,7
+2025-08-18,chokepoint21,Magellan Strait,2,50826,31,7
+2025-08-18,chokepoint22,Yucatan Channel,79,1066853,356,7
+2025-08-18,chokepoint23,Windward Passage,62,1145464,121,7
+2025-08-18,chokepoint24,Mona Passage,28,557256,55,7
+2025-08-18,chokepoint25,Balabac Strait,5,63024,51,7
+2025-08-18,chokepoint26,Bering Strait,2,23870,24,7
+2025-08-18,chokepoint27,Mindoro Strait,8,54438,252,7
+2025-08-18,chokepoint28,Kerch Strait,0,0,176,7
+2025-08-18,chokepoint3,Bosporus Strait,61,405724,690,7
+2025-08-18,chokepoint4,Bab el-Mandeb Strait,43,613113,216,7
+2025-08-18,chokepoint5,Malacca Strait,413,12396616,1675,7
+2025-08-18,chokepoint6,Strait of Hormuz,136,3651802,673,7
+2025-08-18,chokepoint7,Cape of Good Hope,124,7492509,632,7
+2025-08-18,chokepoint8,Gibraltar Strait,230,6189443,903,7
+2025-08-18,chokepoint9,Dover Strait,251,6727484,1201,7
+2025-08-25,chokepoint1,Suez Canal,57,1262351,257,7
+2025-08-25,chokepoint10,Oresund Strait,38,82875,345,7
+2025-08-25,chokepoint11,Taiwan Strait,674,14729323,1732,7
+2025-08-25,chokepoint12,Korea Strait,394,7106351,1499,7
+2025-08-25,chokepoint13,Tsugaru Strait,89,3316853,334,7
+2025-08-25,chokepoint14,Luzon Strait,52,1339028,453,7
+2025-08-25,chokepoint15,Lombok Strait,4,81960,248,7
+2025-08-25,chokepoint16,Ombai Strait,7,73253,76,7
+2025-08-25,chokepoint17,Bohai Strait,143,2496729,1201,7
+2025-08-25,chokepoint18,Torres Strait,7,152112,61,7
+2025-08-25,chokepoint19,Sunda Strait,20,374219,199,7
+2025-08-25,chokepoint2,Panama Canal,47,1687175,216,7
+2025-08-25,chokepoint20,Makassar Strait,14,157385,323,7
+2025-08-25,chokepoint21,Magellan Strait,2,40254,25,7
+2025-08-25,chokepoint22,Yucatan Channel,67,748191,351,7
+2025-08-25,chokepoint23,Windward Passage,58,1061563,121,7
+2025-08-25,chokepoint24,Mona Passage,21,442347,71,7
+2025-08-25,chokepoint25,Balabac Strait,3,64379,50,7
+2025-08-25,chokepoint26,Bering Strait,3,41030,24,7
+2025-08-25,chokepoint27,Mindoro Strait,10,70943,222,7
+2025-08-25,chokepoint28,Kerch Strait,0,0,141,7
+2025-08-25,chokepoint3,Bosporus Strait,65,435158,704,7
+2025-08-25,chokepoint4,Bab el-Mandeb Strait,44,612694,264,7
+2025-08-25,chokepoint5,Malacca Strait,469,14086459,1668,7
+2025-08-25,chokepoint6,Strait of Hormuz,125,3044424,701,7
+2025-08-25,chokepoint7,Cape of Good Hope,168,10776583,740,7
+2025-08-25,chokepoint8,Gibraltar Strait,218,6339348,894,7
+2025-08-25,chokepoint9,Dover Strait,240,5965748,1181,7
+2025-09-01,chokepoint1,Suez Canal,60,1466145,298,7
+2025-09-01,chokepoint10,Oresund Strait,47,93758,351,7
+2025-09-01,chokepoint11,Taiwan Strait,665,14018647,1799,7
+2025-09-01,chokepoint12,Korea Strait,433,7495567,1655,7
+2025-09-01,chokepoint13,Tsugaru Strait,106,3750212,359,7
+2025-09-01,chokepoint14,Luzon Strait,58,1083271,470,7
+2025-09-01,chokepoint15,Lombok Strait,2,16537,272,7
+2025-09-01,chokepoint16,Ombai Strait,9,89008,76,7
+2025-09-01,chokepoint17,Bohai Strait,167,3051830,1224,7
+2025-09-01,chokepoint18,Torres Strait,6,144818,63,7
+2025-09-01,chokepoint19,Sunda Strait,24,714853,252,7
+2025-09-01,chokepoint2,Panama Canal,54,2024544,220,7
+2025-09-01,chokepoint20,Makassar Strait,11,94995,327,7
+2025-09-01,chokepoint21,Magellan Strait,2,44330,34,7
+2025-09-01,chokepoint22,Yucatan Channel,69,1016503,344,7
+2025-09-01,chokepoint23,Windward Passage,51,942630,102,7
+2025-09-01,chokepoint24,Mona Passage,20,522259,70,7
+2025-09-01,chokepoint25,Balabac Strait,6,113625,66,7
+2025-09-01,chokepoint26,Bering Strait,3,44729,26,7
+2025-09-01,chokepoint27,Mindoro Strait,13,143360,229,7
+2025-09-01,chokepoint28,Kerch Strait,0,0,125,7
+2025-09-01,chokepoint3,Bosporus Strait,74,486832,707,7
+2025-09-01,chokepoint4,Bab el-Mandeb Strait,40,570058,239,7
+2025-09-01,chokepoint5,Malacca Strait,446,13962971,1696,7
+2025-09-01,chokepoint6,Strait of Hormuz,126,3167563,668,7
+2025-09-01,chokepoint7,Cape of Good Hope,149,8926606,644,7
+2025-09-01,chokepoint8,Gibraltar Strait,218,6628635,964,7
+2025-09-01,chokepoint9,Dover Strait,269,5879572,1225,7
+2025-09-08,chokepoint1,Suez Canal,76,1664438,315,7
+2025-09-08,chokepoint10,Oresund Strait,43,86084,305,7
+2025-09-08,chokepoint11,Taiwan Strait,626,13532688,1767,7
+2025-09-08,chokepoint12,Korea Strait,384,6992310,1472,7
+2025-09-08,chokepoint13,Tsugaru Strait,88,3173927,337,7
+2025-09-08,chokepoint14,Luzon Strait,51,1200000,436,7
+2025-09-08,chokepoint15,Lombok Strait,2,5196,243,7
+2025-09-08,chokepoint16,Ombai Strait,6,115525,74,7
+2025-09-08,chokepoint17,Bohai Strait,144,2979683,1242,7
+2025-09-08,chokepoint18,Torres Strait,10,239676,59,7
+2025-09-08,chokepoint19,Sunda Strait,26,527900,207,7
+2025-09-08,chokepoint2,Panama Canal,59,2181371,221,7
+2025-09-08,chokepoint20,Makassar Strait,14,108476,304,7
+2025-09-08,chokepoint21,Magellan Strait,3,67734,32,7
+2025-09-08,chokepoint22,Yucatan Channel,67,786237,348,7
+2025-09-08,chokepoint23,Windward Passage,66,1243083,120,7
+2025-09-08,chokepoint24,Mona Passage,29,769134,78,7
+2025-09-08,chokepoint25,Balabac Strait,4,60491,47,7
+2025-09-08,chokepoint26,Bering Strait,3,19605,29,7
+2025-09-08,chokepoint27,Mindoro Strait,14,127274,249,7
+2025-09-08,chokepoint28,Kerch Strait,1,4467,106,7
+2025-09-08,chokepoint3,Bosporus Strait,70,492337,635,7
+2025-09-08,chokepoint4,Bab el-Mandeb Strait,45,554461,249,7
+2025-09-08,chokepoint5,Malacca Strait,418,12177151,1702,7
+2025-09-08,chokepoint6,Strait of Hormuz,107,2950750,525,7
+2025-09-08,chokepoint7,Cape of Good Hope,161,9737527,673,7
+2025-09-08,chokepoint8,Gibraltar Strait,235,6187331,994,7
+2025-09-08,chokepoint9,Dover Strait,245,6709453,1186,7
+2025-09-15,chokepoint1,Suez Canal,57,1044407,273,7
+2025-09-15,chokepoint10,Oresund Strait,39,61599,363,7
+2025-09-15,chokepoint11,Taiwan Strait,621,12793678,1655,7
+2025-09-15,chokepoint12,Korea Strait,396,7339674,1588,7
+2025-09-15,chokepoint13,Tsugaru Strait,87,3118067,365,7
+2025-09-15,chokepoint14,Luzon Strait,54,1400992,429,7
+2025-09-15,chokepoint15,Lombok Strait,2,5751,272,7
+2025-09-15,chokepoint16,Ombai Strait,7,139357,72,7
+2025-09-15,chokepoint17,Bohai Strait,156,2724526,1162,7
+2025-09-15,chokepoint18,Torres Strait,6,137459,65,7
+2025-09-15,chokepoint19,Sunda Strait,20,504760,223,7
+2025-09-15,chokepoint2,Panama Canal,59,2206063,226,7
+2025-09-15,chokepoint20,Makassar Strait,9,68003,352,7
+2025-09-15,chokepoint21,Magellan Strait,2,26828,32,7
+2025-09-15,chokepoint22,Yucatan Channel,81,914371,363,7
+2025-09-15,chokepoint23,Windward Passage,62,1380846,105,7
+2025-09-15,chokepoint24,Mona Passage,21,544011,57,7
+2025-09-15,chokepoint25,Balabac Strait,6,92299,64,7
+2025-09-15,chokepoint26,Bering Strait,2,42130,20,7
+2025-09-15,chokepoint27,Mindoro Strait,8,63455,248,7
+2025-09-15,chokepoint28,Kerch Strait,0,0,180,7
+2025-09-15,chokepoint3,Bosporus Strait,80,466546,629,7
+2025-09-15,chokepoint4,Bab el-Mandeb Strait,50,674589,240,7
+2025-09-15,chokepoint5,Malacca Strait,440,13710172,1758,7
+2025-09-15,chokepoint6,Strait of Hormuz,117,2917630,611,7
+2025-09-15,chokepoint7,Cape of Good Hope,140,8714587,673,7
+2025-09-15,chokepoint8,Gibraltar Strait,230,6947356,946,7
+2025-09-15,chokepoint9,Dover Strait,248,7014889,1225,7
+2025-09-22,chokepoint1,Suez Canal,75,1525723,299,7
+2025-09-22,chokepoint10,Oresund Strait,39,97467,325,7
+2025-09-22,chokepoint11,Taiwan Strait,593,11710815,1549,7
+2025-09-22,chokepoint12,Korea Strait,414,7253121,1604,7
+2025-09-22,chokepoint13,Tsugaru Strait,107,3894737,383,7
+2025-09-22,chokepoint14,Luzon Strait,83,1980712,561,7
+2025-09-22,chokepoint15,Lombok Strait,1,2443,242,7
+2025-09-22,chokepoint16,Ombai Strait,8,102238,84,7
+2025-09-22,chokepoint17,Bohai Strait,149,2682386,1246,7
+2025-09-22,chokepoint18,Torres Strait,9,204687,66,7
+2025-09-22,chokepoint19,Sunda Strait,24,629874,229,7
+2025-09-22,chokepoint2,Panama Canal,59,2312493,223,7
+2025-09-22,chokepoint20,Makassar Strait,13,137964,314,7
+2025-09-22,chokepoint21,Magellan Strait,2,43473,29,7
+2025-09-22,chokepoint22,Yucatan Channel,75,1101813,355,7
+2025-09-22,chokepoint23,Windward Passage,63,1291837,124,7
+2025-09-22,chokepoint24,Mona Passage,25,433853,70,7
+2025-09-22,chokepoint25,Balabac Strait,4,15407,74,7
+2025-09-22,chokepoint26,Bering Strait,3,8514,25,7
+2025-09-22,chokepoint27,Mindoro Strait,10,93904,221,7
+2025-09-22,chokepoint28,Kerch Strait,2,0,129,7
+2025-09-22,chokepoint3,Bosporus Strait,64,416431,640,7
+2025-09-22,chokepoint4,Bab el-Mandeb Strait,41,516704,233,7
+2025-09-22,chokepoint5,Malacca Strait,418,12373302,1653,7
+2025-09-22,chokepoint6,Strait of Hormuz,113,2841107,605,7
+2025-09-22,chokepoint7,Cape of Good Hope,140,8455915,636,7
+2025-09-22,chokepoint8,Gibraltar Strait,219,6544004,974,7
+2025-09-22,chokepoint9,Dover Strait,266,6646289,1278,7
+2025-09-29,chokepoint1,Suez Canal,71,1328446,288,7
+2025-09-29,chokepoint10,Oresund Strait,36,81130,282,7
+2025-09-29,chokepoint11,Taiwan Strait,590,12810291,1678,7
+2025-09-29,chokepoint12,Korea Strait,367,6586412,1449,7
+2025-09-29,chokepoint13,Tsugaru Strait,70,2490165,338,7
+2025-09-29,chokepoint14,Luzon Strait,59,1521786,473,7
+2025-09-29,chokepoint15,Lombok Strait,3,34035,259,7
+2025-09-29,chokepoint16,Ombai Strait,8,39460,88,7
+2025-09-29,chokepoint17,Bohai Strait,128,2476864,1153,7
+2025-09-29,chokepoint18,Torres Strait,10,199936,75,7
+2025-09-29,chokepoint19,Sunda Strait,28,736144,256,7
+2025-09-29,chokepoint2,Panama Canal,56,1998336,219,7
+2025-09-29,chokepoint20,Makassar Strait,12,120869,329,7
+2025-09-29,chokepoint21,Magellan Strait,2,50189,28,7
+2025-09-29,chokepoint22,Yucatan Channel,77,1070366,352,7
+2025-09-29,chokepoint23,Windward Passage,55,1115354,111,7
+2025-09-29,chokepoint24,Mona Passage,19,348597,77,7
+2025-09-29,chokepoint25,Balabac Strait,4,57731,46,7
+2025-09-29,chokepoint26,Bering Strait,3,61592,25,7
+2025-09-29,chokepoint27,Mindoro Strait,11,168446,226,7
+2025-09-29,chokepoint28,Kerch Strait,2,3034,161,7
+2025-09-29,chokepoint3,Bosporus Strait,72,400581,708,7
+2025-09-29,chokepoint4,Bab el-Mandeb Strait,53,762429,236,7
+2025-09-29,chokepoint5,Malacca Strait,421,12070856,1634,7
+2025-09-29,chokepoint6,Strait of Hormuz,148,3801369,779,7
+2025-09-29,chokepoint7,Cape of Good Hope,147,9507100,708,7
+2025-09-29,chokepoint8,Gibraltar Strait,224,6397963,950,7
+2025-09-29,chokepoint9,Dover Strait,220,5964882,1144,7
+2025-10-06,chokepoint1,Suez Canal,67,1461034,273,7
+2025-10-06,chokepoint10,Oresund Strait,36,78686,323,7
+2025-10-06,chokepoint11,Taiwan Strait,637,13844009,1654,7
+2025-10-06,chokepoint12,Korea Strait,371,6535409,1514,7
+2025-10-06,chokepoint13,Tsugaru Strait,81,2945283,346,7
+2025-10-06,chokepoint14,Luzon Strait,57,1411665,484,7
+2025-10-06,chokepoint15,Lombok Strait,1,3113,254,7
+2025-10-06,chokepoint16,Ombai Strait,11,175365,93,7
+2025-10-06,chokepoint17,Bohai Strait,127,2265852,1057,7
+2025-10-06,chokepoint18,Torres Strait,9,217320,72,7
+2025-10-06,chokepoint19,Sunda Strait,15,323110,199,7
+2025-10-06,chokepoint2,Panama Canal,58,1954301,226,7
+2025-10-06,chokepoint20,Makassar Strait,10,89535,331,7
+2025-10-06,chokepoint21,Magellan Strait,3,60767,20,7
+2025-10-06,chokepoint22,Yucatan Channel,72,1060306,362,7
+2025-10-06,chokepoint23,Windward Passage,60,1135476,114,7
+2025-10-06,chokepoint24,Mona Passage,24,433293,90,7
+2025-10-06,chokepoint25,Balabac Strait,3,16160,56,7
+2025-10-06,chokepoint26,Bering Strait,1,3403,29,7
+2025-10-06,chokepoint27,Mindoro Strait,12,115465,228,7
+2025-10-06,chokepoint28,Kerch Strait,0,0,138,7
+2025-10-06,chokepoint3,Bosporus Strait,76,490493,670,7
+2025-10-06,chokepoint4,Bab el-Mandeb Strait,38,606395,238,7
+2025-10-06,chokepoint5,Malacca Strait,442,13568371,1718,7
+2025-10-06,chokepoint6,Strait of Hormuz,100,2794709,494,7
+2025-10-06,chokepoint7,Cape of Good Hope,145,8594960,705,7
+2025-10-06,chokepoint8,Gibraltar Strait,220,6706410,914,7
+2025-10-06,chokepoint9,Dover Strait,237,5681977,1234,7
+2025-10-13,chokepoint1,Suez Canal,74,1530203,306,7
+2025-10-13,chokepoint10,Oresund Strait,39,75229,338,7
+2025-10-13,chokepoint11,Taiwan Strait,564,11520959,1523,7
+2025-10-13,chokepoint12,Korea Strait,400,6900576,1526,7
+2025-10-13,chokepoint13,Tsugaru Strait,49,2106587,291,7
+2025-10-13,chokepoint14,Luzon Strait,79,1803194,469,7
+2025-10-13,chokepoint15,Lombok Strait,2,19662,269,7
+2025-10-13,chokepoint16,Ombai Strait,5,130031,66,7
+2025-10-13,chokepoint17,Bohai Strait,159,3330566,1186,7
+2025-10-13,chokepoint18,Torres Strait,7,173542,64,7
+2025-10-13,chokepoint19,Sunda Strait,28,685710,230,7
+2025-10-13,chokepoint2,Panama Canal,52,1857084,228,7
+2025-10-13,chokepoint20,Makassar Strait,13,153586,353,7
+2025-10-13,chokepoint21,Magellan Strait,2,30607,32,7
+2025-10-13,chokepoint22,Yucatan Channel,74,884432,333,7
+2025-10-13,chokepoint23,Windward Passage,56,1154923,109,7
+2025-10-13,chokepoint24,Mona Passage,20,500689,78,7
+2025-10-13,chokepoint25,Balabac Strait,7,78464,71,7
+2025-10-13,chokepoint26,Bering Strait,1,6589,13,7
+2025-10-13,chokepoint27,Mindoro Strait,6,49307,222,7
+2025-10-13,chokepoint28,Kerch Strait,0,0,176,7
+2025-10-13,chokepoint3,Bosporus Strait,77,481608,709,7
+2025-10-13,chokepoint4,Bab el-Mandeb Strait,46,650981,263,7
+2025-10-13,chokepoint5,Malacca Strait,471,15324939,1715,7
+2025-10-13,chokepoint6,Strait of Hormuz,102,2897695,516,7
+2025-10-13,chokepoint7,Cape of Good Hope,141,8412058,610,7
+2025-10-13,chokepoint8,Gibraltar Strait,229,7347161,974,7
+2025-10-13,chokepoint9,Dover Strait,256,6322194,1241,7
+2025-10-20,chokepoint1,Suez Canal,74,1414591,299,7
+2025-10-20,chokepoint10,Oresund Strait,30,60649,307,7
+2025-10-20,chokepoint11,Taiwan Strait,371,7461861,1062,7
+2025-10-20,chokepoint12,Korea Strait,361,6062339,1474,7
+2025-10-20,chokepoint13,Tsugaru Strait,59,2012410,298,7
+2025-10-20,chokepoint14,Luzon Strait,166,3993020,658,7
+2025-10-20,chokepoint15,Lombok Strait,2,6026,242,7
+2025-10-20,chokepoint16,Ombai Strait,8,72831,75,7
+2025-10-20,chokepoint17,Bohai Strait,153,2659390,1164,7
+2025-10-20,chokepoint18,Torres Strait,6,158736,59,7
+2025-10-20,chokepoint19,Sunda Strait,21,548519,187,7
+2025-10-20,chokepoint2,Panama Canal,59,2020622,230,7
+2025-10-20,chokepoint20,Makassar Strait,11,100063,332,7
+2025-10-20,chokepoint21,Magellan Strait,3,72800,23,7
+2025-10-20,chokepoint22,Yucatan Channel,75,1015679,342,7
+2025-10-20,chokepoint23,Windward Passage,42,552733,88,7
+2025-10-20,chokepoint24,Mona Passage,30,626274,105,7
+2025-10-20,chokepoint25,Balabac Strait,7,118139,69,7
+2025-10-20,chokepoint26,Bering Strait,0,0,18,7
+2025-10-20,chokepoint27,Mindoro Strait,12,118040,217,7
+2025-10-20,chokepoint28,Kerch Strait,0,0,112,7
+2025-10-20,chokepoint3,Bosporus Strait,53,344184,707,7
+2025-10-20,chokepoint4,Bab el-Mandeb Strait,46,550153,262,7
+2025-10-20,chokepoint5,Malacca Strait,435,12647940,1660,7
+2025-10-20,chokepoint6,Strait of Hormuz,133,3496362,714,7
+2025-10-20,chokepoint7,Cape of Good Hope,143,8538436,660,7
+2025-10-20,chokepoint8,Gibraltar Strait,223,6103661,889,7
+2025-10-20,chokepoint9,Dover Strait,225,6375478,1088,7
+2025-10-27,chokepoint1,Suez Canal,67,1299705,273,7
+2025-10-27,chokepoint10,Oresund Strait,44,85951,341,7
+2025-10-27,chokepoint11,Taiwan Strait,604,13178836,1614,7
+2025-10-27,chokepoint12,Korea Strait,376,5955696,1483,7
+2025-10-27,chokepoint13,Tsugaru Strait,52,2014103,258,7
+2025-10-27,chokepoint14,Luzon Strait,57,1332477,460,7
+2025-10-27,chokepoint15,Lombok Strait,2,20335,251,7
+2025-10-27,chokepoint16,Ombai Strait,9,151696,81,7
+2025-10-27,chokepoint17,Bohai Strait,150,2881457,1245,7
+2025-10-27,chokepoint18,Torres Strait,9,200644,84,7
+2025-10-27,chokepoint19,Sunda Strait,19,424516,199,7
+2025-10-27,chokepoint2,Panama Canal,51,1942146,216,7
+2025-10-27,chokepoint20,Makassar Strait,15,171192,364,7
+2025-10-27,chokepoint21,Magellan Strait,1,21829,17,7
+2025-10-27,chokepoint22,Yucatan Channel,82,1135704,363,7
+2025-10-27,chokepoint23,Windward Passage,37,766459,62,7
+2025-10-27,chokepoint24,Mona Passage,32,603469,97,7
+2025-10-27,chokepoint25,Balabac Strait,5,83088,67,7
+2025-10-27,chokepoint26,Bering Strait,1,2479,11,7
+2025-10-27,chokepoint27,Mindoro Strait,12,118484,226,7
+2025-10-27,chokepoint28,Kerch Strait,1,6576,171,7
+2025-10-27,chokepoint3,Bosporus Strait,76,481591,689,7
+2025-10-27,chokepoint4,Bab el-Mandeb Strait,47,719788,245,7
+2025-10-27,chokepoint5,Malacca Strait,396,10963113,1669,7
+2025-10-27,chokepoint6,Strait of Hormuz,131,3388007,632,7
+2025-10-27,chokepoint7,Cape of Good Hope,147,9736561,613,7
+2025-10-27,chokepoint8,Gibraltar Strait,227,6949796,972,7
+2025-10-27,chokepoint9,Dover Strait,269,6856559,1291,7
+2025-11-03,chokepoint1,Suez Canal,65,1257290,309,7
+2025-11-03,chokepoint10,Oresund Strait,45,93998,349,7
+2025-11-03,chokepoint11,Taiwan Strait,618,14060434,1669,7
+2025-11-03,chokepoint12,Korea Strait,386,6410977,1556,7
+2025-11-03,chokepoint13,Tsugaru Strait,53,2129173,311,7
+2025-11-03,chokepoint14,Luzon Strait,48,1197511,423,7
+2025-11-03,chokepoint15,Lombok Strait,1,2201,265,7
+2025-11-03,chokepoint16,Ombai Strait,7,89790,73,7
+2025-11-03,chokepoint17,Bohai Strait,162,2993535,1365,7
+2025-11-03,chokepoint18,Torres Strait,9,238322,66,7
+2025-11-03,chokepoint19,Sunda Strait,18,454374,193,7
+2025-11-03,chokepoint2,Panama Canal,57,2165890,228,7
+2025-11-03,chokepoint20,Makassar Strait,11,190715,331,7
+2025-11-03,chokepoint21,Magellan Strait,2,52150,30,7
+2025-11-03,chokepoint22,Yucatan Channel,76,1056161,350,7
+2025-11-03,chokepoint23,Windward Passage,61,1300084,116,7
+2025-11-03,chokepoint24,Mona Passage,21,456554,80,7
+2025-11-03,chokepoint25,Balabac Strait,6,93202,60,7
+2025-11-03,chokepoint26,Bering Strait,0,0,7,7
+2025-11-03,chokepoint27,Mindoro Strait,10,181639,195,7
+2025-11-03,chokepoint28,Kerch Strait,2,10363,174,7
+2025-11-03,chokepoint3,Bosporus Strait,74,483477,699,7
+2025-11-03,chokepoint4,Bab el-Mandeb Strait,46,563478,281,7
+2025-11-03,chokepoint5,Malacca Strait,440,12480965,1692,7
+2025-11-03,chokepoint6,Strait of Hormuz,80,1864763,527,7
+2025-11-03,chokepoint7,Cape of Good Hope,125,8131150,595,7
+2025-11-03,chokepoint8,Gibraltar Strait,233,6533583,917,7
+2025-11-03,chokepoint9,Dover Strait,274,7642891,1338,7
+2025-11-10,chokepoint1,Suez Canal,77,1602336,315,7
+2025-11-10,chokepoint10,Oresund Strait,35,66102,325,7
+2025-11-10,chokepoint11,Taiwan Strait,590,12159782,1512,7
+2025-11-10,chokepoint12,Korea Strait,340,5740861,1451,7
+2025-11-10,chokepoint13,Tsugaru Strait,49,1823453,262,7
+2025-11-10,chokepoint14,Luzon Strait,66,1745825,399,7
+2025-11-10,chokepoint15,Lombok Strait,4,15534,271,7
+2025-11-10,chokepoint16,Ombai Strait,5,39734,74,7
+2025-11-10,chokepoint17,Bohai Strait,151,2829183,1173,7
+2025-11-10,chokepoint18,Torres Strait,6,121322,58,7
+2025-11-10,chokepoint19,Sunda Strait,26,681286,242,7
+2025-11-10,chokepoint2,Panama Canal,54,2091698,208,7
+2025-11-10,chokepoint20,Makassar Strait,15,120659,325,7
+2025-11-10,chokepoint21,Magellan Strait,2,38462,21,7
+2025-11-10,chokepoint22,Yucatan Channel,64,865991,327,7
+2025-11-10,chokepoint23,Windward Passage,54,1014610,101,7
+2025-11-10,chokepoint24,Mona Passage,32,737137,88,7
+2025-11-10,chokepoint25,Balabac Strait,5,57048,67,7
+2025-11-10,chokepoint26,Bering Strait,2,6827,12,7
+2025-11-10,chokepoint27,Mindoro Strait,9,68438,200,7
+2025-11-10,chokepoint28,Kerch Strait,0,0,89,7
+2025-11-10,chokepoint3,Bosporus Strait,71,349151,721,7
+2025-11-10,chokepoint4,Bab el-Mandeb Strait,45,648606,237,7
+2025-11-10,chokepoint5,Malacca Strait,449,14991456,1727,7
+2025-11-10,chokepoint6,Strait of Hormuz,100,2760638,559,7
+2025-11-10,chokepoint7,Cape of Good Hope,125,8115777,570,7
+2025-11-10,chokepoint8,Gibraltar Strait,242,8555891,976,7
+2025-11-10,chokepoint9,Dover Strait,274,7450219,1235,7
+2025-11-17,chokepoint1,Suez Canal,59,1132536,280,7
+2025-11-17,chokepoint10,Oresund Strait,31,69553,329,7
+2025-11-17,chokepoint11,Taiwan Strait,557,11745493,1482,7
+2025-11-17,chokepoint12,Korea Strait,356,5497062,1405,7
+2025-11-17,chokepoint13,Tsugaru Strait,48,1754063,269,7
+2025-11-17,chokepoint14,Luzon Strait,78,1979696,461,7
+2025-11-17,chokepoint15,Lombok Strait,1,2074,248,7
+2025-11-17,chokepoint16,Ombai Strait,10,160438,84,7
+2025-11-17,chokepoint17,Bohai Strait,162,3059851,1304,7
+2025-11-17,chokepoint18,Torres Strait,4,114175,64,7
+2025-11-17,chokepoint19,Sunda Strait,19,450114,233,7
+2025-11-17,chokepoint2,Panama Canal,54,2101895,208,7
+2025-11-17,chokepoint20,Makassar Strait,11,97673,348,7
+2025-11-17,chokepoint21,Magellan Strait,2,59219,24,7
+2025-11-17,chokepoint22,Yucatan Channel,66,813904,343,7
+2025-11-17,chokepoint23,Windward Passage,65,1138593,123,7
+2025-11-17,chokepoint24,Mona Passage,25,540106,75,7
+2025-11-17,chokepoint25,Balabac Strait,4,63205,73,7
+2025-11-17,chokepoint26,Bering Strait,1,3514,6,7
+2025-11-17,chokepoint27,Mindoro Strait,11,93728,241,7
+2025-11-17,chokepoint28,Kerch Strait,4,11057,164,7
+2025-11-17,chokepoint3,Bosporus Strait,60,374169,664,7
+2025-11-17,chokepoint4,Bab el-Mandeb Strait,44,555896,285,7
+2025-11-17,chokepoint5,Malacca Strait,439,14188147,1679,7
+2025-11-17,chokepoint6,Strait of Hormuz,77,2071882,424,7
+2025-11-17,chokepoint7,Cape of Good Hope,130,8932658,632,7
+2025-11-17,chokepoint8,Gibraltar Strait,232,7028377,1001,7
+2025-11-17,chokepoint9,Dover Strait,248,7238165,1203,7
+2025-11-24,chokepoint1,Suez Canal,60,1178796,303,7
+2025-11-24,chokepoint10,Oresund Strait,34,68820,344,7
+2025-11-24,chokepoint11,Taiwan Strait,583,12503258,1547,7
+2025-11-24,chokepoint12,Korea Strait,373,6449666,1541,7
+2025-11-24,chokepoint13,Tsugaru Strait,51,2245783,260,7
+2025-11-24,chokepoint14,Luzon Strait,76,1936847,550,7
+2025-11-24,chokepoint15,Lombok Strait,2,7214,256,7
+2025-11-24,chokepoint16,Ombai Strait,8,103300,69,7
+2025-11-24,chokepoint17,Bohai Strait,171,2938035,1254,7
+2025-11-24,chokepoint18,Torres Strait,8,178707,75,7
+2025-11-24,chokepoint19,Sunda Strait,25,634868,231,7
+2025-11-24,chokepoint2,Panama Canal,56,2256399,238,7
+2025-11-24,chokepoint20,Makassar Strait,9,87182,317,7
+2025-11-24,chokepoint21,Magellan Strait,2,32111,24,7
+2025-11-24,chokepoint22,Yucatan Channel,72,1118955,374,7
+2025-11-24,chokepoint23,Windward Passage,47,950010,112,7
+2025-11-24,chokepoint24,Mona Passage,31,675541,90,7
+2025-11-24,chokepoint25,Balabac Strait,6,96575,67,7
+2025-11-24,chokepoint26,Bering Strait,1,2241,3,7
+2025-11-24,chokepoint27,Mindoro Strait,10,94206,223,7
+2025-11-24,chokepoint28,Kerch Strait,2,16471,131,7
+2025-11-24,chokepoint3,Bosporus Strait,75,448476,726,7
+2025-11-24,chokepoint4,Bab el-Mandeb Strait,43,630001,262,7
+2025-11-24,chokepoint5,Malacca Strait,408,13179158,1570,7
+2025-11-24,chokepoint6,Strait of Hormuz,63,1494384,377,7
+2025-11-24,chokepoint7,Cape of Good Hope,152,10131439,645,7
+2025-11-24,chokepoint8,Gibraltar Strait,210,5936469,936,7
+2025-11-24,chokepoint9,Dover Strait,247,6403090,1188,7
+2025-12-01,chokepoint1,Suez Canal,54,1381161,284,7
+2025-12-01,chokepoint10,Oresund Strait,34,59707,326,7
+2025-12-01,chokepoint11,Taiwan Strait,630,14023119,1591,7
+2025-12-01,chokepoint12,Korea Strait,349,5527591,1475,7
+2025-12-01,chokepoint13,Tsugaru Strait,56,2186528,245,7
+2025-12-01,chokepoint14,Luzon Strait,61,1482504,549,7
+2025-12-01,chokepoint15,Lombok Strait,2,4656,260,7
+2025-12-01,chokepoint16,Ombai Strait,9,126652,83,7
+2025-12-01,chokepoint17,Bohai Strait,141,2818197,1260,7
+2025-12-01,chokepoint18,Torres Strait,11,236927,70,7
+2025-12-01,chokepoint19,Sunda Strait,25,656215,257,7
+2025-12-01,chokepoint2,Panama Canal,51,1929630,239,7
+2025-12-01,chokepoint20,Makassar Strait,10,84897,327,7
+2025-12-01,chokepoint21,Magellan Strait,2,37131,28,7
+2025-12-01,chokepoint22,Yucatan Channel,66,706300,313,7
+2025-12-01,chokepoint23,Windward Passage,55,1161827,91,7
+2025-12-01,chokepoint24,Mona Passage,23,582676,78,7
+2025-12-01,chokepoint25,Balabac Strait,5,21697,66,7
+2025-12-01,chokepoint26,Bering Strait,0,0,2,7
+2025-12-01,chokepoint27,Mindoro Strait,20,215655,280,7
+2025-12-01,chokepoint28,Kerch Strait,1,0,80,7
+2025-12-01,chokepoint3,Bosporus Strait,69,409098,593,7
+2025-12-01,chokepoint4,Bab el-Mandeb Strait,56,808821,258,7
+2025-12-01,chokepoint5,Malacca Strait,441,13638257,1690,7
+2025-12-01,chokepoint6,Strait of Hormuz,61,1859333,396,7
+2025-12-01,chokepoint7,Cape of Good Hope,140,8954130,594,7
+2025-12-01,chokepoint8,Gibraltar Strait,222,7157142,960,7
+2025-12-01,chokepoint9,Dover Strait,205,4994928,1108,7
+2025-12-08,chokepoint1,Suez Canal,67,1550408,291,7
+2025-12-08,chokepoint10,Oresund Strait,42,86126,339,7
+2025-12-08,chokepoint11,Taiwan Strait,519,12168566,1260,7
+2025-12-08,chokepoint12,Korea Strait,366,6095755,1359,7
+2025-12-08,chokepoint13,Tsugaru Strait,46,1585753,232,7
+2025-12-08,chokepoint14,Luzon Strait,32,782745,177,7
+2025-12-08,chokepoint15,Lombok Strait,2,4854,215,7
+2025-12-08,chokepoint16,Ombai Strait,4,68828,57,7
+2025-12-08,chokepoint17,Bohai Strait,128,2048904,905,7
+2025-12-08,chokepoint18,Torres Strait,9,215300,64,7
+2025-12-08,chokepoint19,Sunda Strait,19,487283,237,7
+2025-12-08,chokepoint2,Panama Canal,60,2410593,218,7
+2025-12-08,chokepoint20,Makassar Strait,9,157701,193,7
+2025-12-08,chokepoint21,Magellan Strait,2,25812,21,7
+2025-12-08,chokepoint22,Yucatan Channel,57,667512,265,7
+2025-12-08,chokepoint23,Windward Passage,43,981972,78,7
+2025-12-08,chokepoint24,Mona Passage,22,453278,75,7
+2025-12-08,chokepoint25,Balabac Strait,2,7295,31,7
+2025-12-08,chokepoint26,Bering Strait,1,0,4,7
+2025-12-08,chokepoint27,Mindoro Strait,10,113937,122,7
+2025-12-08,chokepoint28,Kerch Strait,0,0,31,7
+2025-12-08,chokepoint3,Bosporus Strait,67,419802,676,7
+2025-12-08,chokepoint4,Bab el-Mandeb Strait,23,312124,177,7
+2025-12-08,chokepoint5,Malacca Strait,420,13670137,1711,7
+2025-12-08,chokepoint6,Strait of Hormuz,57,1781502,379,7
+2025-12-08,chokepoint7,Cape of Good Hope,135,8719252,607,7
+2025-12-08,chokepoint8,Gibraltar Strait,221,7101105,923,7
+2025-12-08,chokepoint9,Dover Strait,294,8360589,1343,7
+2025-12-15,chokepoint1,Suez Canal,62,1428157,289,7
+2025-12-15,chokepoint10,Oresund Strait,42,81556,352,7
+2025-12-15,chokepoint11,Taiwan Strait,654,14409854,1619,7
+2025-12-15,chokepoint12,Korea Strait,372,6406792,1507,7
+2025-12-15,chokepoint13,Tsugaru Strait,63,2508977,306,7
+2025-12-15,chokepoint14,Luzon Strait,59,1366902,413,7
+2025-12-15,chokepoint15,Lombok Strait,3,64563,268,7
+2025-12-15,chokepoint16,Ombai Strait,6,46115,57,7
+2025-12-15,chokepoint17,Bohai Strait,147,2817498,1182,7
+2025-12-15,chokepoint18,Torres Strait,8,175169,58,7
+2025-12-15,chokepoint19,Sunda Strait,24,592578,234,7
+2025-12-15,chokepoint2,Panama Canal,51,1901801,226,7
+2025-12-15,chokepoint20,Makassar Strait,17,195204,331,7
+2025-12-15,chokepoint21,Magellan Strait,2,32706,25,7
+2025-12-15,chokepoint22,Yucatan Channel,66,841216,330,7
+2025-12-15,chokepoint23,Windward Passage,58,1079125,94,7
+2025-12-15,chokepoint24,Mona Passage,26,577477,77,7
+2025-12-15,chokepoint25,Balabac Strait,3,14908,53,7
+2025-12-15,chokepoint26,Bering Strait,0,0,1,7
+2025-12-15,chokepoint27,Mindoro Strait,20,271608,275,7
+2025-12-15,chokepoint28,Kerch Strait,1,4946,116,7
+2025-12-15,chokepoint3,Bosporus Strait,68,459230,660,7
+2025-12-15,chokepoint4,Bab el-Mandeb Strait,40,505141,227,7
+2025-12-15,chokepoint5,Malacca Strait,424,13549964,1675,7
+2025-12-15,chokepoint6,Strait of Hormuz,69,2300379,340,7
+2025-12-15,chokepoint7,Cape of Good Hope,128,8346755,552,7
+2025-12-15,chokepoint8,Gibraltar Strait,208,6204873,970,7
+2025-12-15,chokepoint9,Dover Strait,250,6666228,1260,7
+2025-12-22,chokepoint1,Suez Canal,66,1650826,269,7
+2025-12-22,chokepoint10,Oresund Strait,34,56541,331,7
+2025-12-22,chokepoint11,Taiwan Strait,642,14359292,1587,7
+2025-12-22,chokepoint12,Korea Strait,384,6415255,1440,7
+2025-12-22,chokepoint13,Tsugaru Strait,52,2011988,260,7
+2025-12-22,chokepoint14,Luzon Strait,47,1040651,412,7
+2025-12-22,chokepoint15,Lombok Strait,1,2201,264,7
+2025-12-22,chokepoint16,Ombai Strait,8,141388,71,7
+2025-12-22,chokepoint17,Bohai Strait,126,2475038,1188,7
+2025-12-22,chokepoint18,Torres Strait,7,171723,62,7
+2025-12-22,chokepoint19,Sunda Strait,21,526284,252,7
+2025-12-22,chokepoint2,Panama Canal,55,2275091,206,7
+2025-12-22,chokepoint20,Makassar Strait,12,121388,356,7
+2025-12-22,chokepoint21,Magellan Strait,2,21613,28,7
+2025-12-22,chokepoint22,Yucatan Channel,71,1121688,321,7
+2025-12-22,chokepoint23,Windward Passage,48,1029529,93,7
+2025-12-22,chokepoint24,Mona Passage,24,568444,75,7
+2025-12-22,chokepoint25,Balabac Strait,4,52562,59,7
+2025-12-22,chokepoint26,Bering Strait,1,2078,1,7
+2025-12-22,chokepoint27,Mindoro Strait,18,173285,236,7
+2025-12-22,chokepoint28,Kerch Strait,0,0,80,7
+2025-12-22,chokepoint3,Bosporus Strait,69,398112,515,7
+2025-12-22,chokepoint4,Bab el-Mandeb Strait,49,694087,242,7
+2025-12-22,chokepoint5,Malacca Strait,443,14591477,1697,7
+2025-12-22,chokepoint6,Strait of Hormuz,68,2199755,420,7
+2025-12-22,chokepoint7,Cape of Good Hope,140,9316509,593,7
+2025-12-22,chokepoint8,Gibraltar Strait,229,7311528,1028,7
+2025-12-22,chokepoint9,Dover Strait,213,6173380,1163,7
+2025-12-29,chokepoint1,Suez Canal,56,1606972,246,7
+2025-12-29,chokepoint10,Oresund Strait,23,46085,254,7
+2025-12-29,chokepoint11,Taiwan Strait,614,12823796,1565,7
+2025-12-29,chokepoint12,Korea Strait,321,5698838,1233,7
+2025-12-29,chokepoint13,Tsugaru Strait,33,1293942,204,7
+2025-12-29,chokepoint14,Luzon Strait,63,1926040,484,7
+2025-12-29,chokepoint15,Lombok Strait,2,61294,271,7
+2025-12-29,chokepoint16,Ombai Strait,7,100487,88,7
+2025-12-29,chokepoint17,Bohai Strait,135,2430750,1250,7
+2025-12-29,chokepoint18,Torres Strait,9,172425,66,7
+2025-12-29,chokepoint19,Sunda Strait,24,590941,247,7
+2025-12-29,chokepoint2,Panama Canal,49,1963748,198,7
+2025-12-29,chokepoint20,Makassar Strait,10,140419,330,7
+2025-12-29,chokepoint21,Magellan Strait,2,52013,27,7
+2025-12-29,chokepoint22,Yucatan Channel,58,658143,327,7
+2025-12-29,chokepoint23,Windward Passage,51,1068642,101,7
+2025-12-29,chokepoint24,Mona Passage,25,597777,66,7
+2025-12-29,chokepoint25,Balabac Strait,2,11379,64,7
+2025-12-29,chokepoint26,Bering Strait,0,0,0,7
+2025-12-29,chokepoint27,Mindoro Strait,12,94354,255,7
+2025-12-29,chokepoint28,Kerch Strait,0,0,57,7
+2025-12-29,chokepoint3,Bosporus Strait,43,289363,441,7
+2025-12-29,chokepoint4,Bab el-Mandeb Strait,42,694644,233,7
+2025-12-29,chokepoint5,Malacca Strait,425,13935797,1692,7
+2025-12-29,chokepoint6,Strait of Hormuz,83,2770187,410,7
+2025-12-29,chokepoint7,Cape of Good Hope,147,8885953,607,7
+2025-12-29,chokepoint8,Gibraltar Strait,202,6422713,951,7
+2025-12-29,chokepoint9,Dover Strait,216,6111536,1086,7
+2026-01-05,chokepoint1,Suez Canal,66,1443257,266,7
+2026-01-05,chokepoint10,Oresund Strait,42,49692,323,7
+2026-01-05,chokepoint11,Taiwan Strait,597,12791806,1546,7
+2026-01-05,chokepoint12,Korea Strait,315,5864734,1210,7
+2026-01-05,chokepoint13,Tsugaru Strait,31,1388774,213,7
+2026-01-05,chokepoint14,Luzon Strait,56,1578070,457,7
+2026-01-05,chokepoint15,Lombok Strait,2,22504,278,7
+2026-01-05,chokepoint16,Ombai Strait,8,171571,62,7
+2026-01-05,chokepoint17,Bohai Strait,135,2450534,1147,7
+2026-01-05,chokepoint18,Torres Strait,6,141527,53,7
+2026-01-05,chokepoint19,Sunda Strait,24,634162,260,7
+2026-01-05,chokepoint2,Panama Canal,46,1776638,218,7
+2026-01-05,chokepoint20,Makassar Strait,15,94037,344,7
+2026-01-05,chokepoint21,Magellan Strait,2,35682,27,7
+2026-01-05,chokepoint22,Yucatan Channel,78,1103439,335,7
+2026-01-05,chokepoint23,Windward Passage,56,1026645,108,7
+2026-01-05,chokepoint24,Mona Passage,24,552469,75,7
+2026-01-05,chokepoint25,Balabac Strait,5,66950,69,7
+2026-01-05,chokepoint26,Bering Strait,0,0,0,7
+2026-01-05,chokepoint27,Mindoro Strait,18,161554,277,7
+2026-01-05,chokepoint28,Kerch Strait,1,8394,84,7
+2026-01-05,chokepoint3,Bosporus Strait,59,356836,628,7
+2026-01-05,chokepoint4,Bab el-Mandeb Strait,38,631790,237,7
+2026-01-05,chokepoint5,Malacca Strait,446,14117124,1695,7
+2026-01-05,chokepoint6,Strait of Hormuz,82,2291778,451,7
+2026-01-05,chokepoint7,Cape of Good Hope,146,9444557,607,7
+2026-01-05,chokepoint8,Gibraltar Strait,201,5782307,822,7
+2026-01-05,chokepoint9,Dover Strait,209,5335134,1130,7
+2026-01-12,chokepoint1,Suez Canal,64,1268122,279,7
+2026-01-12,chokepoint10,Oresund Strait,35,69753,351,7
+2026-01-12,chokepoint11,Taiwan Strait,650,13586432,1731,7
+2026-01-12,chokepoint12,Korea Strait,347,5746915,1391,7
+2026-01-12,chokepoint13,Tsugaru Strait,54,2020131,273,7
+2026-01-12,chokepoint14,Luzon Strait,49,1040506,508,7
+2026-01-12,chokepoint15,Lombok Strait,1,3114,281,7
+2026-01-12,chokepoint16,Ombai Strait,12,248006,67,7
+2026-01-12,chokepoint17,Bohai Strait,153,2710023,1181,7
+2026-01-12,chokepoint18,Torres Strait,10,245295,58,7
+2026-01-12,chokepoint19,Sunda Strait,27,658122,255,7
+2026-01-12,chokepoint2,Panama Canal,57,2144732,235,7
+2026-01-12,chokepoint20,Makassar Strait,8,103634,380,7
+2026-01-12,chokepoint21,Magellan Strait,2,39463,23,7
+2026-01-12,chokepoint22,Yucatan Channel,73,925867,349,7
+2026-01-12,chokepoint23,Windward Passage,52,1120816,98,7
+2026-01-12,chokepoint24,Mona Passage,22,528075,80,7
+2026-01-12,chokepoint25,Balabac Strait,7,35363,70,7
+2026-01-12,chokepoint26,Bering Strait,0,0,1,7
+2026-01-12,chokepoint27,Mindoro Strait,23,276254,295,7
+2026-01-12,chokepoint28,Kerch Strait,0,0,77,7
+2026-01-12,chokepoint3,Bosporus Strait,66,423080,586,7
+2026-01-12,chokepoint4,Bab el-Mandeb Strait,40,600127,232,7
+2026-01-12,chokepoint5,Malacca Strait,474,14806728,1720,7
+2026-01-12,chokepoint6,Strait of Hormuz,61,2197455,373,7
+2026-01-12,chokepoint7,Cape of Good Hope,146,9288561,627,7
+2026-01-12,chokepoint8,Gibraltar Strait,216,6634613,949,7
+2026-01-12,chokepoint9,Dover Strait,255,6649694,1178,7
+2026-01-19,chokepoint1,Suez Canal,60,1350773,269,7
+2026-01-19,chokepoint10,Oresund Strait,37,74529,323,7
+2026-01-19,chokepoint11,Taiwan Strait,640,13931024,1601,7
+2026-01-19,chokepoint12,Korea Strait,318,4855350,1263,7
+2026-01-19,chokepoint13,Tsugaru Strait,45,1678882,207,7
+2026-01-19,chokepoint14,Luzon Strait,50,1421658,448,7
+2026-01-19,chokepoint15,Lombok Strait,1,3157,275,7
+2026-01-19,chokepoint16,Ombai Strait,9,161420,63,7
+2026-01-19,chokepoint17,Bohai Strait,148,2889225,1240,7
+2026-01-19,chokepoint18,Torres Strait,9,202626,57,7
+2026-01-19,chokepoint19,Sunda Strait,26,636515,235,7
+2026-01-19,chokepoint2,Panama Canal,53,2024058,212,7
+2026-01-19,chokepoint20,Makassar Strait,14,130585,352,7
+2026-01-19,chokepoint21,Magellan Strait,2,21632,26,7
+2026-01-19,chokepoint22,Yucatan Channel,74,884299,334,7
+2026-01-19,chokepoint23,Windward Passage,56,1046834,108,7
+2026-01-19,chokepoint24,Mona Passage,29,620409,86,7
+2026-01-19,chokepoint25,Balabac Strait,3,52420,51,7
+2026-01-19,chokepoint26,Bering Strait,0,0,0,7
+2026-01-19,chokepoint27,Mindoro Strait,19,172966,270,7
+2026-01-19,chokepoint28,Kerch Strait,0,0,103,7
+2026-01-19,chokepoint3,Bosporus Strait,60,405075,607,7
+2026-01-19,chokepoint4,Bab el-Mandeb Strait,49,576744,239,7
+2026-01-19,chokepoint5,Malacca Strait,437,13563959,1744,7
+2026-01-19,chokepoint6,Strait of Hormuz,65,1714173,394,7
+2026-01-19,chokepoint7,Cape of Good Hope,140,9088640,602,7
+2026-01-19,chokepoint8,Gibraltar Strait,193,5955454,804,7
+2026-01-19,chokepoint9,Dover Strait,215,5674650,1129,7
+2026-01-26,chokepoint1,Suez Canal,68,1480519,299,7
+2026-01-26,chokepoint10,Oresund Strait,26,55251,249,7
+2026-01-26,chokepoint11,Taiwan Strait,625,12981879,1636,7
+2026-01-26,chokepoint12,Korea Strait,340,6306256,1361,7
+2026-01-26,chokepoint13,Tsugaru Strait,62,2117752,322,7
+2026-01-26,chokepoint14,Luzon Strait,63,1520374,482,7
+2026-01-26,chokepoint15,Lombok Strait,1,46879,262,7
+2026-01-26,chokepoint16,Ombai Strait,6,98062,64,7
+2026-01-26,chokepoint17,Bohai Strait,141,3075189,1238,7
+2026-01-26,chokepoint18,Torres Strait,9,278050,64,7
+2026-01-26,chokepoint19,Sunda Strait,23,521821,242,7
+2026-01-26,chokepoint2,Panama Canal,53,1979479,208,7
+2026-01-26,chokepoint20,Makassar Strait,10,90352,320,7
+2026-01-26,chokepoint21,Magellan Strait,2,34889,19,7
+2026-01-26,chokepoint22,Yucatan Channel,70,869675,302,7
+2026-01-26,chokepoint23,Windward Passage,54,1187811,105,7
+2026-01-26,chokepoint24,Mona Passage,23,537594,68,7
+2026-01-26,chokepoint25,Balabac Strait,4,51524,67,7
+2026-01-26,chokepoint26,Bering Strait,0,0,1,7
+2026-01-26,chokepoint27,Mindoro Strait,20,148893,269,7
+2026-01-26,chokepoint28,Kerch Strait,1,3919,87,7
+2026-01-26,chokepoint3,Bosporus Strait,68,431440,569,7
+2026-01-26,chokepoint4,Bab el-Mandeb Strait,38,529532,245,7
+2026-01-26,chokepoint5,Malacca Strait,469,14714514,1713,7
+2026-01-26,chokepoint6,Strait of Hormuz,80,2082225,420,7
+2026-01-26,chokepoint7,Cape of Good Hope,136,7873280,632,7
+2026-01-26,chokepoint8,Gibraltar Strait,184,6047767,843,7
+2026-01-26,chokepoint9,Dover Strait,207,6670968,1089,7
+2026-02-02,chokepoint1,Suez Canal,62,1464693,283,7
+2026-02-02,chokepoint10,Oresund Strait,43,95477,278,7
+2026-02-02,chokepoint11,Taiwan Strait,628,14250918,1514,7
+2026-02-02,chokepoint12,Korea Strait,355,6809701,1301,7
+2026-02-02,chokepoint13,Tsugaru Strait,64,2467085,297,7
+2026-02-02,chokepoint14,Luzon Strait,39,942625,424,7
+2026-02-02,chokepoint15,Lombok Strait,2,5315,264,7
+2026-02-02,chokepoint16,Ombai Strait,9,155351,66,7
+2026-02-02,chokepoint17,Bohai Strait,159,2813257,1132,7
+2026-02-02,chokepoint18,Torres Strait,7,154561,63,7
+2026-02-02,chokepoint19,Sunda Strait,26,584463,261,7
+2026-02-02,chokepoint2,Panama Canal,48,1742952,210,7
+2026-02-02,chokepoint20,Makassar Strait,14,148289,313,7
+2026-02-02,chokepoint21,Magellan Strait,1,8475,20,7
+2026-02-02,chokepoint22,Yucatan Channel,75,942072,377,7
+2026-02-02,chokepoint23,Windward Passage,46,928688,80,7
+2026-02-02,chokepoint24,Mona Passage,23,406103,68,7
+2026-02-02,chokepoint25,Balabac Strait,8,96079,71,7
+2026-02-02,chokepoint26,Bering Strait,0,0,0,7
+2026-02-02,chokepoint27,Mindoro Strait,16,124740,261,7
+2026-02-02,chokepoint28,Kerch Strait,0,0,93,7
+2026-02-02,chokepoint3,Bosporus Strait,61,341588,544,7
+2026-02-02,chokepoint4,Bab el-Mandeb Strait,43,578182,238,7
+2026-02-02,chokepoint5,Malacca Strait,409,13165579,1698,7
+2026-02-02,chokepoint6,Strait of Hormuz,69,1953556,425,7
+2026-02-02,chokepoint7,Cape of Good Hope,124,7827869,550,7
+2026-02-02,chokepoint8,Gibraltar Strait,233,7931967,918,7
+2026-02-02,chokepoint9,Dover Strait,259,7393776,1207,7
+2026-02-09,chokepoint1,Suez Canal,59,1487675,299,7
+2026-02-09,chokepoint10,Oresund Strait,33,66277,288,7
+2026-02-09,chokepoint11,Taiwan Strait,662,14261605,1758,7
+2026-02-09,chokepoint12,Korea Strait,356,6871080,1444,7
+2026-02-09,chokepoint13,Tsugaru Strait,66,2428959,359,7
+2026-02-09,chokepoint14,Luzon Strait,53,1358360,514,7
+2026-02-09,chokepoint15,Lombok Strait,2,57572,208,7
+2026-02-09,chokepoint16,Ombai Strait,11,177992,59,7
+2026-02-09,chokepoint17,Bohai Strait,136,2781369,1249,7
+2026-02-09,chokepoint18,Torres Strait,8,199874,71,7
+2026-02-09,chokepoint19,Sunda Strait,22,470391,254,7
+2026-02-09,chokepoint2,Panama Canal,59,2159788,227,7
+2026-02-09,chokepoint20,Makassar Strait,9,96535,262,7
+2026-02-09,chokepoint21,Magellan Strait,2,45289,23,7
+2026-02-09,chokepoint22,Yucatan Channel,78,1007089,359,7
+2026-02-09,chokepoint23,Windward Passage,61,1260805,131,7
+2026-02-09,chokepoint24,Mona Passage,25,501310,71,7
+2026-02-09,chokepoint25,Balabac Strait,7,60715,75,7
+2026-02-09,chokepoint26,Bering Strait,0,0,1,7
+2026-02-09,chokepoint27,Mindoro Strait,15,172281,212,7
+2026-02-09,chokepoint28,Kerch Strait,0,0,86,7
+2026-02-09,chokepoint3,Bosporus Strait,66,416179,628,7
+2026-02-09,chokepoint4,Bab el-Mandeb Strait,35,508881,247,7
+2026-02-09,chokepoint5,Malacca Strait,423,13185548,1649,7
+2026-02-09,chokepoint6,Strait of Hormuz,82,2557448,535,7
+2026-02-09,chokepoint7,Cape of Good Hope,139,9291742,602,7
+2026-02-09,chokepoint8,Gibraltar Strait,222,7021335,974,7
+2026-02-09,chokepoint9,Dover Strait,238,6878916,1075,7
+2026-02-16,chokepoint1,Suez Canal,58,1547091,282,7
+2026-02-16,chokepoint10,Oresund Strait,39,78479,304,7
+2026-02-16,chokepoint11,Taiwan Strait,585,12866138,1432,7
+2026-02-16,chokepoint12,Korea Strait,329,6638019,1287,7
+2026-02-16,chokepoint13,Tsugaru Strait,57,2559464,300,7
+2026-02-16,chokepoint14,Luzon Strait,52,1206706,469,7
+2026-02-16,chokepoint15,Lombok Strait,1,1821,268,7
+2026-02-16,chokepoint16,Ombai Strait,6,59521,73,7
+2026-02-16,chokepoint17,Bohai Strait,106,2169158,1009,7
+2026-02-16,chokepoint18,Torres Strait,9,183474,64,7
+2026-02-16,chokepoint19,Sunda Strait,28,606029,255,7
+2026-02-16,chokepoint2,Panama Canal,67,2699752,243,7
+2026-02-16,chokepoint20,Makassar Strait,9,148006,332,7
+2026-02-16,chokepoint21,Magellan Strait,4,90524,20,7
+2026-02-16,chokepoint22,Yucatan Channel,65,973355,337,7
+2026-02-16,chokepoint23,Windward Passage,61,1176920,113,7
+2026-02-16,chokepoint24,Mona Passage,26,661786,75,7
+2026-02-16,chokepoint25,Balabac Strait,1,5343,68,7
+2026-02-16,chokepoint26,Bering Strait,0,0,0,7
+2026-02-16,chokepoint27,Mindoro Strait,19,166876,248,7
+2026-02-16,chokepoint28,Kerch Strait,0,0,87,7
+2026-02-16,chokepoint3,Bosporus Strait,65,459485,452,7
+2026-02-16,chokepoint4,Bab el-Mandeb Strait,46,621070,283,7
+2026-02-16,chokepoint5,Malacca Strait,406,11755659,1611,7
+2026-02-16,chokepoint6,Strait of Hormuz,127,3277212,659,7
+2026-02-16,chokepoint7,Cape of Good Hope,137,8361440,671,7
+2026-02-16,chokepoint8,Gibraltar Strait,249,7899563,1031,7
+2026-02-16,chokepoint9,Dover Strait,258,8012044,1246,7
+2026-02-23,chokepoint1,Suez Canal,67,1651390,291,7
+2026-02-23,chokepoint10,Oresund Strait,42,95898,301,7
+2026-02-23,chokepoint11,Taiwan Strait,567,12500798,1447,7
+2026-02-23,chokepoint12,Korea Strait,340,6749069,1341,7
+2026-02-23,chokepoint13,Tsugaru Strait,72,2920736,339,7
+2026-02-23,chokepoint14,Luzon Strait,61,1308073,471,7
+2026-02-23,chokepoint15,Lombok Strait,2,5566,260,7
+2026-02-23,chokepoint16,Ombai Strait,9,174299,74,7
+2026-02-23,chokepoint17,Bohai Strait,119,2542863,1095,7
+2026-02-23,chokepoint18,Torres Strait,11,195426,69,7
+2026-02-23,chokepoint19,Sunda Strait,29,947724,252,7
+2026-02-23,chokepoint2,Panama Canal,50,1729273,230,7
+2026-02-23,chokepoint20,Makassar Strait,8,83286,303,7
+2026-02-23,chokepoint21,Magellan Strait,2,59162,17,7
+2026-02-23,chokepoint22,Yucatan Channel,75,1021618,334,7
+2026-02-23,chokepoint23,Windward Passage,54,1174130,116,7
+2026-02-23,chokepoint24,Mona Passage,22,539203,81,7
+2026-02-23,chokepoint25,Balabac Strait,4,23402,62,7
+2026-02-23,chokepoint26,Bering Strait,0,0,1,7
+2026-02-23,chokepoint27,Mindoro Strait,13,178512,237,7
+2026-02-23,chokepoint28,Kerch Strait,0,0,99,7
+2026-02-23,chokepoint3,Bosporus Strait,64,410479,589,7
+2026-02-23,chokepoint4,Bab el-Mandeb Strait,43,627681,256,7
+2026-02-23,chokepoint5,Malacca Strait,440,13840592,1681,7
+2026-02-23,chokepoint6,Strait of Hormuz,85,2336854,543,7
+2026-02-23,chokepoint7,Cape of Good Hope,142,8904118,618,7
+2026-02-23,chokepoint8,Gibraltar Strait,230,7182297,1015,7
+2026-02-23,chokepoint9,Dover Strait,281,7789677,1342,7
+2026-03-02,chokepoint1,Suez Canal,67,1573819,299,7
+2026-03-02,chokepoint10,Oresund Strait,33,68880,311,7
+2026-03-02,chokepoint11,Taiwan Strait,559,10635793,1441,7
+2026-03-02,chokepoint12,Korea Strait,358,6571091,1410,7
+2026-03-02,chokepoint13,Tsugaru Strait,70,3011382,307,7
+2026-03-02,chokepoint14,Luzon Strait,68,1758381,479,7
+2026-03-02,chokepoint15,Lombok Strait,1,6480,260,7
+2026-03-02,chokepoint16,Ombai Strait,4,65744,60,7
+2026-03-02,chokepoint17,Bohai Strait,130,2551561,1128,7
+2026-03-02,chokepoint18,Torres Strait,9,222381,54,7
+2026-03-02,chokepoint19,Sunda Strait,26,557049,214,7
+2026-03-02,chokepoint2,Panama Canal,63,2327878,247,7
+2026-03-02,chokepoint20,Makassar Strait,10,100541,314,7
+2026-03-02,chokepoint21,Magellan Strait,1,27801,20,7
+2026-03-02,chokepoint22,Yucatan Channel,65,742863,339,7
+2026-03-02,chokepoint23,Windward Passage,59,1281091,123,7
+2026-03-02,chokepoint24,Mona Passage,26,618959,85,7
+2026-03-02,chokepoint25,Balabac Strait,6,147347,70,7
+2026-03-02,chokepoint26,Bering Strait,0,0,0,7
+2026-03-02,chokepoint27,Mindoro Strait,17,158681,263,7
+2026-03-02,chokepoint28,Kerch Strait,0,0,135,7
+2026-03-02,chokepoint3,Bosporus Strait,66,394763,612,7
+2026-03-02,chokepoint4,Bab el-Mandeb Strait,37,553620,247,7
+2026-03-02,chokepoint5,Malacca Strait,448,14455841,1656,7
+2026-03-02,chokepoint6,Strait of Hormuz,1,0,18,7
+2026-03-02,chokepoint7,Cape of Good Hope,160,9831960,649,7
+2026-03-02,chokepoint8,Gibraltar Strait,209,6891274,976,7
+2026-03-02,chokepoint9,Dover Strait,242,6849362,1250,7
+2026-03-09,chokepoint1,Suez Canal,64,1293981,281,7
+2026-03-09,chokepoint10,Oresund Strait,34,72101,279,7
+2026-03-09,chokepoint11,Taiwan Strait,634,12582163,1645,7
+2026-03-09,chokepoint12,Korea Strait,380,6994249,1450,7
+2026-03-09,chokepoint13,Tsugaru Strait,73,2967607,353,7
+2026-03-09,chokepoint14,Luzon Strait,48,1493348,424,7
+2026-03-09,chokepoint15,Lombok Strait,1,2201,276,7
+2026-03-09,chokepoint16,Ombai Strait,10,134394,66,7
+2026-03-09,chokepoint17,Bohai Strait,156,2965671,1205,7
+2026-03-09,chokepoint18,Torres Strait,9,213706,56,7
+2026-03-09,chokepoint19,Sunda Strait,29,773937,254,7
+2026-03-09,chokepoint2,Panama Canal,59,2433280,232,7
+2026-03-09,chokepoint20,Makassar Strait,11,166845,319,7
+2026-03-09,chokepoint21,Magellan Strait,4,70043,26,7
+2026-03-09,chokepoint22,Yucatan Channel,72,943163,356,7
+2026-03-09,chokepoint23,Windward Passage,58,1499215,133,7
+2026-03-09,chokepoint24,Mona Passage,27,662475,96,7
+2026-03-09,chokepoint25,Balabac Strait,3,26006,64,7
+2026-03-09,chokepoint26,Bering Strait,0,0,0,7
+2026-03-09,chokepoint27,Mindoro Strait,11,108403,231,7
+2026-03-09,chokepoint28,Kerch Strait,1,2663,132,7
+2026-03-09,chokepoint3,Bosporus Strait,84,535224,639,7
+2026-03-09,chokepoint4,Bab el-Mandeb Strait,32,515207,212,7
+2026-03-09,chokepoint5,Malacca Strait,420,11518534,1566,7
+2026-03-09,chokepoint6,Strait of Hormuz,5,103978,15,7
+2026-03-09,chokepoint7,Cape of Good Hope,152,9743492,647,7
+2026-03-09,chokepoint8,Gibraltar Strait,230,7990514,1000,7
+2026-03-09,chokepoint9,Dover Strait,240,6808495,1245,7
+2026-03-16,chokepoint1,Suez Canal,54,1288100,278,7
+2026-03-16,chokepoint10,Oresund Strait,43,101844,319,7
+2026-03-16,chokepoint11,Taiwan Strait,640,12889945,1692,7
+2026-03-16,chokepoint12,Korea Strait,374,6910701,1403,7
+2026-03-16,chokepoint13,Tsugaru Strait,86,3257781,367,7
+2026-03-16,chokepoint14,Luzon Strait,69,1679318,454,7
+2026-03-16,chokepoint15,Lombok Strait,0,0,280,7
+2026-03-16,chokepoint16,Ombai Strait,9,195068,72,7
+2026-03-16,chokepoint17,Bohai Strait,162,2614449,1225,7
+2026-03-16,chokepoint18,Torres Strait,9,194616,62,7
+2026-03-16,chokepoint19,Sunda Strait,21,464143,233,7
+2026-03-16,chokepoint2,Panama Canal,56,2080480,241,7
+2026-03-16,chokepoint20,Makassar Strait,11,153835,320,7
+2026-03-16,chokepoint21,Magellan Strait,2,40515,27,7
+2026-03-16,chokepoint22,Yucatan Channel,61,776443,345,7
+2026-03-16,chokepoint23,Windward Passage,56,1170747,114,7
+2026-03-16,chokepoint24,Mona Passage,26,622115,82,7
+2026-03-16,chokepoint25,Balabac Strait,2,48127,57,7
+2026-03-16,chokepoint26,Bering Strait,1,16362,1,7
+2026-03-16,chokepoint27,Mindoro Strait,14,152466,264,7
+2026-03-16,chokepoint28,Kerch Strait,0,0,111,7
+2026-03-16,chokepoint3,Bosporus Strait,55,386957,606,7
+2026-03-16,chokepoint4,Bab el-Mandeb Strait,38,485293,280,7
+2026-03-16,chokepoint5,Malacca Strait,383,12435744,1483,7
+2026-03-16,chokepoint6,Strait of Hormuz,0,0,10,7
+2026-03-16,chokepoint7,Cape of Good Hope,144,9201216,644,7
+2026-03-16,chokepoint8,Gibraltar Strait,215,6910419,951,7
+2026-03-16,chokepoint9,Dover Strait,276,7759009,1403,7
+2026-03-23,chokepoint1,Suez Canal,68,1477317,297,7
+2026-03-23,chokepoint10,Oresund Strait,32,72178,284,7
+2026-03-23,chokepoint11,Taiwan Strait,638,13884715,1615,7
+2026-03-23,chokepoint12,Korea Strait,369,6238931,1461,7
+2026-03-23,chokepoint13,Tsugaru Strait,97,3917260,357,7
+2026-03-23,chokepoint14,Luzon Strait,54,1392982,392,7
+2026-03-23,chokepoint15,Lombok Strait,0,0,243,7
+2026-03-23,chokepoint16,Ombai Strait,7,148979,60,7
+2026-03-23,chokepoint17,Bohai Strait,154,3378264,1216,7
+2026-03-23,chokepoint18,Torres Strait,10,286783,66,7
+2026-03-23,chokepoint19,Sunda Strait,23,601491,225,7
+2026-03-23,chokepoint2,Panama Canal,54,1928271,226,7
+2026-03-23,chokepoint20,Makassar Strait,8,109539,314,7
+2026-03-23,chokepoint21,Magellan Strait,4,76176,32,7
+2026-03-23,chokepoint22,Yucatan Channel,69,740056,394,7
+2026-03-23,chokepoint23,Windward Passage,50,1017466,117,7
+2026-03-23,chokepoint24,Mona Passage,30,619243,79,7
+2026-03-23,chokepoint25,Balabac Strait,3,13422,64,7
+2026-03-23,chokepoint26,Bering Strait,0,0,2,7
+2026-03-23,chokepoint27,Mindoro Strait,13,177883,223,7
+2026-03-23,chokepoint28,Kerch Strait,2,5021,100,7
+2026-03-23,chokepoint3,Bosporus Strait,74,462829,694,7
+2026-03-23,chokepoint4,Bab el-Mandeb Strait,42,475732,250,7
+2026-03-23,chokepoint5,Malacca Strait,420,13119496,1439,7
+2026-03-23,chokepoint6,Strait of Hormuz,0,0,25,7
+2026-03-23,chokepoint7,Cape of Good Hope,127,8160230,631,7
+2026-03-23,chokepoint8,Gibraltar Strait,228,7603338,963,7
+2026-03-23,chokepoint9,Dover Strait,240,7363843,1206,7
+2026-03-30,chokepoint1,Suez Canal,51,1312707,314,7
+2026-03-30,chokepoint10,Oresund Strait,45,100617,313,7
+2026-03-30,chokepoint11,Taiwan Strait,599,13073202,1552,7
+2026-03-30,chokepoint12,Korea Strait,381,6614372,1388,7
+2026-03-30,chokepoint13,Tsugaru Strait,81,2817153,359,7
+2026-03-30,chokepoint14,Luzon Strait,59,1371679,434,7
+2026-03-30,chokepoint15,Lombok Strait,1,2074,248,7
+2026-03-30,chokepoint16,Ombai Strait,10,173291,62,7
+2026-03-30,chokepoint17,Bohai Strait,164,3227320,1183,7
+2026-03-30,chokepoint18,Torres Strait,8,183388,59,7
+2026-03-30,chokepoint19,Sunda Strait,24,743330,229,7
+2026-03-30,chokepoint2,Panama Canal,49,2010049,246,7
+2026-03-30,chokepoint20,Makassar Strait,13,105606,259,7
+2026-03-30,chokepoint21,Magellan Strait,2,49720,26,7
+2026-03-30,chokepoint22,Yucatan Channel,64,933606,379,7
+2026-03-30,chokepoint23,Windward Passage,62,1074375,117,7
+2026-03-30,chokepoint24,Mona Passage,23,603268,94,7
+2026-03-30,chokepoint25,Balabac Strait,4,30263,63,7
+2026-03-30,chokepoint26,Bering Strait,0,0,2,7
+2026-03-30,chokepoint27,Mindoro Strait,10,59885,206,7
+2026-03-30,chokepoint28,Kerch Strait,1,18510,94,7
+2026-03-30,chokepoint3,Bosporus Strait,66,460818,584,7
+2026-03-30,chokepoint4,Bab el-Mandeb Strait,33,377056,267,7
+2026-03-30,chokepoint5,Malacca Strait,415,12928788,1529,7
+2026-03-30,chokepoint6,Strait of Hormuz,4,139514,37,7
+2026-03-30,chokepoint7,Cape of Good Hope,134,7996947,635,7
+2026-03-30,chokepoint8,Gibraltar Strait,208,6677093,879,7
+2026-03-30,chokepoint9,Dover Strait,256,7417910,1264,7
+2026-04-06,chokepoint1,Suez Canal,53,1234429,286,7
+2026-04-06,chokepoint10,Oresund Strait,29,46107,260,7
+2026-04-06,chokepoint11,Taiwan Strait,668,14257734,1694,7
+2026-04-06,chokepoint12,Korea Strait,374,6679168,1403,7
+2026-04-06,chokepoint13,Tsugaru Strait,75,3454091,305,7
+2026-04-06,chokepoint14,Luzon Strait,63,1451549,453,7
+2026-04-06,chokepoint15,Lombok Strait,1,2201,244,7
+2026-04-06,chokepoint16,Ombai Strait,8,140114,69,7
+2026-04-06,chokepoint17,Bohai Strait,137,2668131,1199,7
+2026-04-06,chokepoint18,Torres Strait,12,222857,68,7
+2026-04-06,chokepoint19,Sunda Strait,19,466705,246,7
+2026-04-06,chokepoint2,Panama Canal,55,2212828,221,7
+2026-04-06,chokepoint20,Makassar Strait,6,54804,254,7
+2026-04-06,chokepoint21,Magellan Strait,3,56832,25,7
+2026-04-06,chokepoint22,Yucatan Channel,64,986591,365,7
+2026-04-06,chokepoint23,Windward Passage,60,1362843,110,7
+2026-04-06,chokepoint24,Mona Passage,25,595391,81,7
+2026-04-06,chokepoint25,Balabac Strait,4,36503,69,7
+2026-04-06,chokepoint26,Bering Strait,0,0,0,7
+2026-04-06,chokepoint27,Mindoro Strait,10,88618,195,7
+2026-04-06,chokepoint28,Kerch Strait,0,0,59,7
+2026-04-06,chokepoint3,Bosporus Strait,66,427068,685,7
+2026-04-06,chokepoint4,Bab el-Mandeb Strait,39,565288,253,7
+2026-04-06,chokepoint5,Malacca Strait,419,13127619,1559,7
+2026-04-06,chokepoint6,Strait of Hormuz,3,93528,41,7
+2026-04-06,chokepoint7,Cape of Good Hope,153,10078379,652,7
+2026-04-06,chokepoint8,Gibraltar Strait,229,7256926,882,7
+2026-04-06,chokepoint9,Dover Strait,245,6717016,1132,7
+2026-04-13,chokepoint1,Suez Canal,55,1122388,269,7
+2026-04-13,chokepoint10,Oresund Strait,40,88341,290,7
+2026-04-13,chokepoint11,Taiwan Strait,627,13702969,1631,7
+2026-04-13,chokepoint12,Korea Strait,387,7549085,1407,7
+2026-04-13,chokepoint13,Tsugaru Strait,94,3876233,393,7
+2026-04-13,chokepoint14,Luzon Strait,48,1019414,414,7
+2026-04-13,chokepoint15,Lombok Strait,2,5682,272,7
+2026-04-13,chokepoint16,Ombai Strait,6,100529,53,7
+2026-04-13,chokepoint17,Bohai Strait,145,2796447,1220,7
+2026-04-13,chokepoint18,Torres Strait,8,179634,65,7
+2026-04-13,chokepoint19,Sunda Strait,22,632107,246,7
+2026-04-13,chokepoint2,Panama Canal,56,2156194,264,7
+2026-04-13,chokepoint20,Makassar Strait,6,37672,284,7
+2026-04-13,chokepoint21,Magellan Strait,2,53769,22,7
+2026-04-13,chokepoint22,Yucatan Channel,72,1012939,422,7
+2026-04-13,chokepoint23,Windward Passage,57,1154238,116,7
+2026-04-13,chokepoint24,Mona Passage,21,517307,82,7
+2026-04-13,chokepoint25,Balabac Strait,4,52352,67,7
+2026-04-13,chokepoint26,Bering Strait,0,0,0,7
+2026-04-13,chokepoint27,Mindoro Strait,18,138932,252,7
+2026-04-13,chokepoint28,Kerch Strait,0,0,62,7
+2026-04-13,chokepoint3,Bosporus Strait,81,495515,631,7
+2026-04-13,chokepoint4,Bab el-Mandeb Strait,42,580127,250,7
+2026-04-13,chokepoint5,Malacca Strait,415,12417969,1577,7
+2026-04-13,chokepoint6,Strait of Hormuz,8,237780,52,7
+2026-04-13,chokepoint7,Cape of Good Hope,141,8597166,668,7
+2026-04-13,chokepoint8,Gibraltar Strait,216,6202658,932,7
+2026-04-13,chokepoint9,Dover Strait,257,7136717,1207,7
+2026-04-20,chokepoint1,Suez Canal,63,1451121,309,7
+2026-04-20,chokepoint10,Oresund Strait,26,66212,287,7
+2026-04-20,chokepoint11,Taiwan Strait,625,13719249,1636,7
+2026-04-20,chokepoint12,Korea Strait,371,7598666,1439,7
+2026-04-20,chokepoint13,Tsugaru Strait,96,3929844,349,7
+2026-04-20,chokepoint14,Luzon Strait,50,1253601,416,7
+2026-04-20,chokepoint15,Lombok Strait,1,2201,261,7
+2026-04-20,chokepoint16,Ombai Strait,9,105513,65,7
+2026-04-20,chokepoint17,Bohai Strait,150,2941686,1223,7
+2026-04-20,chokepoint18,Torres Strait,9,192443,64,7
+2026-04-20,chokepoint19,Sunda Strait,27,688222,244,7
+2026-04-20,chokepoint2,Panama Canal,52,1953845,241,7
+2026-04-20,chokepoint20,Makassar Strait,9,82683,288,7
+2026-04-20,chokepoint21,Magellan Strait,2,47422,30,7
+2026-04-20,chokepoint22,Yucatan Channel,69,999375,386,7
+2026-04-20,chokepoint23,Windward Passage,55,976174,104,7
+2026-04-20,chokepoint24,Mona Passage,35,898847,94,7
+2026-04-20,chokepoint25,Balabac Strait,5,61465,79,7
+2026-04-20,chokepoint26,Bering Strait,0,0,2,7
+2026-04-20,chokepoint27,Mindoro Strait,11,98931,236,7
+2026-04-20,chokepoint28,Kerch Strait,0,0,63,7
+2026-04-20,chokepoint3,Bosporus Strait,77,442954,686,7
+2026-04-20,chokepoint4,Bab el-Mandeb Strait,46,652602,277,7
+2026-04-20,chokepoint5,Malacca Strait,433,13033475,1541,7
+2026-04-20,chokepoint6,Strait of Hormuz,3,92666,28,7
+2026-04-20,chokepoint7,Cape of Good Hope,151,10214248,688,7
+2026-04-20,chokepoint8,Gibraltar Strait,225,6499322,947,7
+2026-04-20,chokepoint9,Dover Strait,254,7948523,1233,7
+2026-04-27,chokepoint1,Suez Canal,62,1949757,261,7
+2026-04-27,chokepoint10,Oresund Strait,38,89648,319,7
+2026-04-27,chokepoint11,Taiwan Strait,633,13685967,1737,7
+2026-04-27,chokepoint12,Korea Strait,413,7456578,1450,7
+2026-04-27,chokepoint13,Tsugaru Strait,71,3142246,305,7
+2026-04-27,chokepoint14,Luzon Strait,78,2133466,553,7
+2026-04-27,chokepoint15,Lombok Strait,1,1947,290,7
+2026-04-27,chokepoint16,Ombai Strait,11,180866,73,7
+2026-04-27,chokepoint17,Bohai Strait,123,2529338,1066,7
+2026-04-27,chokepoint18,Torres Strait,9,219034,64,7
+2026-04-27,chokepoint19,Sunda Strait,30,848513,259,7
+2026-04-27,chokepoint2,Panama Canal,59,2317736,251,7
+2026-04-27,chokepoint20,Makassar Strait,12,186265,366,7
+2026-04-27,chokepoint21,Magellan Strait,2,36988,30,7
+2026-04-27,chokepoint22,Yucatan Channel,77,993839,398,7
+2026-04-27,chokepoint23,Windward Passage,67,1494284,125,7
+2026-04-27,chokepoint24,Mona Passage,22,603369,90,7
+2026-04-27,chokepoint25,Balabac Strait,2,16122,68,7
+2026-04-27,chokepoint26,Bering Strait,0,0,0,7
+2026-04-27,chokepoint27,Mindoro Strait,18,212214,301,7
+2026-04-27,chokepoint28,Kerch Strait,0,0,27,7
+2026-04-27,chokepoint3,Bosporus Strait,72,465590,570,7
+2026-04-27,chokepoint4,Bab el-Mandeb Strait,44,704665,243,7
+2026-04-27,chokepoint5,Malacca Strait,397,12687216,1529,7
+2026-04-27,chokepoint6,Strait of Hormuz,8,118346,86,7
+2026-04-27,chokepoint7,Cape of Good Hope,154,8486784,636,7
+2026-04-27,chokepoint8,Gibraltar Strait,212,7200957,932,7
+2026-04-27,chokepoint9,Dover Strait,262,7614289,1171,7
+2026-05-04,chokepoint1,Suez Canal,54,1473255,278,7
+2026-05-04,chokepoint10,Oresund Strait,39,73252,318,7
+2026-05-04,chokepoint11,Taiwan Strait,646,14739154,1680,7
+2026-05-04,chokepoint12,Korea Strait,372,7152604,1394,7
+2026-05-04,chokepoint13,Tsugaru Strait,74,3036876,297,7
+2026-05-04,chokepoint14,Luzon Strait,77,1691035,544,7
+2026-05-04,chokepoint15,Lombok Strait,2,9139,266,7
+2026-05-04,chokepoint16,Ombai Strait,6,78689,47,7
+2026-05-04,chokepoint17,Bohai Strait,139,2902012,1144,7
+2026-05-04,chokepoint18,Torres Strait,10,230061,69,7
+2026-05-04,chokepoint19,Sunda Strait,26,868785,228,7
+2026-05-04,chokepoint2,Panama Canal,58,2354002,244,7
+2026-05-04,chokepoint20,Makassar Strait,6,133117,257,7
+2026-05-04,chokepoint21,Magellan Strait,2,46002,41,7
+2026-05-04,chokepoint22,Yucatan Channel,65,842966,291,7
+2026-05-04,chokepoint23,Windward Passage,52,1003805,98,7
+2026-05-04,chokepoint24,Mona Passage,29,634616,85,7
+2026-05-04,chokepoint25,Balabac Strait,3,20830,48,7
+2026-05-04,chokepoint26,Bering Strait,1,2457,1,7
+2026-05-04,chokepoint27,Mindoro Strait,21,283702,270,7
+2026-05-04,chokepoint28,Kerch Strait,2,9712,59,7
+2026-05-04,chokepoint3,Bosporus Strait,67,391273,661,7
+2026-05-04,chokepoint4,Bab el-Mandeb Strait,39,569965,238,7
+2026-05-04,chokepoint5,Malacca Strait,441,13847591,1592,7
+2026-05-04,chokepoint6,Strait of Hormuz,2,20057,10,7
+2026-05-04,chokepoint7,Cape of Good Hope,133,8496637,620,7
+2026-05-04,chokepoint8,Gibraltar Strait,215,6831680,944,7
+2026-05-04,chokepoint9,Dover Strait,248,6951824,1187,7
+2026-05-11,chokepoint1,Suez Canal,59,1894821,274,7
+2026-05-11,chokepoint10,Oresund Strait,40,85164,294,7
+2026-05-11,chokepoint11,Taiwan Strait,628,13598364,1734,7
+2026-05-11,chokepoint12,Korea Strait,395,7571874,1495,7
+2026-05-11,chokepoint13,Tsugaru Strait,83,3383918,376,7
+2026-05-11,chokepoint14,Luzon Strait,68,1913888,586,7
+2026-05-11,chokepoint15,Lombok Strait,1,2074,250,7
+2026-05-11,chokepoint16,Ombai Strait,9,150459,71,7
+2026-05-11,chokepoint17,Bohai Strait,157,3096137,1146,7
+2026-05-11,chokepoint18,Torres Strait,7,161500,60,7
+2026-05-11,chokepoint19,Sunda Strait,28,826568,254,7
+2026-05-11,chokepoint2,Panama Canal,52,2071872,237,7
+2026-05-11,chokepoint20,Makassar Strait,10,94424,303,7
+2026-05-11,chokepoint21,Magellan Strait,2,43579,27,7
+2026-05-11,chokepoint22,Yucatan Channel,70,1030168,377,7
+2026-05-11,chokepoint23,Windward Passage,72,1672946,136,7
+2026-05-11,chokepoint24,Mona Passage,25,619081,74,7
+2026-05-11,chokepoint25,Balabac Strait,5,40696,71,7
+2026-05-11,chokepoint26,Bering Strait,0,0,0,7
+2026-05-11,chokepoint27,Mindoro Strait,26,280644,399,7
+2026-05-11,chokepoint28,Kerch Strait,2,11541,58,7
+2026-05-11,chokepoint3,Bosporus Strait,78,568691,649,7
+2026-05-11,chokepoint4,Bab el-Mandeb Strait,38,678434,247,7
+2026-05-11,chokepoint5,Malacca Strait,424,13128131,1527,7
+2026-05-11,chokepoint6,Strait of Hormuz,1,16699,38,7
+2026-05-11,chokepoint7,Cape of Good Hope,148,9311448,721,7
+2026-05-11,chokepoint8,Gibraltar Strait,211,7120726,903,7
+2026-05-11,chokepoint9,Dover Strait,250,7522129,1191,7
+2026-05-18,chokepoint1,Suez Canal,52,1387194,287,7
+2026-05-18,chokepoint10,Oresund Strait,34,70035,316,7
+2026-05-18,chokepoint11,Taiwan Strait,635,14001367,1686,7
+2026-05-18,chokepoint12,Korea Strait,405,7774142,1514,7
+2026-05-18,chokepoint13,Tsugaru Strait,88,3476797,360,7
+2026-05-18,chokepoint14,Luzon Strait,83,1953099,713,7
+2026-05-18,chokepoint15,Lombok Strait,1,2201,268,7
+2026-05-18,chokepoint16,Ombai Strait,9,195665,63,7
+2026-05-18,chokepoint17,Bohai Strait,138,2740774,1148,7
+2026-05-18,chokepoint18,Torres Strait,11,297766,75,7
+2026-05-18,chokepoint19,Sunda Strait,22,558497,229,7
+2026-05-18,chokepoint2,Panama Canal,56,2506519,246,7
+2026-05-18,chokepoint20,Makassar Strait,17,159176,365,7
+2026-05-18,chokepoint21,Magellan Strait,2,42350,34,7
+2026-05-18,chokepoint22,Yucatan Channel,75,979900,385,7
+2026-05-18,chokepoint23,Windward Passage,65,1301670,113,7
+2026-05-18,chokepoint24,Mona Passage,28,781331,88,7
+2026-05-18,chokepoint25,Balabac Strait,7,122930,90,7
+2026-05-18,chokepoint26,Bering Strait,0,0,1,7
+2026-05-18,chokepoint27,Mindoro Strait,27,293025,374,7
+2026-05-18,chokepoint28,Kerch Strait,2,57163,133,7
+2026-05-18,chokepoint3,Bosporus Strait,75,492236,613,7
+2026-05-18,chokepoint4,Bab el-Mandeb Strait,43,591395,288,7
+2026-05-18,chokepoint5,Malacca Strait,402,11822809,1489,7
+2026-05-18,chokepoint6,Strait of Hormuz,4,64735,34,7
+2026-05-18,chokepoint7,Cape of Good Hope,145,9574065,684,7
+2026-05-18,chokepoint8,Gibraltar Strait,226,7233917,974,7
+2026-05-18,chokepoint9,Dover Strait,247,6515002,1229,7
+2026-05-25,chokepoint1,Suez Canal,60,1852659,278,7
+2026-05-25,chokepoint10,Oresund Strait,34,79525,269,7
+2026-05-25,chokepoint11,Taiwan Strait,612,13386917,1765,7
+2026-05-25,chokepoint12,Korea Strait,401,7142262,1612,7
+2026-05-25,chokepoint13,Tsugaru Strait,74,2937604,338,7
+2026-05-25,chokepoint14,Luzon Strait,60,1377772,581,7
+2026-05-25,chokepoint15,Lombok Strait,4,31802,266,7
+2026-05-25,chokepoint16,Ombai Strait,6,89486,63,7
+2026-05-25,chokepoint17,Bohai Strait,149,3186429,1167,7
+2026-05-25,chokepoint18,Torres Strait,8,163093,68,7
+2026-05-25,chokepoint19,Sunda Strait,23,715139,239,7
+2026-05-25,chokepoint2,Panama Canal,60,2511620,228,7
+2026-05-25,chokepoint20,Makassar Strait,14,151513,369,7
+2026-05-25,chokepoint21,Magellan Strait,2,41323,28,7
+2026-05-25,chokepoint22,Yucatan Channel,74,1121015,400,7
+2026-05-25,chokepoint23,Windward Passage,63,1383817,122,7
+2026-05-25,chokepoint24,Mona Passage,20,547715,83,7
+2026-05-25,chokepoint25,Balabac Strait,4,56459,91,7
+2026-05-25,chokepoint26,Bering Strait,0,0,0,7
+2026-05-25,chokepoint27,Mindoro Strait,20,160753,446,7
+2026-05-25,chokepoint28,Kerch Strait,4,40924,66,7
+2026-05-25,chokepoint3,Bosporus Strait,76,549768,593,7
+2026-05-25,chokepoint4,Bab el-Mandeb Strait,44,607519,240,7
+2026-05-25,chokepoint5,Malacca Strait,425,13022476,1497,7
+2026-05-25,chokepoint6,Strait of Hormuz,2,18689,21,7
+2026-05-25,chokepoint7,Cape of Good Hope,141,9322389,664,7
+2026-05-25,chokepoint8,Gibraltar Strait,225,6850732,981,7
+2026-05-25,chokepoint9,Dover Strait,233,6968002,1128,7
+2026-06-01,chokepoint1,Suez Canal,59,1771565,289,7
+2026-06-01,chokepoint10,Oresund Strait,38,73669,291,7
+2026-06-01,chokepoint11,Taiwan Strait,686,15589102,1892,7
+2026-06-01,chokepoint12,Korea Strait,443,8545170,1586,7
+2026-06-01,chokepoint13,Tsugaru Strait,106,4210711,382,7
+2026-06-01,chokepoint14,Luzon Strait,72,1695621,567,7
+2026-06-01,chokepoint15,Lombok Strait,1,2231,283,7
+2026-06-01,chokepoint16,Ombai Strait,11,164873,67,7
+2026-06-01,chokepoint17,Bohai Strait,142,2926548,1179,7
+2026-06-01,chokepoint18,Torres Strait,7,170617,66,7
+2026-06-01,chokepoint19,Sunda Strait,23,733521,208,7
+2026-06-01,chokepoint2,Panama Canal,54,2036413,215,7
+2026-06-01,chokepoint20,Makassar Strait,12,172607,426,7
+2026-06-01,chokepoint21,Magellan Strait,2,42978,28,7
+2026-06-01,chokepoint22,Yucatan Channel,73,791346,396,7
+2026-06-01,chokepoint23,Windward Passage,68,1404695,117,7
+2026-06-01,chokepoint24,Mona Passage,31,754064,83,7
+2026-06-01,chokepoint25,Balabac Strait,7,45933,89,7
+2026-06-01,chokepoint26,Bering Strait,0,0,1,7
+2026-06-01,chokepoint27,Mindoro Strait,25,259899,434,7
+2026-06-01,chokepoint28,Kerch Strait,8,57920,98,7
+2026-06-01,chokepoint3,Bosporus Strait,75,545561,555,7
+2026-06-01,chokepoint4,Bab el-Mandeb Strait,42,603838,263,7
+2026-06-01,chokepoint5,Malacca Strait,391,12039834,1445,7
+2026-06-01,chokepoint6,Strait of Hormuz,1,22144,31,7
+2026-06-01,chokepoint7,Cape of Good Hope,152,9017521,641,7
+2026-06-01,chokepoint8,Gibraltar Strait,226,7615407,878,7
+2026-06-01,chokepoint9,Dover Strait,246,7185039,1126,7
+2026-06-08,chokepoint1,Suez Canal,64,1730006,279,7
+2026-06-08,chokepoint10,Oresund Strait,42,73149,289,7
+2026-06-08,chokepoint11,Taiwan Strait,651,14745448,1711,7
+2026-06-08,chokepoint12,Korea Strait,436,9098210,1535,7
+2026-06-08,chokepoint13,Tsugaru Strait,109,4456214,392,7
+2026-06-08,chokepoint14,Luzon Strait,85,1769725,633,7
+2026-06-08,chokepoint15,Lombok Strait,5,18629,292,7
+2026-06-08,chokepoint16,Ombai Strait,7,102902,67,7
+2026-06-08,chokepoint17,Bohai Strait,140,2677372,1175,7
+2026-06-08,chokepoint18,Torres Strait,7,156779,72,7
+2026-06-08,chokepoint19,Sunda Strait,22,429890,218,7
+2026-06-08,chokepoint2,Panama Canal,59,2455012,178,7
+2026-06-08,chokepoint20,Makassar Strait,10,83922,375,7
+2026-06-08,chokepoint21,Magellan Strait,2,45533,32,7
+2026-06-08,chokepoint22,Yucatan Channel,71,917171,362,7
+2026-06-08,chokepoint23,Windward Passage,67,1411378,127,7
+2026-06-08,chokepoint24,Mona Passage,21,608512,71,7
+2026-06-08,chokepoint25,Balabac Strait,6,72876,93,7
+2026-06-08,chokepoint26,Bering Strait,0,0,0,7
+2026-06-08,chokepoint27,Mindoro Strait,23,209264,408,7
+2026-06-08,chokepoint28,Kerch Strait,1,5864,59,7
+2026-06-08,chokepoint3,Bosporus Strait,71,433754,592,7
+2026-06-08,chokepoint4,Bab el-Mandeb Strait,43,637463,254,7
+2026-06-08,chokepoint5,Malacca Strait,431,13577691,1576,7
+2026-06-08,chokepoint6,Strait of Hormuz,2,41108,17,7
+2026-06-08,chokepoint7,Cape of Good Hope,139,8759513,638,7
+2026-06-08,chokepoint8,Gibraltar Strait,214,6708671,938,7
+2026-06-08,chokepoint9,Dover Strait,251,6570984,1170,7
+2026-06-15,chokepoint1,Suez Canal,51,1531837,265,7
+2026-06-15,chokepoint10,Oresund Strait,40,96048,285,7
+2026-06-15,chokepoint11,Taiwan Strait,639,14406348,1717,7
+2026-06-15,chokepoint12,Korea Strait,425,8361628,1540,7
+2026-06-15,chokepoint13,Tsugaru Strait,90,3826270,374,7
+2026-06-15,chokepoint14,Luzon Strait,92,1922899,734,7
+2026-06-15,chokepoint15,Lombok Strait,1,2074,268,7
+2026-06-15,chokepoint16,Ombai Strait,10,220635,79,7
+2026-06-15,chokepoint17,Bohai Strait,128,2727543,1151,7
+2026-06-15,chokepoint18,Torres Strait,9,263640,74,7
+2026-06-15,chokepoint19,Sunda Strait,30,865027,242,7
+2026-06-15,chokepoint2,Panama Canal,55,1979094,207,7
+2026-06-15,chokepoint20,Makassar Strait,12,162557,399,7
+2026-06-15,chokepoint21,Magellan Strait,1,21819,39,7
+2026-06-15,chokepoint22,Yucatan Channel,71,842686,361,7
+2026-06-15,chokepoint23,Windward Passage,61,1326210,100,7
+2026-06-15,chokepoint24,Mona Passage,29,633468,73,7
+2026-06-15,chokepoint25,Balabac Strait,9,123921,77,7
+2026-06-15,chokepoint26,Bering Strait,0,0,2,7
+2026-06-15,chokepoint27,Mindoro Strait,25,215905,388,7
+2026-06-15,chokepoint28,Kerch Strait,3,19352,80,7
+2026-06-15,chokepoint3,Bosporus Strait,68,393837,567,7
+2026-06-15,chokepoint4,Bab el-Mandeb Strait,39,583568,260,7
+2026-06-15,chokepoint5,Malacca Strait,409,12455890,1537,7
+2026-06-15,chokepoint6,Strait of Hormuz,8,119356,85,7
+2026-06-15,chokepoint7,Cape of Good Hope,156,9208946,669,7
+2026-06-15,chokepoint8,Gibraltar Strait,233,7361211,961,7
+2026-06-15,chokepoint9,Dover Strait,236,6629335,1106,7
+2026-06-22,chokepoint1,Suez Canal,65,1967425,298,7
+2026-06-22,chokepoint10,Oresund Strait,38,78970,275,7
+2026-06-22,chokepoint11,Taiwan Strait,681,15724769,1924,7
+2026-06-22,chokepoint12,Korea Strait,442,8399837,1631,7
+2026-06-22,chokepoint13,Tsugaru Strait,102,3703675,378,7
+2026-06-22,chokepoint14,Luzon Strait,49,1489160,447,7
+2026-06-22,chokepoint15,Lombok Strait,2,4348,262,7
+2026-06-22,chokepoint16,Ombai Strait,9,139395,63,7
+2026-06-22,chokepoint17,Bohai Strait,137,2645137,1205,7
+2026-06-22,chokepoint18,Torres Strait,9,159738,60,7
+2026-06-22,chokepoint19,Sunda Strait,22,617565,243,7
+2026-06-22,chokepoint2,Panama Canal,56,2106146,228,7
+2026-06-22,chokepoint20,Makassar Strait,21,211580,420,7
+2026-06-22,chokepoint21,Magellan Strait,3,59226,33,7
+2026-06-22,chokepoint22,Yucatan Channel,65,842430,382,7
+2026-06-22,chokepoint23,Windward Passage,65,1254959,109,7
+2026-06-22,chokepoint24,Mona Passage,23,607173,71,7
+2026-06-22,chokepoint25,Balabac Strait,6,154157,78,7
+2026-06-22,chokepoint26,Bering Strait,0,0,0,7
+2026-06-22,chokepoint27,Mindoro Strait,25,273864,431,7
+2026-06-22,chokepoint28,Kerch Strait,2,10612,77,7
+2026-06-22,chokepoint3,Bosporus Strait,74,501938,553,7
+2026-06-22,chokepoint4,Bab el-Mandeb Strait,31,373388,248,7
+2026-06-22,chokepoint5,Malacca Strait,453,13655294,1644,7
+2026-06-22,chokepoint6,Strait of Hormuz,25,478158,213,7
+2026-06-22,chokepoint7,Cape of Good Hope,135,8344345,645,7
+2026-06-22,chokepoint8,Gibraltar Strait,226,6609444,929,7
+2026-06-22,chokepoint9,Dover Strait,244,6985492,1114,7
+2026-06-29,chokepoint1,Suez Canal,53,1575071,295,7
+2026-06-29,chokepoint10,Oresund Strait,39,87070,291,7
+2026-06-29,chokepoint11,Taiwan Strait,622,13988747,1740,7
+2026-06-29,chokepoint12,Korea Strait,420,8250511,1582,7
+2026-06-29,chokepoint13,Tsugaru Strait,104,3928714,404,7
+2026-06-29,chokepoint14,Luzon Strait,90,1968532,702,7
+2026-06-29,chokepoint15,Lombok Strait,2,3871,271,7
+2026-06-29,chokepoint16,Ombai Strait,9,239337,61,7
+2026-06-29,chokepoint17,Bohai Strait,132,2645095,1101,7
+2026-06-29,chokepoint18,Torres Strait,11,253410,63,7
+2026-06-29,chokepoint19,Sunda Strait,22,713670,214,7
+2026-06-29,chokepoint2,Panama Canal,56,2248337,230,7
+2026-06-29,chokepoint20,Makassar Strait,14,165409,384,7
+2026-06-29,chokepoint21,Magellan Strait,2,52382,38,7
+2026-06-29,chokepoint22,Yucatan Channel,79,963131,408,7
+2026-06-29,chokepoint23,Windward Passage,66,1387790,122,7
+2026-06-29,chokepoint24,Mona Passage,21,592855,81,7
+2026-06-29,chokepoint25,Balabac Strait,7,123029,75,7
+2026-06-29,chokepoint26,Bering Strait,0,0,3,7
+2026-06-29,chokepoint27,Mindoro Strait,26,256638,375,7
+2026-06-29,chokepoint28,Kerch Strait,1,11541,58,7
+2026-06-29,chokepoint3,Bosporus Strait,64,445831,574,7
+2026-06-29,chokepoint4,Bab el-Mandeb Strait,42,609826,241,7
+2026-06-29,chokepoint5,Malacca Strait,426,13725293,1604,7
+2026-06-29,chokepoint6,Strait of Hormuz,14,241231,162,7
+2026-06-29,chokepoint7,Cape of Good Hope,161,9833350,673,7
+2026-06-29,chokepoint8,Gibraltar Strait,212,6710731,927,7
+2026-06-29,chokepoint9,Dover Strait,248,6867464,1091,7
+2026-07-06,chokepoint1,Suez Canal,69,2440492,289,7
+2026-07-06,chokepoint10,Oresund Strait,35,60726,286,7
+2026-07-06,chokepoint11,Taiwan Strait,504,10447266,1456,7
+2026-07-06,chokepoint12,Korea Strait,436,8443782,1512,7
+2026-07-06,chokepoint13,Tsugaru Strait,109,4499100,394,7
+2026-07-06,chokepoint14,Luzon Strait,51,1318381,451,7
+2026-07-06,chokepoint15,Lombok Strait,2,4768,250,7
+2026-07-06,chokepoint16,Ombai Strait,5,68232,68,7
+2026-07-06,chokepoint17,Bohai Strait,141,2921655,1014,7
+2026-07-06,chokepoint18,Torres Strait,7,161684,60,7
+2026-07-06,chokepoint19,Sunda Strait,20,492850,221,7
+2026-07-06,chokepoint2,Panama Canal,51,2069542,214,7
+2026-07-06,chokepoint20,Makassar Strait,14,151488,382,7
+2026-07-06,chokepoint21,Magellan Strait,2,37239,40,7
+2026-07-06,chokepoint22,Yucatan Channel,72,1073431,377,7
+2026-07-06,chokepoint23,Windward Passage,60,1256715,107,7
+2026-07-06,chokepoint24,Mona Passage,23,710160,78,7
+2026-07-06,chokepoint25,Balabac Strait,7,63645,87,7
+2026-07-06,chokepoint26,Bering Strait,1,6589,9,7
+2026-07-06,chokepoint27,Mindoro Strait,27,487844,451,7
+2026-07-06,chokepoint28,Kerch Strait,0,0,28,7
+2026-07-06,chokepoint3,Bosporus Strait,71,510469,575,7
+2026-07-06,chokepoint4,Bab el-Mandeb Strait,34,522996,229,7
+2026-07-06,chokepoint5,Malacca Strait,427,12832942,1595,7
+2026-07-06,chokepoint6,Strait of Hormuz,11,190610,98,7
+2026-07-06,chokepoint7,Cape of Good Hope,139,7628801,633,7
+2026-07-06,chokepoint8,Gibraltar Strait,223,7074588,899,7
+2026-07-06,chokepoint9,Dover Strait,264,6716819,1152,7
+2026-07-13,chokepoint1,Suez Canal,58,2033199,291,7
+2026-07-13,chokepoint10,Oresund Strait,37,103435,276,7
+2026-07-13,chokepoint11,Taiwan Strait,678,15249617,1737,7
+2026-07-13,chokepoint12,Korea Strait,386,6965156,1486,7
+2026-07-13,chokepoint13,Tsugaru Strait,89,3019804,318,7
+2026-07-13,chokepoint14,Luzon Strait,78,1942841,680,7
+2026-07-13,chokepoint15,Lombok Strait,5,5633,252,7
+2026-07-13,chokepoint16,Ombai Strait,9,110366,66,7
+2026-07-13,chokepoint17,Bohai Strait,139,2596202,991,7
+2026-07-13,chokepoint18,Torres Strait,10,194717,59,7
+2026-07-13,chokepoint19,Sunda Strait,27,915060,215,7
+2026-07-13,chokepoint2,Panama Canal,64,2576920,266,7
+2026-07-13,chokepoint20,Makassar Strait,14,157891,341,7
+2026-07-13,chokepoint21,Magellan Strait,2,45158,38,7
+2026-07-13,chokepoint22,Yucatan Channel,68,878926,389,7
+2026-07-13,chokepoint23,Windward Passage,60,1215841,114,7
+2026-07-13,chokepoint24,Mona Passage,25,635831,72,7
+2026-07-13,chokepoint25,Balabac Strait,11,114224,102,7
+2026-07-13,chokepoint26,Bering Strait,0,0,14,7
+2026-07-13,chokepoint27,Mindoro Strait,22,306309,318,7
+2026-07-13,chokepoint28,Kerch Strait,1,21438,11,7
+2026-07-13,chokepoint3,Bosporus Strait,62,457123,508,7
+2026-07-13,chokepoint4,Bab el-Mandeb Strait,34,457365,284,7
+2026-07-13,chokepoint5,Malacca Strait,423,12545341,1511,7
+2026-07-13,chokepoint6,Strait of Hormuz,6,128411,44,7
+2026-07-13,chokepoint7,Cape of Good Hope,151,9176158,651,7
+2026-07-13,chokepoint8,Gibraltar Strait,206,6610557,872,7
+2026-07-13,chokepoint9,Dover Strait,232,6816788,1102,7
+2026-07-20,chokepoint1,Suez Canal,63,1705950,291,7
+2026-07-20,chokepoint10,Oresund Strait,38,64713,285,7
+2026-07-20,chokepoint11,Taiwan Strait,582,13260020,1582,7
+2026-07-20,chokepoint12,Korea Strait,396,7974494,1530,7
+2026-07-20,chokepoint13,Tsugaru Strait,105,3712596,373,7
+2026-07-20,chokepoint14,Luzon Strait,117,3035323,757,7
+2026-07-20,chokepoint15,Lombok Strait,1,2074,208,7
+2026-07-20,chokepoint16,Ombai Strait,5,59351,83,7
+2026-07-20,chokepoint17,Bohai Strait,133,2630691,1211,7
+2026-07-20,chokepoint18,Torres Strait,5,138719,60,7
+2026-07-20,chokepoint19,Sunda Strait,28,755996,247,7
+2026-07-20,chokepoint2,Panama Canal,58,2337379,197,7
+2026-07-20,chokepoint20,Makassar Strait,13,157039,338,7
+2026-07-20,chokepoint21,Magellan Strait,2,35881,29,7
+2026-07-20,chokepoint22,Yucatan Channel,77,1289019,393,7
+2026-07-20,chokepoint23,Windward Passage,66,1588193,119,7
+2026-07-20,chokepoint24,Mona Passage,19,661890,82,7
+2026-07-20,chokepoint25,Balabac Strait,8,83565,79,7
+2026-07-20,chokepoint26,Bering Strait,2,9137,15,7
+2026-07-20,chokepoint27,Mindoro Strait,28,332603,366,7
+2026-07-20,chokepoint28,Kerch Strait,0,0,8,7
+2026-07-20,chokepoint3,Bosporus Strait,62,431214,457,7
+2026-07-20,chokepoint4,Bab el-Mandeb Strait,39,593216,200,7
+2026-07-20,chokepoint5,Malacca Strait,417,11787027,1590,7
+2026-07-20,chokepoint6,Strait of Hormuz,1,157,25,7
+2026-07-20,chokepoint7,Cape of Good Hope,128,7770012,641,7
+2026-07-20,chokepoint8,Gibraltar Strait,210,6280392,912,7
+2026-07-20,chokepoint9,Dover Strait,251,6449311,1096,7
+2026-07-27,chokepoint1,Suez Canal,66,1916854,286,7
+2026-07-27,chokepoint10,Oresund Strait,33,75136,244,7
+2026-07-27,chokepoint11,Taiwan Strait,625,14123808,1717,7
+2026-07-27,chokepoint12,Korea Strait,395,7713083,1530,7
+2026-07-27,chokepoint13,Tsugaru Strait,104,3707459,375,7
+2026-07-27,chokepoint14,Luzon Strait,96,2415584,734,7
+2026-07-27,chokepoint15,Lombok Strait,1,2074,228,7
+2026-07-27,chokepoint16,Ombai Strait,11,263171,58,7
+2026-07-27,chokepoint17,Bohai Strait,129,2961345,1142,7
+2026-07-27,chokepoint18,Torres Strait,9,267666,56,7
+2026-07-27,chokepoint19,Sunda Strait,32,841981,230,7
+2026-07-27,chokepoint2,Panama Canal,60,2308038,213,7
+2026-07-27,chokepoint20,Makassar Strait,15,171463,358,7
+2026-07-27,chokepoint21,Magellan Strait,2,43959,35,7
+2026-07-27,chokepoint22,Yucatan Channel,62,669584,358,7
+2026-07-27,chokepoint23,Windward Passage,57,1123563,104,7
+2026-07-27,chokepoint24,Mona Passage,25,622062,85,7
+2026-07-27,chokepoint25,Balabac Strait,5,23764,69,7
+2026-07-27,chokepoint26,Bering Strait,1,0,11,7
+2026-07-27,chokepoint27,Mindoro Strait,19,208363,342,7
+2026-07-27,chokepoint28,Kerch Strait,1,10912,6,7
+2026-07-27,chokepoint3,Bosporus Strait,74,431635,453,7
+2026-07-27,chokepoint4,Bab el-Mandeb Strait,35,580179,213,7
+2026-07-27,chokepoint5,Malacca Strait,407,12286887,1575,7
+2026-07-27,chokepoint6,Strait of Hormuz,3,84574,37,7
+2026-07-27,chokepoint7,Cape of Good Hope,121,7034047,611,7
+2026-07-27,chokepoint8,Gibraltar Strait,195,6368030,897,7
+2026-07-27,chokepoint9,Dover Strait,232,6505742,1100,7
+2026-08-03,chokepoint1,Suez Canal,69,2715870,287,7
+2026-08-03,chokepoint10,Oresund Strait,35,67162,272,7
+2026-08-03,chokepoint11,Taiwan Strait,511,11788611,1461,7
+2026-08-03,chokepoint12,Korea Strait,453,9499314,1526,7
+2026-08-03,chokepoint13,Tsugaru Strait,123,4887173,427,7
+2026-08-03,chokepoint14,Luzon Strait,76,2297120,526,7
+2026-08-03,chokepoint15,Lombok Strait,1,2201,263,7
+2026-08-03,chokepoint16,Ombai Strait,10,195582,62,7
+2026-08-03,chokepoint17,Bohai Strait,135,2886953,1080,7
+2026-08-03,chokepoint18,Torres Strait,10,240828,54,7
+2026-08-03,chokepoint19,Sunda Strait,28,698359,260,7
+2026-08-03,chokepoint2,Panama Canal,54,2090102,210,7
+2026-08-03,chokepoint20,Makassar Strait,18,266077,376,7
+2026-08-03,chokepoint21,Magellan Strait,2,48950,36,7
+2026-08-03,chokepoint22,Yucatan Channel,68,849312,366,7
+2026-08-03,chokepoint23,Windward Passage,57,1266218,117,7
+2026-08-03,chokepoint24,Mona Passage,28,665909,87,7
+2026-08-03,chokepoint25,Balabac Strait,12,108049,91,7
+2026-08-03,chokepoint26,Bering Strait,0,0,24,7
+2026-08-03,chokepoint27,Mindoro Strait,19,282283,361,7
+2026-08-03,chokepoint28,Kerch Strait,0,0,1,7
+2026-08-03,chokepoint3,Bosporus Strait,52,349838,441,7
+2026-08-03,chokepoint4,Bab el-Mandeb Strait,28,544278,178,7
+2026-08-03,chokepoint5,Malacca Strait,400,12659883,1522,7
+2026-08-03,chokepoint6,Strait of Hormuz,4,14060,39,7
+2026-08-03,chokepoint7,Cape of Good Hope,132,7689771,611,7
+2026-08-03,chokepoint8,Gibraltar Strait,200,5752887,926,7
+2026-08-03,chokepoint9,Dover Strait,256,7393726,1108,7
+2026-08-10,chokepoint1,Suez Canal,62,1992526,286,7
+2026-08-10,chokepoint10,Oresund Strait,38,75834,292,7
+2026-08-10,chokepoint11,Taiwan Strait,690,14795565,1894,7
+2026-08-10,chokepoint12,Korea Strait,401,8116635,1386,7
+2026-08-10,chokepoint13,Tsugaru Strait,95,3340981,332,7
+2026-08-10,chokepoint14,Luzon Strait,89,2486759,728,7
+2026-08-10,chokepoint15,Lombok Strait,2,4016,248,7
+2026-08-10,chokepoint16,Ombai Strait,8,202291,71,7
+2026-08-10,chokepoint17,Bohai Strait,128,2622229,995,7
+2026-08-10,chokepoint18,Torres Strait,7,201054,64,7
+2026-08-10,chokepoint19,Sunda Strait,26,856802,212,7
+2026-08-10,chokepoint2,Panama Canal,55,2079439,208,7
+2026-08-10,chokepoint20,Makassar Strait,16,136550,367,7
+2026-08-10,chokepoint21,Magellan Strait,3,61238,44,7
+2026-08-10,chokepoint22,Yucatan Channel,68,931953,359,7
+2026-08-10,chokepoint23,Windward Passage,63,1508830,111,7
+2026-08-10,chokepoint24,Mona Passage,25,701228,75,7
+2026-08-10,chokepoint25,Balabac Strait,6,65318,78,7
+2026-08-10,chokepoint26,Bering Strait,2,20455,27,7
+2026-08-10,chokepoint27,Mindoro Strait,15,233145,332,7
+2026-08-10,chokepoint28,Kerch Strait,0,0,2,7
+2026-08-10,chokepoint3,Bosporus Strait,43,328264,385,7
+2026-08-10,chokepoint4,Bab el-Mandeb Strait,34,575797,206,7
+2026-08-10,chokepoint5,Malacca Strait,383,11988156,1500,7
+2026-08-10,chokepoint6,Strait of Hormuz,0,0,31,7
+2026-08-10,chokepoint7,Cape of Good Hope,117,6766930,643,7
+2026-08-10,chokepoint8,Gibraltar Strait,225,6313205,916,7
+2026-08-10,chokepoint9,Dover Strait,233,6119330,1081,7
+2026-08-17,chokepoint1,Suez Canal,63,2051606,294,7
+2026-08-17,chokepoint10,Oresund Strait,37,97561,294,7
+2026-08-17,chokepoint11,Taiwan Strait,633,14656996,1656,7
+2026-08-17,chokepoint12,Korea Strait,367,7916193,1457,7
+2026-08-17,chokepoint13,Tsugaru Strait,102,3791325,382,7
+2026-08-17,chokepoint14,Luzon Strait,57,1791711,568,7
+2026-08-17,chokepoint15,Lombok Strait,1,887,228,7
+2026-08-17,chokepoint16,Ombai Strait,9,181251,78,7
+2026-08-17,chokepoint17,Bohai Strait,128,3029850,1180,7
+2026-08-17,chokepoint18,Torres Strait,10,211061,52,7
+2026-08-17,chokepoint19,Sunda Strait,23,561633,228,7
+2026-08-17,chokepoint2,Panama Canal,55,2081318,187,7
+2026-08-17,chokepoint20,Makassar Strait,12,153101,352,7
+2026-08-17,chokepoint21,Magellan Strait,2,52947,47,7
+2026-08-17,chokepoint22,Yucatan Channel,74,975640,386,7
+2026-08-17,chokepoint23,Windward Passage,58,959435,114,7
+2026-08-17,chokepoint24,Mona Passage,21,567289,84,7
+2026-08-17,chokepoint25,Balabac Strait,6,148676,81,7
+2026-08-17,chokepoint26,Bering Strait,1,11782,28,7
+2026-08-17,chokepoint27,Mindoro Strait,15,145892,323,7
+2026-08-17,chokepoint28,Kerch Strait,1,21217,1,7
+2026-08-17,chokepoint3,Bosporus Strait,51,384720,483,7
+2026-08-17,chokepoint4,Bab el-Mandeb Strait,36,488838,206,7
+2026-08-17,chokepoint5,Malacca Strait,395,12795220,1426,7
+2026-08-17,chokepoint6,Strait of Hormuz,2,16412,35,7
+2026-08-17,chokepoint7,Cape of Good Hope,145,8508775,641,7
+2026-08-17,chokepoint8,Gibraltar Strait,197,5828316,863,7
+2026-08-17,chokepoint9,Dover Strait,236,6448270,1043,7
+2026-08-24,chokepoint1,Suez Canal,73,2322171,301,7
+2026-08-24,chokepoint10,Oresund Strait,34,68646,307,7
+2026-08-24,chokepoint11,Taiwan Strait,549,11314504,1451,7
+2026-08-24,chokepoint12,Korea Strait,418,9195254,1563,7
+2026-08-24,chokepoint13,Tsugaru Strait,102,4306745,375,7
+2026-08-24,chokepoint14,Luzon Strait,116,2995798,657,7
+2026-08-24,chokepoint15,Lombok Strait,3,6638,262,7
+2026-08-24,chokepoint16,Ombai Strait,7,73578,68,7
+2026-08-24,chokepoint17,Bohai Strait,130,2667580,1043,7
+2026-08-24,chokepoint18,Torres Strait,7,150911,50,7
+2026-08-24,chokepoint19,Sunda Strait,30,1021691,209,7
+2026-08-24,chokepoint2,Panama Canal,56,2274049,204,7
+2026-08-24,chokepoint20,Makassar Strait,12,133393,370,7
+2026-08-24,chokepoint21,Magellan Strait,2,49720,32,7
+2026-08-24,chokepoint22,Yucatan Channel,66,910027,359,7
+2026-08-24,chokepoint23,Windward Passage,65,1531522,116,7
+2026-08-24,chokepoint24,Mona Passage,23,580968,79,7
+2026-08-24,chokepoint25,Balabac Strait,8,109690,81,7
+2026-08-24,chokepoint26,Bering Strait,3,27903,26,7
+2026-08-24,chokepoint27,Mindoro Strait,22,288612,361,7
+2026-08-24,chokepoint28,Kerch Strait,0,0,0,7
+2026-08-24,chokepoint3,Bosporus Strait,47,325069,419,7
+2026-08-24,chokepoint4,Bab el-Mandeb Strait,29,583057,184,7
+2026-08-24,chokepoint5,Malacca Strait,392,11691491,1424,7
+2026-08-24,chokepoint6,Strait of Hormuz,0,0,30,7
+2026-08-24,chokepoint7,Cape of Good Hope,133,7759146,643,7
+2026-08-24,chokepoint8,Gibraltar Strait,234,6275604,886,7
+2026-08-24,chokepoint9,Dover Strait,248,6464388,1092,7
+2026-08-31,chokepoint1,Suez Canal,77,3120828,291,7
+2026-08-31,chokepoint10,Oresund Strait,21,39912,250,7
+2026-08-31,chokepoint11,Taiwan Strait,615,15357912,1709,7
+2026-08-31,chokepoint12,Korea Strait,422,9182604,1397,7
+2026-08-31,chokepoint13,Tsugaru Strait,102,3921549,375,7
+2026-08-31,chokepoint14,Luzon Strait,71,2206657,579,7
+2026-08-31,chokepoint15,Lombok Strait,1,1821,244,7
+2026-08-31,chokepoint16,Ombai Strait,8,85793,63,7
+2026-08-31,chokepoint17,Bohai Strait,148,3259779,1081,7
+2026-08-31,chokepoint18,Torres Strait,10,209264,53,7
+2026-08-31,chokepoint19,Sunda Strait,27,762686,206,7
+2026-08-31,chokepoint2,Panama Canal,56,2139864,210,7
+2026-08-31,chokepoint20,Makassar Strait,16,172641,343,7
+2026-08-31,chokepoint21,Magellan Strait,4,66444,40,7
+2026-08-31,chokepoint22,Yucatan Channel,64,622998,375,7
+2026-08-31,chokepoint23,Windward Passage,59,1313329,107,7
+2026-08-31,chokepoint24,Mona Passage,21,717903,77,7
+2026-08-31,chokepoint25,Balabac Strait,8,105517,69,7
+2026-08-31,chokepoint26,Bering Strait,1,0,21,7
+2026-08-31,chokepoint27,Mindoro Strait,13,171316,364,7
+2026-08-31,chokepoint28,Kerch Strait,0,0,1,7
+2026-08-31,chokepoint3,Bosporus Strait,44,364878,372,7
+2026-08-31,chokepoint4,Bab el-Mandeb Strait,35,615839,178,7
+2026-08-31,chokepoint5,Malacca Strait,415,12300748,1442,7
+2026-08-31,chokepoint6,Strait of Hormuz,3,7225,22,7
+2026-08-31,chokepoint7,Cape of Good Hope,119,6929421,550,7
+2026-08-31,chokepoint8,Gibraltar Strait,213,6750245,975,7
+2026-08-31,chokepoint9,Dover Strait,271,6648051,1114,7
+2026-09-07,chokepoint1,Suez Canal,71,2801187,265,7
+2026-09-07,chokepoint10,Oresund Strait,31,62171,295,7
+2026-09-07,chokepoint11,Taiwan Strait,614,14097217,1606,7
+2026-09-07,chokepoint12,Korea Strait,419,9395297,1629,7
+2026-09-07,chokepoint13,Tsugaru Strait,103,4464075,375,7
+2026-09-07,chokepoint14,Luzon Strait,101,2408788,728,7
+2026-09-07,chokepoint15,Lombok Strait,1,1947,281,7
+2026-09-07,chokepoint16,Ombai Strait,8,197316,62,7
+2026-09-07,chokepoint17,Bohai Strait,117,2610774,1070,7
+2026-09-07,chokepoint18,Torres Strait,7,202639,59,7
+2026-09-07,chokepoint19,Sunda Strait,24,601718,223,7
+2026-09-07,chokepoint2,Panama Canal,50,2127274,208,7
+2026-09-07,chokepoint20,Makassar Strait,13,134847,382,7
+2026-09-07,chokepoint21,Magellan Strait,1,39440,48,7
+2026-09-07,chokepoint22,Yucatan Channel,68,778157,365,7
+2026-09-07,chokepoint23,Windward Passage,51,1022005,102,7
+2026-09-07,chokepoint24,Mona Passage,30,807352,83,7
+2026-09-07,chokepoint25,Balabac Strait,4,42507,68,7
+2026-09-07,chokepoint26,Bering Strait,1,6079,31,7
+2026-09-07,chokepoint27,Mindoro Strait,20,202248,378,7
+2026-09-07,chokepoint28,Kerch Strait,0,0,0,7
+2026-09-07,chokepoint3,Bosporus Strait,50,345709,366,7
+2026-09-07,chokepoint4,Bab el-Mandeb Strait,41,712997,191,7
+2026-09-07,chokepoint5,Malacca Strait,396,12558496,1571,7
+2026-09-07,chokepoint6,Strait of Hormuz,2,7132,37,7
+2026-09-07,chokepoint7,Cape of Good Hope,110,6177987,634,7
+2026-09-07,chokepoint8,Gibraltar Strait,235,6125282,934,7
+2026-09-07,chokepoint9,Dover Strait,234,6837646,1171,7
+2026-09-14,chokepoint1,Suez Canal,84,3581368,293,7
+2026-09-14,chokepoint10,Oresund Strait,41,71663,269,7
+2026-09-14,chokepoint11,Taiwan Strait,585,13590674,1559,7
+2026-09-14,chokepoint12,Korea Strait,417,8820501,1583,7
+2026-09-14,chokepoint13,Tsugaru Strait,115,4710388,412,7
+2026-09-14,chokepoint14,Luzon Strait,106,3435028,693,7
+2026-09-14,chokepoint15,Lombok Strait,1,1947,290,7
+2026-09-14,chokepoint16,Ombai Strait,6,118914,58,7
+2026-09-14,chokepoint17,Bohai Strait,123,2596555,1120,7
+2026-09-14,chokepoint18,Torres Strait,6,145933,54,7
+2026-09-14,chokepoint19,Sunda Strait,25,612086,237,7
+2026-09-14,chokepoint2,Panama Canal,44,1778445,183,7
+2026-09-14,chokepoint20,Makassar Strait,14,132531,413,7
+2026-09-14,chokepoint21,Magellan Strait,2,45339,39,7
+2026-09-14,chokepoint22,Yucatan Channel,67,830908,352,7
+2026-09-14,chokepoint23,Windward Passage,56,1374329,104,7
+2026-09-14,chokepoint24,Mona Passage,29,757838,87,7
+2026-09-14,chokepoint25,Balabac Strait,4,30364,64,7
+2026-09-14,chokepoint26,Bering Strait,1,24559,28,7
+2026-09-14,chokepoint27,Mindoro Strait,18,137209,364,7
+2026-09-14,chokepoint28,Kerch Strait,0,0,0,7
+2026-09-14,chokepoint3,Bosporus Strait,46,346379,380,7
+2026-09-14,chokepoint4,Bab el-Mandeb Strait,35,741763,173,7
+2026-09-14,chokepoint5,Malacca Strait,437,14127872,1608,7
+2026-09-14,chokepoint6,Strait of Hormuz,3,38765,22,7
+2026-09-14,chokepoint7,Cape of Good Hope,120,6686785,620,7
+2026-09-14,chokepoint8,Gibraltar Strait,193,5667152,893,7
+2026-09-14,chokepoint9,Dover Strait,246,6799241,1138,7
+2026-09-21,chokepoint1,Suez Canal,69,2878587,280,7
+2026-09-21,chokepoint10,Oresund Strait,29,60236,246,7
+2026-09-21,chokepoint11,Taiwan Strait,607,14312359,1626,7
+2026-09-21,chokepoint12,Korea Strait,398,8305023,1464,7
+2026-09-21,chokepoint13,Tsugaru Strait,98,3885706,356,7
+2026-09-21,chokepoint14,Luzon Strait,79,1922107,610,7
+2026-09-21,chokepoint15,Lombok Strait,2,4097,252,7
+2026-09-21,chokepoint16,Ombai Strait,9,196965,83,7
+2026-09-21,chokepoint17,Bohai Strait,119,2370369,1097,7
+2026-09-21,chokepoint18,Torres Strait,10,234405,64,7
+2026-09-21,chokepoint19,Sunda Strait,26,866339,239,7
+2026-09-21,chokepoint2,Panama Canal,57,2312107,189,7
+2026-09-21,chokepoint20,Makassar Strait,17,157678,392,7
+2026-09-21,chokepoint21,Magellan Strait,3,61442,38,7
+2026-09-21,chokepoint22,Yucatan Channel,71,1082323,346,7
+2026-09-21,chokepoint23,Windward Passage,59,1107927,97,7
+2026-09-21,chokepoint24,Mona Passage,22,553686,93,7
+2026-09-21,chokepoint25,Balabac Strait,5,23589,62,7
+2026-09-21,chokepoint26,Bering Strait,1,6089,25,7
+2026-09-21,chokepoint27,Mindoro Strait,18,188418,367,7
+2026-09-21,chokepoint28,Kerch Strait,0,0,0,7
+2026-09-21,chokepoint3,Bosporus Strait,42,352579,347,7
+2026-09-21,chokepoint4,Bab el-Mandeb Strait,34,826466,190,7
+2026-09-21,chokepoint5,Malacca Strait,425,13271387,1525,7
+2026-09-21,chokepoint6,Strait of Hormuz,0,0,22,7
+2026-09-21,chokepoint7,Cape of Good Hope,92,5068680,617,7
+2026-09-21,chokepoint8,Gibraltar Strait,231,6754560,931,7
+2026-09-21,chokepoint9,Dover Strait,248,6576004,1206,7
+2026-09-28,chokepoint1,Suez Canal,96,4444046,302,7
+2026-09-28,chokepoint10,Oresund Strait,25,59181,272,7
+2026-09-28,chokepoint11,Taiwan Strait,623,14882324,1631,7
+2026-09-28,chokepoint12,Korea Strait,411,7847833,1510,7
+2026-09-28,chokepoint13,Tsugaru Strait,107,4158903,351,7
+2026-09-28,chokepoint14,Luzon Strait,91,2171000,632,7
+2026-09-28,chokepoint15,Lombok Strait,1,1821,249,7
+2026-09-28,chokepoint16,Ombai Strait,8,159975,70,7
+2026-09-28,chokepoint17,Bohai Strait,133,3220197,1044,7
+2026-09-28,chokepoint18,Torres Strait,7,212406,57,7
+2026-09-28,chokepoint19,Sunda Strait,23,629510,239,7
+2026-09-28,chokepoint2,Panama Canal,58,2197780,190,7
+2026-09-28,chokepoint20,Makassar Strait,11,163671,378,7
+2026-09-28,chokepoint21,Magellan Strait,4,78489,57,7
+2026-09-28,chokepoint22,Yucatan Channel,72,936215,336,7
+2026-09-28,chokepoint23,Windward Passage,53,1150235,103,7
+2026-09-28,chokepoint24,Mona Passage,27,658993,77,7
+2026-09-28,chokepoint25,Balabac Strait,6,72614,87,7
+2026-09-28,chokepoint26,Bering Strait,4,30065,47,7
+2026-09-28,chokepoint27,Mindoro Strait,27,265365,375,7
+2026-09-28,chokepoint28,Kerch Strait,0,0,0,7
+2026-09-28,chokepoint3,Bosporus Strait,41,331686,270,7
+2026-09-28,chokepoint4,Bab el-Mandeb Strait,37,891454,207,7
+2026-09-28,chokepoint5,Malacca Strait,421,12931262,1584,7
+2026-09-28,chokepoint6,Strait of Hormuz,3,27464,20,7
+2026-09-28,chokepoint7,Cape of Good Hope,111,6259334,614,7
+2026-09-28,chokepoint8,Gibraltar Strait,222,5990697,946,7
+2026-09-28,chokepoint9,Dover Strait,275,7461223,1183,7
+2026-10-05,chokepoint1,Suez Canal,86,4676858,292,7
+2026-10-05,chokepoint10,Oresund Strait,38,68432,275,7
+2026-10-05,chokepoint11,Taiwan Strait,609,14326232,1609,7
+2026-10-05,chokepoint12,Korea Strait,393,8137373,1478,7
+2026-10-05,chokepoint13,Tsugaru Strait,86,3525615,365,7
+2026-10-05,chokepoint14,Luzon Strait,91,2722601,705,7
+2026-10-05,chokepoint15,Lombok Strait,1,692,255,7
+2026-10-05,chokepoint16,Ombai Strait,8,86176,74,7
+2026-10-05,chokepoint17,Bohai Strait,122,3510931,1137,7
+2026-10-05,chokepoint18,Torres Strait,10,226249,61,7
+2026-10-05,chokepoint19,Sunda Strait,27,737041,231,7
+2026-10-05,chokepoint2,Panama Canal,54,1949481,181,7
+2026-10-05,chokepoint20,Makassar Strait,21,203215,378,7
+2026-10-05,chokepoint21,Magellan Strait,3,48096,33,7
+2026-10-05,chokepoint22,Yucatan Channel,69,851978,367,7
+2026-10-05,chokepoint23,Windward Passage,60,1374517,105,7
+2026-10-05,chokepoint24,Mona Passage,18,575226,79,7
+2026-10-05,chokepoint25,Balabac Strait,3,42708,56,7
+2026-10-05,chokepoint26,Bering Strait,3,36266,45,7
+2026-10-05,chokepoint27,Mindoro Strait,25,248867,359,7
+2026-10-05,chokepoint28,Kerch Strait,0,0,2,7
+2026-10-05,chokepoint3,Bosporus Strait,38,336448,406,7
+2026-10-05,chokepoint4,Bab el-Mandeb Strait,44,948401,198,7
+2026-10-05,chokepoint5,Malacca Strait,437,12780413,1631,7
+2026-10-05,chokepoint6,Strait of Hormuz,3,49418,29,7
+2026-10-05,chokepoint7,Cape of Good Hope,105,6180108,588,7
+2026-10-05,chokepoint8,Gibraltar Strait,237,7085688,934,7
+2026-10-05,chokepoint9,Dover Strait,242,7066692,1148,7
+2026-10-12,chokepoint1,Suez Canal,94,4382592,310,7
+2026-10-12,chokepoint10,Oresund Strait,43,80962,290,7
+2026-10-12,chokepoint11,Taiwan Strait,608,14204586,1591,7
+2026-10-12,chokepoint12,Korea Strait,359,8228525,1371,7
+2026-10-12,chokepoint13,Tsugaru Strait,83,3546810,308,7
+2026-10-12,chokepoint14,Luzon Strait,92,2393258,724,7
+2026-10-12,chokepoint15,Lombok Strait,2,8885,269,7
+2026-10-12,chokepoint16,Ombai Strait,5,86287,54,7
+2026-10-12,chokepoint17,Bohai Strait,134,2863273,1033,7
+2026-10-12,chokepoint18,Torres Strait,8,158633,57,7
+2026-10-12,chokepoint19,Sunda Strait,26,855880,235,7
+2026-10-12,chokepoint2,Panama Canal,49,1981874,194,7
+2026-10-12,chokepoint20,Makassar Strait,20,166994,390,7
+2026-10-12,chokepoint21,Magellan Strait,4,81052,30,7
+2026-10-12,chokepoint22,Yucatan Channel,76,1109640,356,7
+2026-10-12,chokepoint23,Windward Passage,49,1048136,93,7
+2026-10-12,chokepoint24,Mona Passage,25,622982,79,7
+2026-10-12,chokepoint25,Balabac Strait,6,35828,72,7
+2026-10-12,chokepoint26,Bering Strait,0,0,22,7
+2026-10-12,chokepoint27,Mindoro Strait,30,308930,396,7
+2026-10-12,chokepoint28,Kerch Strait,0,0,0,7
+2026-10-12,chokepoint3,Bosporus Strait,42,294813,326,7
+2026-10-12,chokepoint4,Bab el-Mandeb Strait,33,900664,185,7
+2026-10-12,chokepoint5,Malacca Strait,408,12986600,1506,7
+2026-10-12,chokepoint6,Strait of Hormuz,2,10991,26,7
+2026-10-12,chokepoint7,Cape of Good Hope,101,5277144,600,7
+2026-10-12,chokepoint8,Gibraltar Strait,199,6148195,871,7
+2026-10-12,chokepoint9,Dover Strait,252,6284212,1225,7
+2026-10-19,chokepoint1,Suez Canal,97,5291921,289,7
+2026-10-19,chokepoint10,Oresund Strait,27,42225,300,7
+2026-10-19,chokepoint11,Taiwan Strait,476,10063246,1330,7
+2026-10-19,chokepoint12,Korea Strait,382,7708134,1389,7
+2026-10-19,chokepoint13,Tsugaru Strait,70,3263780,326,7
+2026-10-19,chokepoint14,Luzon Strait,55,1430554,436,7
+2026-10-19,chokepoint15,Lombok Strait,1,2526,280,7
+2026-10-19,chokepoint16,Ombai Strait,6,141736,51,7
+2026-10-19,chokepoint17,Bohai Strait,141,3135418,1148,7
+2026-10-19,chokepoint18,Torres Strait,9,263520,56,7
+2026-10-19,chokepoint19,Sunda Strait,26,945283,216,7
+2026-10-19,chokepoint2,Panama Canal,59,2369627,201,7
+2026-10-19,chokepoint20,Makassar Strait,18,172055,410,7
+2026-10-19,chokepoint21,Magellan Strait,2,46035,30,7
+2026-10-19,chokepoint22,Yucatan Channel,73,972384,389,7
+2026-10-19,chokepoint23,Windward Passage,61,1422168,106,7
+2026-10-19,chokepoint24,Mona Passage,25,1007252,95,7
+2026-10-19,chokepoint25,Balabac Strait,8,88906,87,7
+2026-10-19,chokepoint26,Bering Strait,0,0,14,7
+2026-10-19,chokepoint27,Mindoro Strait,24,320333,383,7
+2026-10-19,chokepoint28,Kerch Strait,0,0,1,7
+2026-10-19,chokepoint3,Bosporus Strait,37,291742,376,7
+2026-10-19,chokepoint4,Bab el-Mandeb Strait,51,1290783,202,7
+2026-10-19,chokepoint5,Malacca Strait,427,13532590,1596,7
+2026-10-19,chokepoint6,Strait of Hormuz,1,3627,23,7
+2026-10-19,chokepoint7,Cape of Good Hope,100,5655459,610,7
+2026-10-19,chokepoint8,Gibraltar Strait,210,5955621,815,7
+2026-10-19,chokepoint9,Dover Strait,195,5667100,901,7
+2026-10-26,chokepoint1,Suez Canal,82,4459615,301,7
+2026-10-26,chokepoint10,Oresund Strait,29,42162,271,7
+2026-10-26,chokepoint11,Taiwan Strait,651,15211816,1729,7
+2026-10-26,chokepoint12,Korea Strait,367,7473172,1508,7
+2026-10-26,chokepoint13,Tsugaru Strait,41,1860419,210,7
+2026-10-26,chokepoint14,Luzon Strait,92,2562781,790,7
+2026-10-26,chokepoint15,Lombok Strait,3,6452,233,7
+2026-10-26,chokepoint16,Ombai Strait,5,80105,48,7
+2026-10-26,chokepoint17,Bohai Strait,137,2963339,1061,7
+2026-10-26,chokepoint18,Torres Strait,4,108160,64,7
+2026-10-26,chokepoint19,Sunda Strait,25,656694,208,7
+2026-10-26,chokepoint2,Panama Canal,57,2201773,191,7
+2026-10-26,chokepoint20,Makassar Strait,14,177154,307,7
+2026-10-26,chokepoint21,Magellan Strait,3,87839,28,7
+2026-10-26,chokepoint22,Yucatan Channel,65,670638,324,7
+2026-10-26,chokepoint23,Windward Passage,55,1250525,111,7
+2026-10-26,chokepoint24,Mona Passage,21,633173,81,7
+2026-10-26,chokepoint25,Balabac Strait,10,90754,112,7
+2026-10-26,chokepoint26,Bering Strait,0,0,13,7
+2026-10-26,chokepoint27,Mindoro Strait,24,280193,334,7
+2026-10-26,chokepoint28,Kerch Strait,0,0,0,7
+2026-10-26,chokepoint3,Bosporus Strait,42,381266,311,7
+2026-10-26,chokepoint4,Bab el-Mandeb Strait,36,781586,191,7
+2026-10-26,chokepoint5,Malacca Strait,394,12511513,1419,7
+2026-10-26,chokepoint6,Strait of Hormuz,3,29117,31,7
+2026-10-26,chokepoint7,Cape of Good Hope,103,5799568,644,7
+2026-10-26,chokepoint8,Gibraltar Strait,221,6770238,921,7
+2026-10-26,chokepoint9,Dover Strait,257,7280485,1292,7
+2026-11-02,chokepoint1,Suez Canal,104,5569980,311,7
+2026-11-02,chokepoint10,Oresund Strait,36,82476,306,7
+2026-11-02,chokepoint11,Taiwan Strait,620,14402354,1609,7
+2026-11-02,chokepoint12,Korea Strait,337,6340687,1388,7
+2026-11-02,chokepoint13,Tsugaru Strait,36,1365844,260,7
+2026-11-02,chokepoint14,Luzon Strait,71,1997388,677,7
+2026-11-02,chokepoint15,Lombok Strait,4,10975,286,7
+2026-11-02,chokepoint16,Ombai Strait,7,172161,54,7
+2026-11-02,chokepoint17,Bohai Strait,130,3029722,1096,7
+2026-11-02,chokepoint18,Torres Strait,9,215276,56,7
+2026-11-02,chokepoint19,Sunda Strait,27,837393,237,7
+2026-11-02,chokepoint2,Panama Canal,57,2334298,191,7
+2026-11-02,chokepoint20,Makassar Strait,16,136210,388,7
+2026-11-02,chokepoint21,Magellan Strait,3,62924,25,7
+2026-11-02,chokepoint22,Yucatan Channel,70,1107875,357,7
+2026-11-02,chokepoint23,Windward Passage,54,1388492,101,7
+2026-11-02,chokepoint24,Mona Passage,19,553417,67,7
+2026-11-02,chokepoint25,Balabac Strait,6,84745,64,7
+2026-11-02,chokepoint26,Bering Strait,0,0,7,7
+2026-11-02,chokepoint27,Mindoro Strait,12,122228,369,7
+2026-11-02,chokepoint28,Kerch Strait,0,0,0,7
+2026-11-02,chokepoint3,Bosporus Strait,28,199857,318,7
+2026-11-02,chokepoint4,Bab el-Mandeb Strait,39,1090730,184,7
+2026-11-02,chokepoint5,Malacca Strait,436,13317670,1651,7
+2026-11-02,chokepoint6,Strait of Hormuz,2,14430,27,7
+2026-11-02,chokepoint7,Cape of Good Hope,89,4745359,545,7
+2026-11-02,chokepoint8,Gibraltar Strait,229,7187589,952,7
+2026-11-02,chokepoint9,Dover Strait,272,7211798,1241,7
+2026-11-09,chokepoint1,Suez Canal,97,5067609,323,7
+2026-11-09,chokepoint10,Oresund Strait,33,55510,271,7
+2026-11-09,chokepoint11,Taiwan Strait,598,14499234,1546,7
+2026-11-09,chokepoint12,Korea Strait,353,6432856,1415,7
+2026-11-09,chokepoint13,Tsugaru Strait,57,2553366,293,7
+2026-11-09,chokepoint14,Luzon Strait,89,2419857,743,7
+2026-11-09,chokepoint15,Lombok Strait,2,5108,259,7
+2026-11-09,chokepoint16,Ombai Strait,9,232434,78,7
+2026-11-09,chokepoint17,Bohai Strait,131,2481775,1053,7
+2026-11-09,chokepoint18,Torres Strait,9,262368,77,7
+2026-11-09,chokepoint19,Sunda Strait,17,618500,208,7
+2026-11-09,chokepoint2,Panama Canal,56,2264340,197,7
+2026-11-09,chokepoint20,Makassar Strait,16,174838,335,7
+2026-11-09,chokepoint21,Magellan Strait,2,44403,39,7
+2026-11-09,chokepoint22,Yucatan Channel,74,893010,354,7
+2026-11-09,chokepoint23,Windward Passage,63,1488626,114,7
+2026-11-09,chokepoint24,Mona Passage,24,558724,86,7
+2026-11-09,chokepoint25,Balabac Strait,7,117355,68,7
+2026-11-09,chokepoint26,Bering Strait,1,1789,12,7
+2026-11-09,chokepoint27,Mindoro Strait,20,207292,336,7
+2026-11-09,chokepoint28,Kerch Strait,0,0,3,7
+2026-11-09,chokepoint3,Bosporus Strait,35,278163,340,7
+2026-11-09,chokepoint4,Bab el-Mandeb Strait,31,1169515,179,7
+2026-11-09,chokepoint5,Malacca Strait,433,12800370,1609,7
+2026-11-09,chokepoint6,Strait of Hormuz,2,13745,16,7
+2026-11-09,chokepoint7,Cape of Good Hope,83,4370533,525,7
+2026-11-09,chokepoint8,Gibraltar Strait,202,6262417,866,7
+2026-11-09,chokepoint9,Dover Strait,267,7670249,1113,7
+2026-11-16,chokepoint1,Suez Canal,104,5849394,319,7
+2026-11-16,chokepoint10,Oresund Strait,28,62366,264,7
+2026-11-16,chokepoint11,Taiwan Strait,610,13259956,1564,7
+2026-11-16,chokepoint12,Korea Strait,341,6609414,1313,7
+2026-11-16,chokepoint13,Tsugaru Strait,39,1723043,187,7
+2026-11-16,chokepoint14,Luzon Strait,85,2035260,651,7
+2026-11-16,chokepoint15,Lombok Strait,2,1217,278,7
+2026-11-16,chokepoint16,Ombai Strait,8,126337,53,7
+2026-11-16,chokepoint17,Bohai Strait,140,3098402,1100,7
+2026-11-16,chokepoint18,Torres Strait,7,154348,61,7
+2026-11-16,chokepoint19,Sunda Strait,25,829512,236,7
+2026-11-16,chokepoint2,Panama Canal,53,2060058,194,7
+2026-11-16,chokepoint20,Makassar Strait,21,251577,409,7
+2026-11-16,chokepoint21,Magellan Strait,4,66911,37,7
+2026-11-16,chokepoint22,Yucatan Channel,70,955753,347,7
+2026-11-16,chokepoint23,Windward Passage,56,986231,109,7
+2026-11-16,chokepoint24,Mona Passage,30,781701,89,7
+2026-11-16,chokepoint25,Balabac Strait,6,81228,95,7
+2026-11-16,chokepoint26,Bering Strait,1,3922,3,7
+2026-11-16,chokepoint27,Mindoro Strait,24,319149,418,7
+2026-11-16,chokepoint28,Kerch Strait,0,0,1,7
+2026-11-16,chokepoint3,Bosporus Strait,33,280526,343,7
+2026-11-16,chokepoint4,Bab el-Mandeb Strait,37,1174514,189,7
+2026-11-16,chokepoint5,Malacca Strait,401,12378225,1533,7
+2026-11-16,chokepoint6,Strait of Hormuz,2,14662,19,7
+2026-11-16,chokepoint7,Cape of Good Hope,72,3468473,480,7
+2026-11-16,chokepoint8,Gibraltar Strait,234,6868535,880,7
+2026-11-16,chokepoint9,Dover Strait,230,7078711,1030,7
+2026-11-23,chokepoint1,Suez Canal,96,5813299,295,7
+2026-11-23,chokepoint10,Oresund Strait,30,48635,260,7
+2026-11-23,chokepoint11,Taiwan Strait,585,13392228,1561,7
+2026-11-23,chokepoint12,Korea Strait,346,6856863,1309,7
+2026-11-23,chokepoint13,Tsugaru Strait,36,1672469,180,7
+2026-11-23,chokepoint14,Luzon Strait,69,2053074,655,7
+2026-11-23,chokepoint15,Lombok Strait,3,4148,268,7
+2026-11-23,chokepoint16,Ombai Strait,6,93057,56,7
+2026-11-23,chokepoint17,Bohai Strait,135,3074748,1072,7
+2026-11-23,chokepoint18,Torres Strait,5,105549,51,7
+2026-11-23,chokepoint19,Sunda Strait,25,753064,205,7
+2026-11-23,chokepoint2,Panama Canal,55,2039851,189,7
+2026-11-23,chokepoint20,Makassar Strait,13,138951,364,7
+2026-11-23,chokepoint21,Magellan Strait,2,43415,27,7
+2026-11-23,chokepoint22,Yucatan Channel,62,784736,333,7
+2026-11-23,chokepoint23,Windward Passage,46,1002848,96,7
+2026-11-23,chokepoint24,Mona Passage,22,667509,75,7
+2026-11-23,chokepoint25,Balabac Strait,5,98728,78,7
+2026-11-23,chokepoint26,Bering Strait,0,0,3,7
+2026-11-23,chokepoint27,Mindoro Strait,15,213550,342,7
+2026-11-23,chokepoint28,Kerch Strait,0,0,3,7
+2026-11-23,chokepoint3,Bosporus Strait,31,188638,304,7
+2026-11-23,chokepoint4,Bab el-Mandeb Strait,47,1467078,178,7
+2026-11-23,chokepoint5,Malacca Strait,419,12405474,1500,7
+2026-11-23,chokepoint6,Strait of Hormuz,1,3627,12,7
+2026-11-23,chokepoint7,Cape of Good Hope,79,3660617,500,7
+2026-11-23,chokepoint8,Gibraltar Strait,227,7017781,951,7
+2026-11-23,chokepoint9,Dover Strait,265,6973955,1218,7
