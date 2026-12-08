@@ -1,29 +1,29 @@
 portid,portname,last_4_weeks,same_4_weeks_last_year,change,change_pct,signal,period,period_last_year
-chokepoint28,Kerch Strait,0,8,-8,-100.0,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint6,Strait of Hormuz,7,320,-313,-97.8,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint3,Bosporus Strait,127,280,-153,-54.6,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint26,Bering Strait,2,4,-2,-50.0,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint7,Cape of Good Hope,323,532,-209,-39.3,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint17,Bohai Strait,536,646,-110,-17.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint13,Tsugaru Strait,168,201,-33,-16.4,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint4,Bab el-Mandeb Strait,154,178,-24,-13.5,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint24,Mona Passage,95,109,-14,-12.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint10,Oresund Strait,127,145,-18,-12.4,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint12,Korea Strait,1377,1455,-78,-5.4,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint23,Windward Passage,219,227,-8,-3.5,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint5,Malacca Strait,1689,1736,-47,-2.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint8,Gibraltar Strait,892,917,-25,-2.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint9,Dover Strait,1034,1043,-9,-0.9,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint22,Yucatan Channel,276,278,-2,-0.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint2,Panama Canal,221,221,0,0.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint16,Ombai Strait,30,30,0,0.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint11,Taiwan Strait,2413,2348,65,2.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint19,Sunda Strait,94,88,6,6.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint18,Torres Strait,30,27,3,11.1,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint25,Balabac Strait,24,21,3,14.3,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint14,Luzon Strait,314,268,46,17.2,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint21,Magellan Strait,11,8,3,37.5,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint15,Lombok Strait,11,8,3,37.5,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint20,Makassar Strait,66,46,20,43.5,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint1,Suez Canal,401,261,140,53.6,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-chokepoint27,Mindoro Strait,71,40,31,77.5,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+chokepoint28,Kerch Strait,0,7,-7,-100.0,down,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint6,Strait of Hormuz,7,301,-294,-97.7,down,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint26,Bering Strait,2,4,-2,-50.0,down,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint3,Bosporus Strait,142,275,-133,-48.4,down,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint7,Cape of Good Hope,304,547,-243,-44.4,down,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint4,Bab el-Mandeb Strait,153,188,-35,-18.6,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint17,Bohai Strait,527,625,-98,-15.7,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint13,Tsugaru Strait,183,204,-21,-10.3,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint24,Mona Passage,100,111,-11,-9.9,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint10,Oresund Strait,122,134,-12,-9.0,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint5,Malacca Strait,1665,1737,-72,-4.1,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint16,Ombai Strait,31,32,-1,-3.1,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint19,Sunda Strait,93,95,-2,-2.1,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint12,Korea Strait,1409,1418,-9,-0.6,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint8,Gibraltar Strait,903,906,-3,-0.3,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint15,Lombok Strait,9,9,0,0.0,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint23,Windward Passage,223,221,2,0.9,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint2,Panama Canal,217,215,2,0.9,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint22,Yucatan Channel,275,268,7,2.6,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint11,Taiwan Strait,2432,2360,72,3.1,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint9,Dover Strait,1015,974,41,4.2,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint18,Torres Strait,33,29,4,13.8,steady,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint14,Luzon Strait,338,281,57,20.3,up,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint21,Magellan Strait,10,8,2,25.0,up,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint25,Balabac Strait,27,20,7,35.0,up,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint20,Makassar Strait,69,45,24,53.3,up,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint27,Mindoro Strait,77,50,27,54.0,up,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
+chokepoint1,Suez Canal,413,250,163,65.2,up,2026-11-09 to 2026-12-06,2025-11-10 to 2025-12-07
