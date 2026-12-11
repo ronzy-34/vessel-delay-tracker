@@ -30,8 +30,8 @@ port343,Felixstowe,United Kingdom,53,79,-26,-32.9,down,2026-11-02 to 2026-11-29,
 port1370,Vlissingen,The Netherlands,15,22,-7,-31.8,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port19,Aqaba,Jordan,28,41,-13,-31.7,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port499,Iquique,Chile,18,26,-8,-30.8,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port379,Gävle,Sweden,14,20,-6,-30.0,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port120,Barranquilla,Colombia,14,20,-6,-30.0,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port379,Gävle,Sweden,14,20,-6,-30.0,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1193,Shimizu,Japan,69,98,-29,-29.6,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port2027,Shanghai (Yangshan),China,281,394,-113,-28.7,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1416,Yokkaichi,Japan,34,47,-13,-27.7,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
@@ -63,8 +63,8 @@ port1349,Valletta,Malta,21,27,-6,-22.2,down,2026-11-02 to 2026-11-29,2025-11-03 
 port700,Manzanillo,Panama,110,141,-31,-22.0,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1086,Yangon,Myanmar,39,50,-11,-22.0,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port118,Barcelona,Spain,133,170,-37,-21.8,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port1029,Puerto Cabello,Venezuela,18,23,-5,-21.7,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1266,Tangshan (Jingtang),China,18,23,-5,-21.7,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port1029,Puerto Cabello,Venezuela,18,23,-5,-21.7,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port655,Livorno,Italy,40,51,-11,-21.6,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port2029,Dachan Bay,China,29,37,-8,-21.6,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1150,Saint Petersburg,Russian Federation,44,56,-12,-21.4,down,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
@@ -96,8 +96,8 @@ port67,Aarhus,Denmark,44,53,-9,-17.0,steady,2026-11-02 to 2026-11-29,2025-11-03 
 port1417,Yokohama,Japan,328,394,-66,-16.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port357,Freeport,The Bahamas,45,54,-9,-16.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port624,Lae,Papua New Guinea,30,36,-6,-16.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port781,Muuga-Port of Tallinn,Estonia,25,30,-5,-16.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port712,Marseille,France,25,30,-5,-16.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port781,Muuga-Port of Tallinn,Estonia,25,30,-5,-16.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port517,Jiangyin,China,20,24,-4,-16.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1297,Tianjin Xin Gang,China,252,302,-50,-16.6,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1189,Shekou (Shenzhen),China,207,248,-41,-16.5,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
@@ -111,11 +111,11 @@ port45,Amsterdam,The Netherlands,21,25,-4,-16.0,steady,2026-11-02 to 2026-11-29,
 port824,Ningbo,China,802,954,-152,-15.9,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1305,Tokyo,Japan,316,374,-58,-15.5,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1069,Qingdao Port,China,530,626,-96,-15.3,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port597,Kotka,Finland,39,46,-7,-15.2,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1057,Puerto Quetzal,Guatemala,39,46,-7,-15.2,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port597,Kotka,Finland,39,46,-7,-15.2,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port446,Hamburg,Germany,232,273,-41,-15.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port2401,Guangzhou (Huangpu),China,17,20,-3,-15.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port182,Buco,Philippines,17,20,-3,-15.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port2401,Guangzhou (Huangpu),China,17,20,-3,-15.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port432,Gwangyang (Kwangyang),Korea,193,226,-33,-14.6,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port901,Philadelphia,United States,53,62,-9,-14.5,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port311,Durban,South Africa,48,56,-8,-14.3,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
@@ -126,8 +126,8 @@ port1410,Yantai,China,43,50,-7,-14.0,steady,2026-11-02 to 2026-11-29,2025-11-03 
 port805,Nemrut Bay,Türkiye,125,145,-20,-13.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port466,Hiroshima,Japan,56,65,-9,-13.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port786,Nagoya,Japan,248,285,-37,-13.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port38,Altamira,Mexico,40,46,-6,-13.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port460,Helsinki,Finland,40,46,-6,-13.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port38,Altamira,Mexico,40,46,-6,-13.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port754,Mobile,United States,20,23,-3,-13.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port908,Piraeus,Greece,169,193,-24,-12.4,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1414,Yantian,China,237,270,-33,-12.2,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
@@ -175,8 +175,8 @@ port1363,Vigo,Spain,45,49,-4,-8.2,steady,2026-11-02 to 2026-11-29,2025-11-03 to 
 port960,Port Klang,Malaysia,520,565,-45,-8.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1265,Tangier-Mediterranean,Morocco,254,276,-22,-8.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port966,Lyttelton,New Zealand,23,25,-2,-8.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port1016,Poti,Georgia,23,25,-2,-8.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port361,Fremantle,Australia,23,25,-2,-8.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port1016,Poti,Georgia,23,25,-2,-8.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port729,Melbourne,Australia,71,77,-6,-7.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1114,Rotterdam,The Netherlands,482,522,-40,-7.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port657,Lome,Togo,73,79,-6,-7.6,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
@@ -264,8 +264,8 @@ port951,Port Everglades,United States,111,104,7,6.7,steady,2026-11-02 to 2026-11
 port1409,Yangpu,China,48,45,3,6.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port919,Point Noire,Republic of Congo,47,44,3,6.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port481,Houston (US-TX),United States,76,71,5,7.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port626,Lagos,Nigeria,59,55,4,7.3,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1278,Tauranga,New Zealand,59,55,4,7.3,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port626,Lagos,Nigeria,59,55,4,7.3,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1396,Wilhelmshaven,Germany,56,52,4,7.7,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port944,Port De Salvador,Brazil,38,35,3,8.6,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port535,Kâmpóng Saôm,Cambodia,85,78,7,9.0,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
@@ -274,8 +274,8 @@ port415,Grangemouth,United Kingdom,24,22,2,9.1,steady,2026-11-02 to 2026-11-29,2
 port579,Klaipeda,Lithuania,92,84,8,9.5,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port654,Liverpool,United Kingdom,56,51,5,9.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port79,Auckland,New Zealand,45,41,4,9.8,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port2035,Itapoa,Brazil,50,45,5,11.1,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port287,Derince (Izmit-Kocaeli),Türkiye,50,45,5,11.1,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port2035,Itapoa,Brazil,50,45,5,11.1,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1036,Puerto Cortes,Honduras,79,71,8,11.3,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port976,Port Saint Louis Du Rhone,France,59,53,6,11.3,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1197,Laem Chabang,Thailand,371,333,38,11.4,steady,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
@@ -315,8 +315,8 @@ port746,Salalah,Oman,79,57,22,38.6,up,2026-11-02 to 2026-11-29,2025-11-03 to 202
 port132,Beirut,Lebanon,57,41,16,39.0,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port989,Port of Spain,Trinidad and Tobago,31,22,9,40.9,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port1424,Zeebrugge,Belgium,67,47,20,42.6,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
-port1232,Subic Bay,Philippines,32,22,10,45.5,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port2140,Stade,Germany,32,22,10,45.5,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
+port1232,Subic Bay,Philippines,32,22,10,45.5,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port215,Cape Town,South Africa,31,21,10,47.6,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port278,Dar Es Salaam,Tanzania,40,27,13,48.1,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
 port573,Hull,United Kingdom,45,30,15,50.0,up,2026-11-02 to 2026-11-29,2025-11-03 to 2025-11-30
