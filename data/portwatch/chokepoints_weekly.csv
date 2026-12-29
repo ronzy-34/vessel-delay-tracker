@@ -2880,6 +2880,34 @@ week_start,portid,portname,container_transits,container_capacity,all_transits,da
 2026-12-14,chokepoint4,Bab el-Mandeb Strait,35,1304458,200,7
 2026-12-14,chokepoint5,Malacca Strait,432,13465079,1492,7
 2026-12-14,chokepoint6,Strait of Hormuz,4,28860,26,7
-2026-12-14,chokepoint7,Cape of Good Hope,84,4161676,506,7
+2026-12-14,chokepoint7,Cape of Good Hope,84,4161675,506,7
 2026-12-14,chokepoint8,Gibraltar Strait,185,6257938,769,7
 2026-12-14,chokepoint9,Dover Strait,246,6762888,1105,7
+2026-12-21,chokepoint1,Suez Canal,102,6160000,313,7
+2026-12-21,chokepoint10,Oresund Strait,35,57850,267,7
+2026-12-21,chokepoint11,Taiwan Strait,595,13257618,1615,7
+2026-12-21,chokepoint12,Korea Strait,325,5737115,1331,7
+2026-12-21,chokepoint13,Tsugaru Strait,34,1140704,212,7
+2026-12-21,chokepoint14,Luzon Strait,66,1968433,587,7
+2026-12-21,chokepoint15,Lombok Strait,1,1947,256,7
+2026-12-21,chokepoint16,Ombai Strait,10,277927,57,7
+2026-12-21,chokepoint17,Bohai Strait,127,2983422,1016,7
+2026-12-21,chokepoint18,Torres Strait,12,290341,48,7
+2026-12-21,chokepoint19,Sunda Strait,22,698878,232,7
+2026-12-21,chokepoint2,Panama Canal,60,2203784,207,7
+2026-12-21,chokepoint20,Makassar Strait,20,186207,388,7
+2026-12-21,chokepoint21,Magellan Strait,2,45325,30,7
+2026-12-21,chokepoint22,Yucatan Channel,60,886186,345,7
+2026-12-21,chokepoint23,Windward Passage,64,1551459,114,7
+2026-12-21,chokepoint24,Mona Passage,24,624766,79,7
+2026-12-21,chokepoint25,Balabac Strait,13,126005,108,7
+2026-12-21,chokepoint26,Bering Strait,0,0,1,7
+2026-12-21,chokepoint27,Mindoro Strait,22,162335,377,7
+2026-12-21,chokepoint28,Kerch Strait,0,0,5,7
+2026-12-21,chokepoint3,Bosporus Strait,41,318134,333,7
+2026-12-21,chokepoint4,Bab el-Mandeb Strait,33,1235077,191,7
+2026-12-21,chokepoint5,Malacca Strait,433,13383229,1494,7
+2026-12-21,chokepoint6,Strait of Hormuz,1,3504,17,7
+2026-12-21,chokepoint7,Cape of Good Hope,73,3802505,476,7
+2026-12-21,chokepoint8,Gibraltar Strait,236,7793878,950,7
+2026-12-21,chokepoint9,Dover Strait,231,6711214,1200,7
